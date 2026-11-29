@@ -129,49 +129,70 @@ public class News {
 		this.id = id;
 	}
 	
+	/**
+	 * Vergleicht News-Einträge auf inhaltliche Gleichheit.
+	 * <p>
+	 * Die Comunio-ID identifiziert bei Transfers den übergeordneten News-Eintrag,
+	 * nicht zwingend den einzelnen Transfer. Deshalb darf sie bei TRANSFER und
+	 * TRANSFER_STORNO nicht allein über die Gleichheit entscheiden.
+	 *
+	 * @param obj Vergleichsobjekt.
+	 * @return true, wenn beide News-Einträge denselben Inhalt repräsentieren.
+	 */
 	@Override
 	public boolean equals(Object obj) {
 		if (this == obj)
 			return true;
 		if (obj == null || getClass() != obj.getClass())
 			return false;
+
 		News news = (News) obj;
-
-		if (id != null && !id.isBlank() && !"0".equals(id) && id.equals(news.id)) {
-			return true;
-		}
-
 		if (art != news.art)
 			return false;
 
 		if (art == NewsArt.TRANSFER || art == NewsArt.TRANSFER_STORNO) {
 			JSONObject thisJson = new JSONObject(this.text);
 			JSONObject otherJson = new JSONObject(news.text);
-			return Objects.equals(thisJson.optString("seller"), otherJson.optString("seller"))
-					&& Objects.equals(thisJson.optString("buyer"), otherJson.optString("buyer"))
-					&& Objects.equals(thisJson.optString("playerName"), otherJson.optString("playerName"))
+
+			return Objects.equals(thisJson.optString("sellerId"), otherJson.optString("sellerId"))
+					&& Objects.equals(thisJson.optString("buyerId"), otherJson.optString("buyerId"))
 					&& Objects.equals(thisJson.optString("playerId"), otherJson.optString("playerId"))
-					&& (thisJson.optInt("price") == otherJson.optInt("price"))
-					&& Objects.equals(thisJson.optString("origTransferId", "0"), otherJson.optString("origTransferId", "0"));
+					&& thisJson.optLong("price") == otherJson.optLong("price")
+					&& Objects.equals(thisJson.optString("origTransferId", "0"), otherJson.optString("origTransferId", "0"))
+					&& Objects.equals(date, news.date);
 		}
 
-		return Objects.equals(text, news.text) && Objects.equals(playerId, news.playerId) && Objects.equals(date, news.date);
+		// Bei allen anderen News-Arten bleibt die ID-basierte Duplikatprüfung erhalten.
+		if (id != null && !id.isBlank() && !"0".equals(id) && id.equals(news.id))
+			return true;
+
+		return Objects.equals(text, news.text)
+				&& Objects.equals(playerId, news.playerId)
+				&& Objects.equals(date, news.date);
 	}
 
+	/**
+	 * Liefert einen Hashcode passend zu equals().
+	 *
+	 * @return Hashcode des News-Eintrags.
+	 */
 	@Override
 	public int hashCode() {
 		if (art == NewsArt.TRANSFER || art == NewsArt.TRANSFER_STORNO) {
-			JSONObject thisJson = new JSONObject(this.text);
-			return Objects.hash(art,
-					thisJson.optString("seller"),
-					thisJson.optString("buyer"),
-					thisJson.optString("playerName"),
-					thisJson.optString("playerId"),
-					thisJson.optInt("price"),
-					thisJson.optString("origTransferId", "0"),
-					playerId,
+			JSONObject transferJson = new JSONObject(this.text);
+			return Objects.hash(
+					art,
+					transferJson.optString("sellerId"),
+					transferJson.optString("buyerId"),
+					transferJson.optString("playerId"),
+					transferJson.optLong("price"),
+					transferJson.optString("origTransferId", "0"),
 					date);
 		}
+
+		if (id != null && !id.isBlank() && !"0".equals(id))
+			return Objects.hash(art, id);
+
 		return Objects.hash(art, text, playerId, date);
 	}
 
