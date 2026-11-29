@@ -32,21 +32,18 @@
       "club": "Borussia Dortmund",
       "status": "VERLETZT"
     },
-    "34469": {
+    "32445": {
+      "comunioPlayerId": "32445",
       "reason": "",
-      "lastNewsText": "Lochoshvili pausiert nach Zusammenprall",
-      "ligainsiderPlayerId": "23949",
-      "playerName": "Luka Lochoshvili",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-11-22T23:00:00Z",
-      "abfrageTimestamp": "2026-11-28T12:13:48.078867855Z",
-      "sinceString": "5 Tagen",
-      "comunioPlayerId": "34469",
-      "playerLink": "https://www.ligainsider.de/luka-lochoshvili_23949/",
-      "lastNewsLink": "https://www.ligainsider.de/luka-lochoshvili_23949/lochoshvili-pausiert-nach-zusammenprall-421093/",
+      "playerLink": "https://www.ligainsider.de/joshua-kimmich_5768/",
+      "ligainsiderPlayerId": "5768",
+      "playerName": "Joshua Kimmich",
+      "sinceTimestamp": "2026-11-28T23:00:00Z",
+      "abfrageTimestamp": "2026-11-29T06:16:32.955193124Z",
       "quelle": "ligainsider",
-      "club": "1. FC Köln",
-      "status": "VERLETZT"
+      "club": "FC Bayern München",
+      "sinceString": "",
+      "status": "ROTE_KARTE"
     },
     "34424": {
       "reason": "Muskelverletzung",
@@ -760,6 +757,19 @@
       "club": "Bayer Leverkusen",
       "status": "VERLETZT"
     },
+    "34008": {
+      "comunioPlayerId": "34008",
+      "reason": "Trainingsrückstand",
+      "playerLink": "https://www.ligainsider.de/can-uzun_35949/",
+      "ligainsiderPlayerId": "35949",
+      "playerName": "Can Uzun",
+      "sinceTimestamp": "2026-11-28T23:00:00Z",
+      "abfrageTimestamp": "2026-11-29T06:16:32.993627999Z",
+      "quelle": "ligainsider",
+      "club": "Eintracht Frankfurt",
+      "sinceString": "",
+      "status": "NICHT_IM_KADER"
+    },
     "34403": {
       "reason": "Muskelverletzung",
       "lastNewsText": "Rückkehr: Einige Wochen",
@@ -807,6 +817,19 @@
       "lastNewsLink": "",
       "quelle": "ligainsider",
       "club": "FC Schalke 04",
+      "status": "VERLETZT"
+    },
+    "34523": {
+      "comunioPlayerId": "34523",
+      "reason": "Muskelverletzung Hüftbeuger",
+      "playerLink": "https://www.ligainsider.de/yanik-spalt_38662/",
+      "ligainsiderPlayerId": "38662",
+      "playerName": "Yanik Spalt",
+      "sinceTimestamp": "2026-11-24T23:00:00Z",
+      "abfrageTimestamp": "2026-11-29T06:16:32.977640329Z",
+      "quelle": "ligainsider",
+      "club": "VfB Stuttgart",
+      "sinceString": "4 Tagen",
       "status": "VERLETZT"
     },
     "33236": {
@@ -1098,6 +1121,19 @@
       "club": "1. FC Köln",
       "status": "VERLETZT"
     },
+    "33877": {
+      "comunioPlayerId": "33877",
+      "reason": "angeschlagen",
+      "playerLink": "https://www.ligainsider.de/kofi-amoako_27549/",
+      "ligainsiderPlayerId": "27549",
+      "playerName": "Kofi Amoako",
+      "sinceTimestamp": "2026-11-28T23:00:00Z",
+      "abfrageTimestamp": "2026-11-29T06:16:33.021836849Z",
+      "quelle": "ligainsider",
+      "club": "Hamburger SV",
+      "sinceString": "Gestern",
+      "status": "VERLETZT"
+    },
     "34275": {
       "reason": "Meniskusverletzung",
       "lastNewsText": "Neue Verletzung: Hajdari fällt mehrere Wochen aus",
@@ -1358,6 +1394,21 @@
       "club": "Bayer Leverkusen",
       "status": "VERLETZT"
     },
+    "34233": {
+      "reason": "",
+      "lastNewsText": "HSV muss gegen Bayern auf Capaldo verzichten",
+      "ligainsiderPlayerId": "26628",
+      "playerName": "Nicolás Capaldo",
+      "sinceTimestamp": "2026-11-21T23:00:00Z",
+      "abfrageTimestamp": "2026-11-29T06:16:33.020771118Z",
+      "sinceString": "1 Woche",
+      "comunioPlayerId": "34233",
+      "playerLink": "https://www.ligainsider.de/nicolas-capaldo_26628/",
+      "lastNewsLink": "https://www.ligainsider.de/nicolas-capaldo_26628/hsv-muss-gegen-bayern-auf-capaldo-verzichten-421310/",
+      "quelle": "ligainsider",
+      "club": "Hamburger SV",
+      "status": "VERLETZT"
+    },
     "34474": {
       "reason": "Außenmeniskusverletzung",
       "lastNewsText": "Rückkehr: Ende November 2026",
@@ -1458,7 +1509,7 @@
       "status": "VERLETZT"
     }
   },
-  "lastUpdate": "2026-11-28T12:13:53.599456387Z",
+  "lastUpdate": "2026-11-29T06:16:38.954130687Z",
   "history": {
     "33808": [
       {
@@ -1702,6 +1753,23 @@
         "status": "VERLETZT"
       }
     ],
+    "34469": [{
+      "reason": "",
+      "lastNewsText": "Lochoshvili pausiert nach Zusammenprall",
+      "ligainsiderPlayerId": "23949",
+      "playerName": "Luka Lochoshvili",
+      "statusChangeString": "29.11.2026",
+      "sinceTimestamp": "2026-11-22T23:00:00Z",
+      "abfrageTimestamp": "2026-11-28T12:13:48.078867855Z",
+      "sinceString": "5 Tagen",
+      "statusChangeTimestamp": "2026-11-28T23:00:00Z",
+      "comunioPlayerId": "34469",
+      "playerLink": "https://www.ligainsider.de/luka-lochoshvili_23949/",
+      "lastNewsLink": "https://www.ligainsider.de/luka-lochoshvili_23949/lochoshvili-pausiert-nach-zusammenprall-421093/",
+      "quelle": "ligainsider",
+      "club": "1. FC Köln",
+      "status": "VERLETZT"
+    }],
     "34348": [{
       "reason": "angeschlagen",
       "lastNewsText": "",
