@@ -59,11 +59,18 @@
       "timestamp": "2026-11-08T09:01:35.819364057Z"
     }
   ],
-  "2026-11-29": [{
-    "errorType": "LIGAINSIDERSTATUS",
-    "message": "Spieler wurde nicht gefunden! Spieler Justin Heekeren | Club: FC Schalke 04 | Quelle: ligainsider",
-    "timestamp": "2026-11-29T06:16:33.460414641Z"
-  }],
+  "2026-11-29": [
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Spieler wurde nicht gefunden! Spieler Justin Heekeren | Club: FC Schalke 04 | Quelle: ligainsider",
+      "timestamp": "2026-11-29T06:16:33.460414641Z"
+    },
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Spieler wurde nicht gefunden! Spieler Anton Donkor | Club: FC Schalke 04 | Quelle: ligainsider",
+      "timestamp": "2026-11-29T06:16:35.168889032Z"
+    }
+  ],
   "2026-11-07": [
     {
       "methode": "",
