@@ -94,7 +94,7 @@ Das Verzeichnis `data/` enthält JSON- und Textdateien, beispielsweise:
 - `TransfermarktListe.json` – gespeicherte Transfermarkt-/Marktdaten
 - weitere Dateien mit Spieler-, Vereins-, Benutzer- und Zuordnungsdaten
 
-Eine detailliertere Übersicht befindet sich in [data/DATENSTRUKTUR.md](data/DATENSTRUKTUR.md), sofern diese Datei im aktuellen Datenbestand vorhanden ist.
+Die einzelnen JSON-Dateien enthalten die jeweils gespeicherten Daten; ihre Struktur kann sich mit der Weiterentwicklung der Anwendung ändern.
 
 Ein Teil der Daten ist communitybezogen. Prüfe deshalb vor einer öffentlichen Veröffentlichung, ob enthaltene Benutzerkennungen, Aufstellungen oder andere personenbezogene beziehungsweise zugangssensitive Informationen entfernt werden sollten.
 
