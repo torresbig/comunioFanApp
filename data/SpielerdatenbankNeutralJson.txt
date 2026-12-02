@@ -3853,19 +3853,16 @@
         "onMarket": false,
         "retired": false,
         "position": "MITTELFELD",
-        "attribute": {
-          "ligainsiderRanking": {
-            "punkte": 114,
-            "einsaetzeBewertet": 4,
-            "durchschnittsnote": 4.25,
-            "verein": "Hamburger SV",
-            "lastUpdate": "26.09.2026",
-            "durchschnittsminuten": 94,
-            "durchschnittspunkte": 28.5,
-            "rang": 212
-          },
-          "SonstigeInfos": ["häufigsten Transfers (4)"]
-        },
+        "attribute": {"ligainsiderRanking": {
+          "punkte": 114,
+          "einsaetzeBewertet": 4,
+          "durchschnittsnote": 4.25,
+          "verein": "Hamburger SV",
+          "lastUpdate": "26.09.2026",
+          "durchschnittsminuten": 94,
+          "durchschnittspunkte": 28.5,
+          "rang": 212
+        }},
         "possibleNames": [
           "nicolai remberg",
           "n. remberg",
@@ -5797,8 +5794,8 @@
             "rang": 1
           },
           "SonstigeInfos": [
-            "teuerster Spieler (26.910.000 \u20ac)",
-            "teuerster Spieler (Realwert) (170.000.000 \u20ac)"
+            "teuerster Spieler (26,910,000 \u20ac)",
+            "teuerster Spieler (Realwert) (170,000,000 \u20ac)"
           ]
         },
         "position": "STURM",
@@ -15259,19 +15256,16 @@
         "onMarket": false,
         "retired": false,
         "position": "MITTELFELD",
-        "attribute": {
-          "ligainsiderRanking": {
-            "punkte": 283,
-            "einsaetzeBewertet": 4,
-            "durchschnittsnote": 2.25,
-            "verein": "FC Bayern München",
-            "lastUpdate": "26.09.2026",
-            "durchschnittsminuten": 78,
-            "durchschnittspunkte": 70.75,
-            "rang": 3
-          },
-          "SonstigeInfos": ["häufigsten Transfers (4)"]
-        },
+        "attribute": {"ligainsiderRanking": {
+          "punkte": 283,
+          "einsaetzeBewertet": 4,
+          "durchschnittsnote": 2.25,
+          "verein": "FC Bayern München",
+          "lastUpdate": "26.09.2026",
+          "durchschnittsminuten": 78,
+          "durchschnittspunkte": 70.75,
+          "rang": 3
+        }},
         "possibleNames": [
           "Joshua Kimmich",
           "joshua kimmich",
@@ -31791,7 +31785,7 @@
             "durchschnittspunkte": 68.25,
             "rang": 4
           },
-          "SonstigeInfos": ["häufigsten Transfers (4)"]
+          "SonstigeInfos": ["häufigsten Transfers (5)"]
         },
         "possibleNames": [
           "Nahuel Noll",
@@ -34683,7 +34677,7 @@
         "onMarket": false,
         "retired": false,
         "position": "ABWEHR",
-        "attribute": {"SonstigeInfos": ["häufigsten Transfers (4)"]},
+        "attribute": {},
         "possibleNames": []
       },
       "name": "M. Friedrich",
