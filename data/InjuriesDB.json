@@ -64,22 +64,6 @@
       "club": "FC Bayern München",
       "status": "ROTE_KARTE"
     },
-    "32841": {
-      "reason": "Bauchbeschwerden",
-      "lastNewsText": "Rückkehr: Fraglich",
-      "ligainsiderPlayerId": "",
-      "playerName": "Alexander Meyer",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-12-01T23:00:00Z",
-      "abfrageTimestamp": "2026-12-02T14:47:07.149729200Z",
-      "sinceString": "Fraglich",
-      "comunioPlayerId": "32841",
-      "playerLink": "",
-      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
-      "quelle": "wettbasis",
-      "club": "Borussia Dortmund",
-      "status": "VERLETZT"
-    },
     "32720": {
       "reason": "Knieverletzung",
       "lastNewsText": "Rückkehr: Fraglich",
@@ -142,6 +126,19 @@
       "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "wettbasis",
       "club": "Mainz 05",
+      "status": "VERLETZT"
+    },
+    "34500": {
+      "comunioPlayerId": "34500",
+      "reason": "Muskuläre Probleme",
+      "playerLink": "https://www.ligainsider.de/fritz-fleck_38537/",
+      "ligainsiderPlayerId": "38537",
+      "playerName": "Fritz Fleck",
+      "sinceTimestamp": "2026-12-02T23:00:00Z",
+      "abfrageTimestamp": "2026-12-03T22:43:37.419221156Z",
+      "quelle": "ligainsider",
+      "club": "Borussia Mönchengladbach",
+      "sinceString": "Gestern",
       "status": "VERLETZT"
     },
     "34466": {
@@ -723,6 +720,19 @@
       "club": "Hamburger SV",
       "status": "VERLETZT"
     },
+    "33335": {
+      "comunioPlayerId": "33335",
+      "reason": "Knöchelverletzung",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "playerName": "Ritsu Doan",
+      "sinceTimestamp": "2026-12-02T23:00:00Z",
+      "abfrageTimestamp": "2026-12-03T22:43:37.663844849Z",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "Eintracht Frankfurt",
+      "sinceString": "Fraglich",
+      "status": "VERLETZT"
+    },
     "34389": {
       "reason": "Achillessehnenverletzung",
       "lastNewsText": "",
@@ -1017,14 +1027,14 @@
     "33687": {
       "reason": "Muskelverletzung",
       "lastNewsText": "Rückkehr: Fraglich",
-      "ligainsiderPlayerId": "",
+      "ligainsiderPlayerId": "27480",
       "playerName": "Justin Njinmah",
       "statusChangeString": "",
       "sinceTimestamp": "2026-11-26T23:00:00Z",
       "abfrageTimestamp": "2026-11-27T06:16:34.105516029Z",
       "sinceString": "Fraglich",
       "comunioPlayerId": "33687",
-      "playerLink": "",
+      "playerLink": "https://www.ligainsider.de/justin-njinmah_27480/",
       "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "wettbasis",
       "club": "Werder Bremen",
@@ -1044,6 +1054,21 @@
       "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "wettbasis",
       "club": "1. FC Köln",
+      "status": "VERLETZT"
+    },
+    "34016": {
+      "reason": "",
+      "lastNewsText": "Campbell fällt gegen Stuttgart aus",
+      "ligainsiderPlayerId": "36946",
+      "playerName": "Cole Campbell",
+      "sinceTimestamp": "2026-11-27T23:00:00Z",
+      "abfrageTimestamp": "2026-12-03T22:43:37.452614294Z",
+      "sinceString": "5 Tagen",
+      "comunioPlayerId": "34016",
+      "playerLink": "https://www.ligainsider.de/cole-campbell_36946/",
+      "lastNewsLink": "https://www.ligainsider.de/cole-campbell_36946/campbell-faellt-gegen-stuttgart-aus-421610/",
+      "quelle": "ligainsider",
+      "club": "SV 07 Elversberg",
       "status": "VERLETZT"
     },
     "33288": {
@@ -1110,22 +1135,6 @@
       "lastNewsLink": "https://www.ligainsider.de/maximilian-woeber_11916/woeber-faellt-bis-auf-weiteres-aus-419488/",
       "quelle": "ligainsider",
       "club": "FC Schalke 04",
-      "status": "VERLETZT"
-    },
-    "34008": {
-      "reason": "Krankheit",
-      "lastNewsText": "Rückkehr: Fraglich",
-      "ligainsiderPlayerId": "",
-      "playerName": "Can Uzun",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-12-01T23:00:00Z",
-      "abfrageTimestamp": "2026-12-02T14:47:07.149729200Z",
-      "sinceString": "Fraglich",
-      "comunioPlayerId": "34008",
-      "playerLink": "",
-      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
-      "quelle": "wettbasis",
-      "club": "Eintracht Frankfurt",
       "status": "VERLETZT"
     },
     "34403": {
@@ -1601,7 +1610,7 @@
       "status": "VERLETZT"
     }
   },
-  "lastUpdate": "2026-12-02T14:47:15.689147800Z",
+  "lastUpdate": "2026-12-03T22:43:44.272745741Z",
   "history": {
     "33808": [
       {
@@ -1794,6 +1803,23 @@
         "status": "VERLETZT"
       }
     ],
+    "32841": [{
+      "reason": "Bauchbeschwerden",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "ligainsiderPlayerId": "",
+      "playerName": "Alexander Meyer",
+      "statusChangeString": "03.12.2026",
+      "sinceTimestamp": "2026-12-01T23:00:00Z",
+      "abfrageTimestamp": "2026-12-02T14:47:07.149729200Z",
+      "sinceString": "Fraglich",
+      "statusChangeTimestamp": "2026-12-02T23:00:00Z",
+      "comunioPlayerId": "32841",
+      "playerLink": "",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "Borussia Dortmund",
+      "status": "VERLETZT"
+    }],
     "32445": [{
       "reason": "Trauerfall",
       "lastNewsText": "",
@@ -6242,23 +6268,42 @@
         "status": "NICHT_IM_KADER"
       }
     ],
-    "34008": [{
-      "reason": "Trainingsrückstand",
-      "lastNewsText": "",
-      "ligainsiderPlayerId": "35949",
-      "playerName": "Can Uzun",
-      "statusChangeString": "30.11.2026",
-      "sinceTimestamp": "2026-11-28T23:00:00Z",
-      "abfrageTimestamp": "2026-11-29T06:16:32.993627999Z",
-      "sinceString": "",
-      "statusChangeTimestamp": "2026-11-29T23:00:00Z",
-      "comunioPlayerId": "34008",
-      "playerLink": "https://www.ligainsider.de/can-uzun_35949/",
-      "lastNewsLink": "",
-      "quelle": "ligainsider",
-      "club": "Eintracht Frankfurt",
-      "status": "NICHT_IM_KADER"
-    }],
+    "34008": [
+      {
+        "reason": "Trainingsrückstand",
+        "lastNewsText": "",
+        "ligainsiderPlayerId": "35949",
+        "playerName": "Can Uzun",
+        "statusChangeString": "30.11.2026",
+        "sinceTimestamp": "2026-11-28T23:00:00Z",
+        "abfrageTimestamp": "2026-11-29T06:16:32.993627999Z",
+        "sinceString": "",
+        "statusChangeTimestamp": "2026-11-29T23:00:00Z",
+        "comunioPlayerId": "34008",
+        "playerLink": "https://www.ligainsider.de/can-uzun_35949/",
+        "lastNewsLink": "",
+        "quelle": "ligainsider",
+        "club": "Eintracht Frankfurt",
+        "status": "NICHT_IM_KADER"
+      },
+      {
+        "reason": "Krankheit",
+        "lastNewsText": "Rückkehr: Fraglich",
+        "ligainsiderPlayerId": "",
+        "playerName": "Can Uzun",
+        "statusChangeString": "03.12.2026",
+        "sinceTimestamp": "2026-12-01T23:00:00Z",
+        "abfrageTimestamp": "2026-12-02T14:47:07.149729200Z",
+        "sinceString": "Fraglich",
+        "statusChangeTimestamp": "2026-12-02T23:00:00Z",
+        "comunioPlayerId": "34008",
+        "playerLink": "",
+        "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+        "quelle": "wettbasis",
+        "club": "Eintracht Frankfurt",
+        "status": "VERLETZT"
+      }
+    ],
     "33831": [{
       "reason": "",
       "lastNewsText": "Wöber fällt bis auf Weiteres aus",
