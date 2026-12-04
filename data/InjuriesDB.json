@@ -129,16 +129,19 @@
       "status": "VERLETZT"
     },
     "34500": {
-      "comunioPlayerId": "34500",
       "reason": "Muskuläre Probleme",
-      "playerLink": "https://www.ligainsider.de/fritz-fleck_38537/",
+      "lastNewsText": "",
       "ligainsiderPlayerId": "38537",
       "playerName": "Fritz Fleck",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-02T23:00:00Z",
       "abfrageTimestamp": "2026-12-03T22:43:37.419221156Z",
+      "sinceString": "Gestern",
+      "comunioPlayerId": "34500",
+      "playerLink": "https://www.ligainsider.de/fritz-fleck_38537/",
+      "lastNewsLink": "",
       "quelle": "ligainsider",
       "club": "Borussia Mönchengladbach",
-      "sinceString": "Gestern",
       "status": "VERLETZT"
     },
     "34466": {
@@ -333,22 +336,6 @@
       "lastNewsLink": "https://www.ligainsider.de/chrislain-matsima_26695/matsima-verletzt-sich-im-fca-training-420611/",
       "quelle": "ligainsider",
       "club": "FC Augsburg",
-      "status": "VERLETZT"
-    },
-    "33923": {
-      "reason": "Wadenverletzung",
-      "lastNewsText": "Rückkehr: Fraglich",
-      "ligainsiderPlayerId": "26702",
-      "playerName": "Marco Grüll",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-11-23T23:00:00Z",
-      "abfrageTimestamp": "2026-11-24T06:16:38.912907498Z",
-      "sinceString": "Fraglich",
-      "comunioPlayerId": "33923",
-      "playerLink": "https://www.ligainsider.de/marco-gruell_26702/",
-      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
-      "quelle": "wettbasis",
-      "club": "Werder Bremen",
       "status": "VERLETZT"
     },
     "33008": {
@@ -656,6 +643,19 @@
       "club": "FC Bayern München",
       "status": "VERLETZT"
     },
+    "34438": {
+      "comunioPlayerId": "34438",
+      "reason": "Muskelverletzung",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "playerName": "Calvin Brackelmann",
+      "sinceTimestamp": "2026-12-03T23:00:00Z",
+      "abfrageTimestamp": "2026-12-04T06:15:51.328324841Z",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "Augsburg",
+      "sinceString": "Fraglich",
+      "status": "VERLETZT"
+    },
     "34140": {
       "reason": "Muskelverletzung Oberschenkel",
       "lastNewsText": "Rückkehr: Ende November 2026",
@@ -721,16 +721,19 @@
       "status": "VERLETZT"
     },
     "33335": {
-      "comunioPlayerId": "33335",
       "reason": "Knöchelverletzung",
       "lastNewsText": "Rückkehr: Fraglich",
+      "ligainsiderPlayerId": "",
       "playerName": "Ritsu Doan",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-02T23:00:00Z",
       "abfrageTimestamp": "2026-12-03T22:43:37.663844849Z",
+      "sinceString": "Fraglich",
+      "comunioPlayerId": "33335",
+      "playerLink": "",
       "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "wettbasis",
       "club": "Eintracht Frankfurt",
-      "sinceString": "Fraglich",
       "status": "VERLETZT"
     },
     "34389": {
@@ -974,6 +977,19 @@
       "club": "Schalke 04",
       "status": "VERLETZT"
     },
+    "34019": {
+      "comunioPlayerId": "34019",
+      "reason": "Knieverletzung",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "playerName": "Oscar Höjlund",
+      "sinceTimestamp": "2026-12-03T23:00:00Z",
+      "abfrageTimestamp": "2026-12-04T06:15:51.336680294Z",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "Eintracht Frankfurt",
+      "sinceString": "Fraglich",
+      "status": "VERLETZT"
+    },
     "34017": {
       "reason": "Knieverletzung",
       "lastNewsText": "Rückkehr: Anfang Dezember 2026",
@@ -1057,10 +1073,11 @@
       "status": "VERLETZT"
     },
     "34016": {
-      "reason": "",
+      "reason": "Knöchelverletzung",
       "lastNewsText": "Campbell fällt gegen Stuttgart aus",
       "ligainsiderPlayerId": "36946",
       "playerName": "Cole Campbell",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-11-27T23:00:00Z",
       "abfrageTimestamp": "2026-12-03T22:43:37.452614294Z",
       "sinceString": "5 Tagen",
@@ -1610,7 +1627,7 @@
       "status": "VERLETZT"
     }
   },
-  "lastUpdate": "2026-12-03T22:43:44.272745741Z",
+  "lastUpdate": "2026-12-04T06:15:57.967637646Z",
   "history": {
     "33808": [
       {
@@ -2872,6 +2889,23 @@
         "status": "VERLETZT"
       }
     ],
+    "33923": [{
+      "reason": "Wadenverletzung",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "ligainsiderPlayerId": "26702",
+      "playerName": "Marco Grüll",
+      "statusChangeString": "04.12.2026",
+      "sinceTimestamp": "2026-11-23T23:00:00Z",
+      "abfrageTimestamp": "2026-11-24T06:16:38.912907498Z",
+      "sinceString": "Fraglich",
+      "statusChangeTimestamp": "2026-12-03T23:00:00Z",
+      "comunioPlayerId": "33923",
+      "playerLink": "https://www.ligainsider.de/marco-gruell_26702/",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "Werder Bremen",
+      "status": "VERLETZT"
+    }],
     "33008": [{
       "reason": "Kreuzbandriss",
       "lastNewsText": "",
