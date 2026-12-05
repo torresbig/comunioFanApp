@@ -1397,11 +1397,18 @@
       "timestamp": "2026-11-11T09:01:36.611970406Z"
     }
   ],
-  "2026-12-05": [{
-    "errorType": "LIGAINSIDERSTATUS",
-    "message": "Spieler wurde nicht gefunden! Spieler Anton Donkor | Club: FC Schalke 04 | Quelle: ligainsider",
-    "timestamp": "2026-12-05T06:15:51.509477780Z"
-  }],
+  "2026-12-05": [
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Spieler wurde nicht gefunden! Spieler Anton Donkor | Club: FC Schalke 04 | Quelle: ligainsider",
+      "timestamp": "2026-12-05T06:15:51.509477780Z"
+    },
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Spieler wurde nicht gefunden! Spieler Max Grüger | Club: FC Schalke 04 | Quelle: ligainsider",
+      "timestamp": "2026-12-05T06:15:53.227318857Z"
+    }
+  ],
   "2026-11-10": [
     {
       "methode": "",
