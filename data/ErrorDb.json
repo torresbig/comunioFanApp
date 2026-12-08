@@ -1336,6 +1336,11 @@
       "timestamp": "2026-12-08T10:00:52.496162915Z"
     },
     {
+      "errorType": "GITHUB_LOADER_DATEN_FEHLEN",
+      "message": "Warnung: URL enthält 'null' in der Community-ID. Möglicherweise ist die Community-ID nicht korrekt gesetzt: https://raw.githubusercontent.com/torresbig/comunioFanApp/main/data/UserdatenbankJson_null.txt",
+      "timestamp": "2026-12-08T10:01:31.555764627Z"
+    },
+    {
       "methode": "",
       "acception": "",
       "errorType": "LIGAINSIDERSTATUS",
