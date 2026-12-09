@@ -48,22 +48,6 @@
       "club": "FC Bayern München",
       "status": "ROTE_KARTE"
     },
-    "32720": {
-      "reason": "Knieverletzung",
-      "lastNewsText": "Rückkehr: Fraglich",
-      "ligainsiderPlayerId": "11541",
-      "playerName": "Dayot Upamecano",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-12-01T23:00:00Z",
-      "abfrageTimestamp": "2026-12-02T14:47:07.148245700Z",
-      "sinceString": "Fraglich",
-      "comunioPlayerId": "32720",
-      "playerLink": "https://www.ligainsider.de/dayot-upamecano_11541/",
-      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
-      "quelle": "wettbasis",
-      "club": "Bayern München",
-      "status": "VERLETZT"
-    },
     "34347": {
       "reason": "Meniskusverletzung",
       "lastNewsText": "OP nötig: Inácio fällt monatelang aus",
@@ -193,20 +177,21 @@
       "status": "VERLETZT"
     },
     "33778": {
-      "reason": "Schlüsselbeinbruch",
-      "lastNewsText": "",
+      "reason": "",
+      "lastNewsText": "Ullrich arbeitet auf dem Platz am Comeback",
       "ligainsiderPlayerId": "27518",
       "playerName": "Lukas Ullrich",
-      "statusChangeString": "",
+      "statusChangeString": "09.12.2026",
       "sinceTimestamp": "2026-11-05T23:00:00Z",
       "abfrageTimestamp": "2026-11-08T09:01:32.628216885Z",
-      "sinceString": "2 Tagen",
+      "sinceString": "1 Monat und 3 Tagen",
+      "statusChangeTimestamp": "2026-12-08T23:00:00Z",
       "comunioPlayerId": "33778",
       "playerLink": "https://www.ligainsider.de/lukas-ullrich_27518/",
-      "lastNewsLink": "",
+      "lastNewsLink": "https://www.ligainsider.de/lukas-ullrich_27518/ullrich-arbeitet-auf-dem-platz-am-comeback-421843/",
       "quelle": "ligainsider",
       "club": "Borussia Mönchengladbach",
-      "status": "VERLETZT"
+      "status": "AUFBAUTRAINING"
     },
     "34504": {
       "reason": "Kreuzbandriss",
@@ -900,21 +885,20 @@
       "club": "1. FC Union Berlin",
       "status": "VERLETZT"
     },
-    "32190": {
-      "reason": "anterior-cruciate-ligament",
-      "lastNewsText": "Rückkehr: Ende Dezember 2026",
-      "ligainsiderPlayerId": "",
-      "playerName": "Ayman Gulasi",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-11-22T23:00:00Z",
-      "abfrageTimestamp": "2026-11-23T15:25:24.907823300Z",
-      "sinceString": "Ende Dezember 2026",
-      "comunioPlayerId": "32190",
-      "playerLink": "",
-      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
-      "quelle": "wettbasis",
-      "club": "Schalke 04",
-      "status": "VERLETZT"
+    "34492": {
+      "reason": "",
+      "lastNewsText": "Hashioka fehlt mindestens zwei weitere Wochen",
+      "ligainsiderPlayerId": "36955",
+      "playerName": "Daiki Hashioka",
+      "sinceTimestamp": "2026-11-01T23:00:00Z",
+      "abfrageTimestamp": "2026-12-09T06:15:51.573660740Z",
+      "sinceString": "1 Monat und 1 Woche",
+      "comunioPlayerId": "34492",
+      "playerLink": "https://www.ligainsider.de/daiki-hashioka_36955/",
+      "lastNewsLink": "https://www.ligainsider.de/daiki-hashioka_36955/hashioka-fehlt-mindestens-zwei-weitere-wochen-421109/",
+      "quelle": "ligainsider",
+      "club": "Borussia Mönchengladbach",
+      "status": "AUFBAUTRAINING"
     },
     "34019": {
       "reason": "Knieverletzung",
@@ -1094,6 +1078,19 @@
       "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "wettbasis",
       "club": "Augsburg",
+      "status": "VERLETZT"
+    },
+    "33208": {
+      "comunioPlayerId": "33208",
+      "reason": "Krankheit",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "playerName": "Maximilian Beier",
+      "sinceTimestamp": "2026-12-08T23:00:00Z",
+      "abfrageTimestamp": "2026-12-09T06:15:51.823542389Z",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "Borussia Dortmund",
+      "sinceString": "Fraglich",
       "status": "VERLETZT"
     },
     "31929": {
@@ -1289,6 +1286,19 @@
       "club": "Borussia Dortmund",
       "status": "VERLETZT"
     },
+    "34001": {
+      "comunioPlayerId": "34001",
+      "reason": "Schlagverletzung",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "playerName": "Ramon Hendriks",
+      "sinceTimestamp": "2026-12-08T23:00:00Z",
+      "abfrageTimestamp": "2026-12-09T06:15:51.866318021Z",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "VfB Stuttgart",
+      "sinceString": "Fraglich",
+      "status": "VERLETZT"
+    },
     "33718": {
       "reason": "Oberschenkelverletzung",
       "lastNewsText": "Rückkehr: Anfang Dezember 2026",
@@ -1402,21 +1412,18 @@
       "club": "1. FC Köln",
       "status": "VERLETZT"
     },
-    "33141": {
-      "reason": "Krankheit",
-      "lastNewsText": "Rückkehr: Fraglich",
-      "ligainsiderPlayerId": "18478",
-      "playerName": "Julian Ryerson",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-12-04T23:00:00Z",
-      "abfrageTimestamp": "2026-12-07T06:15:53.538761115Z",
-      "sinceString": "2 Tagen",
-      "comunioPlayerId": "33141",
-      "playerLink": "https://www.ligainsider.de/julian-ryerson_18478/",
-      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+    "34470": {
+      "comunioPlayerId": "34470",
+      "reason": "Trainingsrückstand",
+      "playerLink": "https://www.ligainsider.de/jan-leszczynski_38925/",
+      "ligainsiderPlayerId": "38925",
+      "playerName": "Jan Leszczyński",
+      "sinceTimestamp": "2026-12-08T23:00:00Z",
+      "abfrageTimestamp": "2026-12-09T06:15:51.574651667Z",
       "quelle": "ligainsider",
-      "club": "Borussia Dortmund",
-      "status": "VERLETZT"
+      "club": "Borussia Mönchengladbach",
+      "sinceString": "",
+      "status": "NICHT_IM_KADER"
     },
     "32696": {
       "reason": "Oberschenkelzerrung",
@@ -1499,6 +1506,19 @@
       "club": "Borussia Dortmund",
       "status": "VERLETZT"
     },
+    "32452": {
+      "comunioPlayerId": "32452",
+      "reason": "Krankheit",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "playerName": "Waldemar Anton",
+      "sinceTimestamp": "2026-12-08T23:00:00Z",
+      "abfrageTimestamp": "2026-12-09T06:15:51.823882743Z",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "Borussia Dortmund",
+      "sinceString": "Fraglich",
+      "status": "VERLETZT"
+    },
     "34474": {
       "reason": "Außenmeniskusverletzung",
       "lastNewsText": "Rückkehr: Ende November 2026",
@@ -1567,7 +1587,7 @@
       "status": "VERLETZT"
     }
   },
-  "lastUpdate": "2026-12-08T06:15:56.833854285Z",
+  "lastUpdate": "2026-12-09T06:15:57.609336525Z",
   "history": {
     "34187": [
       {
@@ -1931,6 +1951,23 @@
       "quelle": "comunio",
       "club": "",
       "status": "VERLETZT"
+    }],
+    "33778": [{
+      "reason": "",
+      "lastNewsText": "Ullrich arbeitet auf dem Platz am Comeback",
+      "ligainsiderPlayerId": "27518",
+      "playerName": "Lukas Ullrich",
+      "statusChangeString": "09.12.2026",
+      "sinceTimestamp": "2026-11-05T23:00:00Z",
+      "abfrageTimestamp": "2026-11-08T09:01:32.628216885Z",
+      "sinceString": "1 Monat und 3 Tagen",
+      "statusChangeTimestamp": "2026-12-08T23:00:00Z",
+      "comunioPlayerId": "33778",
+      "playerLink": "https://www.ligainsider.de/lukas-ullrich_27518/",
+      "lastNewsLink": "https://www.ligainsider.de/lukas-ullrich_27518/ullrich-arbeitet-auf-dem-platz-am-comeback-421843/",
+      "quelle": "ligainsider",
+      "club": "Borussia Mönchengladbach",
+      "status": "AUFBAUTRAINING"
     }],
     "34504": [{
       "reason": "",
@@ -3647,23 +3684,42 @@
         "status": "VERLETZT"
       }
     ],
-    "32190": [{
-      "reason": "Muskuläre Probleme",
-      "lastNewsText": "",
-      "ligainsiderPlayerId": "2676",
-      "playerName": "Kenan Karaman",
-      "statusChangeString": "26.10.2026",
-      "sinceTimestamp": "2026-10-22T22:00:00Z",
-      "abfrageTimestamp": "2026-10-23T08:00:44.953095654Z",
-      "sinceString": "Gestern",
-      "statusChangeTimestamp": "2026-10-25T23:00:00Z",
-      "comunioPlayerId": "32190",
-      "playerLink": "https://www.ligainsider.de/kenan-karaman_2676/",
-      "lastNewsLink": "",
-      "quelle": "ligainsider",
-      "club": "FC Schalke 04",
-      "status": "VERLETZT"
-    }],
+    "32190": [
+      {
+        "reason": "Muskuläre Probleme",
+        "lastNewsText": "",
+        "ligainsiderPlayerId": "2676",
+        "playerName": "Kenan Karaman",
+        "statusChangeString": "26.10.2026",
+        "sinceTimestamp": "2026-10-22T22:00:00Z",
+        "abfrageTimestamp": "2026-10-23T08:00:44.953095654Z",
+        "sinceString": "Gestern",
+        "statusChangeTimestamp": "2026-10-25T23:00:00Z",
+        "comunioPlayerId": "32190",
+        "playerLink": "https://www.ligainsider.de/kenan-karaman_2676/",
+        "lastNewsLink": "",
+        "quelle": "ligainsider",
+        "club": "FC Schalke 04",
+        "status": "VERLETZT"
+      },
+      {
+        "reason": "anterior-cruciate-ligament",
+        "lastNewsText": "Rückkehr: Ende Dezember 2026",
+        "ligainsiderPlayerId": "",
+        "playerName": "Ayman Gulasi",
+        "statusChangeString": "09.12.2026",
+        "sinceTimestamp": "2026-11-22T23:00:00Z",
+        "abfrageTimestamp": "2026-11-23T15:25:24.907823300Z",
+        "sinceString": "Ende Dezember 2026",
+        "statusChangeTimestamp": "2026-12-08T23:00:00Z",
+        "comunioPlayerId": "32190",
+        "playerLink": "",
+        "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+        "quelle": "wettbasis",
+        "club": "Schalke 04",
+        "status": "VERLETZT"
+      }
+    ],
     "34019": [{
       "reason": "Muskelprellung Oberschenkel",
       "lastNewsText": "",
@@ -4619,6 +4675,23 @@
         "status": "VERLETZT"
       }
     ],
+    "33141": [{
+      "reason": "Krankheit",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "ligainsiderPlayerId": "18478",
+      "playerName": "Julian Ryerson",
+      "statusChangeString": "09.12.2026",
+      "sinceTimestamp": "2026-12-04T23:00:00Z",
+      "abfrageTimestamp": "2026-12-07T06:15:53.538761115Z",
+      "sinceString": "2 Tagen",
+      "statusChangeTimestamp": "2026-12-08T23:00:00Z",
+      "comunioPlayerId": "33141",
+      "playerLink": "https://www.ligainsider.de/julian-ryerson_18478/",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "ligainsider",
+      "club": "Borussia Dortmund",
+      "status": "VERLETZT"
+    }],
     "33021": [
       {
         "reason": "",
@@ -5256,6 +5329,23 @@
       "lastNewsLink": "https://www.ligainsider.de/jano-ter-horst_36702/ter-horst-fehlt-paderborn-erkaeltet-421680/",
       "quelle": "ligainsider",
       "club": "SC Paderborn 07",
+      "status": "VERLETZT"
+    }],
+    "32720": [{
+      "reason": "Knieverletzung",
+      "lastNewsText": "Rückkehr: Fraglich",
+      "ligainsiderPlayerId": "11541",
+      "playerName": "Dayot Upamecano",
+      "statusChangeString": "09.12.2026",
+      "sinceTimestamp": "2026-12-01T23:00:00Z",
+      "abfrageTimestamp": "2026-12-02T14:47:07.148245700Z",
+      "sinceString": "Fraglich",
+      "statusChangeTimestamp": "2026-12-08T23:00:00Z",
+      "comunioPlayerId": "32720",
+      "playerLink": "https://www.ligainsider.de/dayot-upamecano_11541/",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "Bayern München",
       "status": "VERLETZT"
     }],
     "32841": [{
