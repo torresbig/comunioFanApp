@@ -1,27 +1,22 @@
 {
   "matchday": 13,
-  "lastUpdate": "2026-12-10T06:19:17.847153576Z",
+  "lastUpdate": "2026-12-10T10:03:49.692544311Z",
   "possibleFormationMap": {
     "68": [
       {
-        "comunioPlayerId": "34331",
-        "playerLink": "https://www.ligainsider.de/rodrigo-ribeiro_27435/",
-        "playerName": "Ribeiro",
+        "comunioPlayerId": "32546",
+        "playerLink": "https://www.ligainsider.de/marius-wolf_5670/",
+        "playerName": "Wolf",
         "clubId": "21",
-        "playerNote": "4,2",
+        "playerNote": "3,3",
         "last5MatchStatus": [
           {"1": "SUBIN"},
-          {"2": "START"},
-          {"3": "BANK"},
-          {"4": "SUBIN"},
-          {"5": "START"},
-          {"6": "START"},
-          {"7": "BANK"},
-          {"8": "START"},
-          {"9": "START"},
-          {"10": "SUBIN"}
+          {"2": "BANK"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
         ],
-        "playerId": "27435"
+        "playerId": "5670"
       },
       {
         "comunioPlayerId": "34522",
@@ -37,21 +32,6 @@
           {"5": "START"}
         ],
         "playerId": "39047"
-      },
-      {
-        "comunioPlayerId": "33997",
-        "playerLink": "https://www.ligainsider.de/fabian-rieder_25579/",
-        "playerName": "Rieder",
-        "clubId": "21",
-        "playerNote": "2,8",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "25579"
       },
       {
         "comunioPlayerId": "33211",
@@ -74,29 +54,9 @@
         "playerId": "22010"
       },
       {
-        "comunioPlayerId": "34438",
-        "playerLink": "https://www.ligainsider.de/calvin-brackelmann_12771/",
-        "playerName": "Brackelmann",
-        "clubId": "21",
-        "playerNote": "3,4",
-        "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "NOTINTEAM"},
-          {"3": "NOTINTEAM"},
-          {"4": "START"},
-          {"5": "START"},
-          {"6": "BANK"},
-          {"7": "SUBIN"},
-          {"8": "START"},
-          {"9": "SUBIN"},
-          {"10": "SUBIN"}
-        ],
-        "playerId": "12771"
-      },
-      {
-        "comunioPlayerId": "34106",
-        "playerLink": "https://www.ligainsider.de/hennes-behrens_37221/",
-        "playerName": "Behrens",
+        "comunioPlayerId": "33564",
+        "playerLink": "https://www.ligainsider.de/anton-kade_26138/",
+        "playerName": "Kade",
         "clubId": "21",
         "playerNote": "3,6",
         "last5MatchStatus": [
@@ -106,22 +66,7 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "37221"
-      },
-      {
-        "comunioPlayerId": "34171",
-        "playerLink": "https://www.ligainsider.de/robin-fellhauer_24864/",
-        "playerName": "Fellhauer",
-        "clubId": "21",
-        "playerNote": "3,8",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "24864"
+        "playerId": "26138"
       },
       {
         "comunioPlayerId": "32877",
@@ -139,24 +84,24 @@
         "playerId": "18728"
       },
       {
-        "comunioPlayerId": "32546",
-        "playerLink": "https://www.ligainsider.de/marius-wolf_5670/",
-        "playerName": "Wolf",
+        "comunioPlayerId": "33997",
+        "playerLink": "https://www.ligainsider.de/fabian-rieder_25579/",
+        "playerName": "Rieder",
         "clubId": "21",
-        "playerNote": "3,3",
+        "playerNote": "2,8",
         "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "BANK"},
+          {"1": "START"},
+          {"2": "START"},
           {"3": "START"},
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "5670"
+        "playerId": "25579"
       },
       {
-        "comunioPlayerId": "33564",
-        "playerLink": "https://www.ligainsider.de/anton-kade_26138/",
-        "playerName": "Kade",
+        "comunioPlayerId": "34106",
+        "playerLink": "https://www.ligainsider.de/hennes-behrens_37221/",
+        "playerName": "Behrens",
         "clubId": "21",
         "playerNote": "3,6",
         "last5MatchStatus": [
@@ -166,7 +111,42 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "26138"
+        "playerId": "37221"
+      },
+      {
+        "comunioPlayerId": "34331",
+        "playerLink": "https://www.ligainsider.de/rodrigo-ribeiro_27435/",
+        "playerName": "Ribeiro",
+        "clubId": "21",
+        "playerNote": "4,2",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "START"},
+          {"3": "BANK"},
+          {"4": "SUBIN"},
+          {"5": "START"},
+          {"6": "START"},
+          {"7": "BANK"},
+          {"8": "START"},
+          {"9": "START"},
+          {"10": "SUBIN"}
+        ],
+        "playerId": "27435"
+      },
+      {
+        "comunioPlayerId": "34171",
+        "playerLink": "https://www.ligainsider.de/robin-fellhauer_24864/",
+        "playerName": "Fellhauer",
+        "clubId": "21",
+        "playerNote": "3,8",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "24864"
       },
       {
         "comunioPlayerId": "34063",
@@ -192,44 +172,29 @@
           {"15": "BANK"}
         ],
         "playerId": "20630"
-      }
-    ],
-    "13": [
-      {
-        "comunioPlayerId": "34323",
-        "playerLink": "https://www.ligainsider.de/jahmai-simpson-pusey_38128/",
-        "playerName": "Simpson-Pusey",
-        "clubId": "15",
-        "playerNote": "3,6",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "38128"
       },
       {
-        "comunioPlayerId": "34512",
-        "playerLink": "https://www.ligainsider.de/mikey-moore_38448/",
-        "playerName": "Moore",
-        "clubId": "15",
-        "playerNote": "3,7",
+        "comunioPlayerId": "34438",
+        "playerLink": "https://www.ligainsider.de/calvin-brackelmann_12771/",
+        "playerName": "Brackelmann",
+        "clubId": "21",
+        "playerNote": "3,4",
         "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "START"},
-          {"3": "START"},
+          {"1": "NOTINTEAM"},
+          {"2": "NOTINTEAM"},
+          {"3": "NOTINTEAM"},
           {"4": "START"},
           {"5": "START"},
-          {"6": "NOTINTEAM"},
-          {"7": "NOTINTEAM"},
-          {"8": "BANK"},
+          {"6": "BANK"},
+          {"7": "SUBIN"},
+          {"8": "START"},
           {"9": "SUBIN"},
           {"10": "SUBIN"}
         ],
-        "playerId": "38448"
-      },
+        "playerId": "12771"
+      }
+    ],
+    "13": [
       {
         "comunioPlayerId": "33185",
         "playerLink": "https://www.ligainsider.de/jan-thielmann_21998/",
@@ -244,26 +209,6 @@
           {"5": "START"}
         ],
         "playerId": "21998"
-      },
-      {
-        "comunioPlayerId": "32881",
-        "playerLink": "https://www.ligainsider.de/linton-maina_18217/",
-        "playerName": "Maina",
-        "clubId": "15",
-        "playerNote": "3,6",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "SUBIN"},
-          {"6": "START"},
-          {"7": "START"},
-          {"8": "SUBIN"},
-          {"9": "START"},
-          {"10": "START"}
-        ],
-        "playerId": "18217"
       },
       {
         "comunioPlayerId": "34241",
@@ -296,24 +241,74 @@
         "playerId": "38936"
       },
       {
-        "comunioPlayerId": "32356",
-        "playerLink": "https://www.ligainsider.de/marvin-schwaebe_2626/",
-        "playerName": "Schwäbe",
+        "comunioPlayerId": "34323",
+        "playerLink": "https://www.ligainsider.de/jahmai-simpson-pusey_38128/",
+        "playerName": "Simpson-Pusey",
         "clubId": "15",
-        "playerNote": "3,0",
+        "playerNote": "3,6",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "38128"
+      },
+      {
+        "comunioPlayerId": "34139",
+        "playerLink": "https://www.ligainsider.de/said-el-mala_38546/",
+        "playerName": "S. El Mala",
+        "clubId": "15",
+        "playerNote": "3,5",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "38546"
+      },
+      {
+        "comunioPlayerId": "34196",
+        "playerLink": "https://www.ligainsider.de/isak-johannesson_35249/",
+        "playerName": "Jóhannesson",
+        "clubId": "15",
+        "playerNote": "4,1",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "SUBIN"},
+          {"3": "SUBIN"},
+          {"4": "SUBIN"},
           {"5": "START"},
           {"6": "BANK"},
           {"7": "BANK"},
-          {"8": "BANK"},
-          {"9": "BANK"},
-          {"10": "BANK"}
+          {"8": "START"},
+          {"9": "SUBIN"},
+          {"10": "START"}
         ],
-        "playerId": "2626"
+        "playerId": "35249"
+      },
+      {
+        "comunioPlayerId": "34512",
+        "playerLink": "https://www.ligainsider.de/mikey-moore_38448/",
+        "playerName": "Moore",
+        "clubId": "15",
+        "playerNote": "3,7",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"},
+          {"6": "NOTINTEAM"},
+          {"7": "NOTINTEAM"},
+          {"8": "BANK"},
+          {"9": "SUBIN"},
+          {"10": "SUBIN"}
+        ],
+        "playerId": "38448"
       },
       {
         "comunioPlayerId": "33130",
@@ -346,57 +341,47 @@
         "playerId": "12284"
       },
       {
-        "comunioPlayerId": "34196",
-        "playerLink": "https://www.ligainsider.de/isak-johannesson_35249/",
-        "playerName": "Jóhannesson",
+        "comunioPlayerId": "32881",
+        "playerLink": "https://www.ligainsider.de/linton-maina_18217/",
+        "playerName": "Maina",
         "clubId": "15",
-        "playerNote": "4,1",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "SUBIN"},
-          {"3": "SUBIN"},
-          {"4": "SUBIN"},
-          {"5": "START"},
-          {"6": "BANK"},
-          {"7": "BANK"},
-          {"8": "START"},
-          {"9": "SUBIN"},
-          {"10": "START"}
-        ],
-        "playerId": "35249"
-      },
-      {
-        "comunioPlayerId": "34139",
-        "playerLink": "https://www.ligainsider.de/said-el-mala_38546/",
-        "playerName": "S. El Mala",
-        "clubId": "15",
-        "playerNote": "3,5",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "38546"
-      }
-    ],
-    "14": [
-      {
-        "comunioPlayerId": "33747",
-        "playerLink": "https://www.ligainsider.de/dennis-seimen_35226/",
-        "playerName": "Seimen",
-        "clubId": "12",
         "playerNote": "3,6",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
-          {"5": "START"}
+          {"5": "SUBIN"},
+          {"6": "START"},
+          {"7": "START"},
+          {"8": "SUBIN"},
+          {"9": "START"},
+          {"10": "START"}
         ],
-        "playerId": "35226"
+        "playerId": "18217"
       },
+      {
+        "comunioPlayerId": "32356",
+        "playerLink": "https://www.ligainsider.de/marvin-schwaebe_2626/",
+        "playerName": "Schwäbe",
+        "clubId": "15",
+        "playerNote": "3,0",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"},
+          {"6": "BANK"},
+          {"7": "BANK"},
+          {"8": "BANK"},
+          {"9": "BANK"},
+          {"10": "BANK"}
+        ],
+        "playerId": "2626"
+      }
+    ],
+    "14": [
       {
         "comunioPlayerId": "34288",
         "playerLink": "https://www.ligainsider.de/bilal-el-khannouss_37086/",
@@ -416,6 +401,41 @@
           {"10": "SUBIN"}
         ],
         "playerId": "37086"
+      },
+      {
+        "comunioPlayerId": "34001",
+        "playerLink": "https://www.ligainsider.de/ramon-hendriks_23957/",
+        "playerName": "Hendriks",
+        "clubId": "12",
+        "playerNote": "3,5",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"},
+          {"6": "SUBIN"},
+          {"7": "BANK"},
+          {"8": "BANK"},
+          {"9": "BANK"},
+          {"10": "START"}
+        ],
+        "playerId": "23957"
+      },
+      {
+        "comunioPlayerId": "33747",
+        "playerLink": "https://www.ligainsider.de/dennis-seimen_35226/",
+        "playerName": "Seimen",
+        "clubId": "12",
+        "playerNote": "3,6",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "35226"
       },
       {
         "comunioPlayerId": "33411",
@@ -443,6 +463,21 @@
         "playerId": "21336"
       },
       {
+        "comunioPlayerId": "33437",
+        "playerLink": "https://www.ligainsider.de/angelo-stiller_20766/",
+        "playerName": "Stiller",
+        "clubId": "12",
+        "playerNote": "3,7",
+        "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "NOTINTEAM"},
+          {"3": "NOTINTEAM"},
+          {"4": "SUBIN"},
+          {"5": "START"}
+        ],
+        "playerId": "20766"
+      },
+      {
         "comunioPlayerId": "33657",
         "playerLink": "https://www.ligainsider.de/dzenan-pejcinovic_26158/",
         "playerName": "Pejčinović",
@@ -463,19 +498,24 @@
         "playerId": "26158"
       },
       {
-        "comunioPlayerId": "34112",
-        "playerLink": "https://www.ligainsider.de/luca-jaquez_38305/",
-        "playerName": "Jaquez",
+        "comunioPlayerId": "33085",
+        "playerLink": "https://www.ligainsider.de/atakan-karazor_10442/",
+        "playerName": "Karazor",
         "clubId": "12",
         "playerNote": "3,6",
         "last5MatchStatus": [
           {"1": "START"},
-          {"2": "START"},
-          {"3": "NOTINTEAM"},
+          {"2": "SUBIN"},
+          {"3": "BANK"},
           {"4": "START"},
-          {"5": "START"}
+          {"5": "START"},
+          {"6": "START"},
+          {"7": "START"},
+          {"8": "START"},
+          {"9": "START"},
+          {"10": "START"}
         ],
-        "playerId": "38305"
+        "playerId": "10442"
       },
       {
         "comunioPlayerId": "32858",
@@ -491,26 +531,6 @@
           {"5": "START"}
         ],
         "playerId": "18542"
-      },
-      {
-        "comunioPlayerId": "34001",
-        "playerLink": "https://www.ligainsider.de/ramon-hendriks_23957/",
-        "playerName": "Hendriks",
-        "clubId": "12",
-        "playerNote": "3,5",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"},
-          {"6": "SUBIN"},
-          {"7": "BANK"},
-          {"8": "BANK"},
-          {"9": "BANK"},
-          {"10": "START"}
-        ],
-        "playerId": "23957"
       },
       {
         "comunioPlayerId": "32509",
@@ -538,39 +558,19 @@
         "playerId": "6206"
       },
       {
-        "comunioPlayerId": "33085",
-        "playerLink": "https://www.ligainsider.de/atakan-karazor_10442/",
-        "playerName": "Karazor",
+        "comunioPlayerId": "34112",
+        "playerLink": "https://www.ligainsider.de/luca-jaquez_38305/",
+        "playerName": "Jaquez",
         "clubId": "12",
         "playerNote": "3,6",
         "last5MatchStatus": [
           {"1": "START"},
-          {"2": "SUBIN"},
-          {"3": "BANK"},
-          {"4": "START"},
-          {"5": "START"},
-          {"6": "START"},
-          {"7": "START"},
-          {"8": "START"},
-          {"9": "START"},
-          {"10": "START"}
-        ],
-        "playerId": "10442"
-      },
-      {
-        "comunioPlayerId": "33437",
-        "playerLink": "https://www.ligainsider.de/angelo-stiller_20766/",
-        "playerName": "Stiller",
-        "clubId": "12",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "NOTINTEAM"},
+          {"2": "START"},
           {"3": "NOTINTEAM"},
-          {"4": "SUBIN"},
+          {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "20766"
+        "playerId": "38305"
       },
       {
         "comunioPlayerId": "33832",
@@ -589,6 +589,36 @@
       }
     ],
     "18": [
+      {
+        "comunioPlayerId": "33070",
+        "playerLink": "https://www.ligainsider.de/phillip-tietz_7480/",
+        "playerName": "Tietz",
+        "clubId": "17",
+        "playerNote": "3,3",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "SUBIN"},
+          {"3": "START"},
+          {"4": "SUBIN"},
+          {"5": "START"}
+        ],
+        "playerId": "7480"
+      },
+      {
+        "comunioPlayerId": "33356",
+        "playerLink": "https://www.ligainsider.de/eric-martel_20728/",
+        "playerName": "Martel",
+        "clubId": "17",
+        "playerNote": "3,8",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "SUBIN"},
+          {"3": "SUBIN"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "20728"
+      },
       {
         "comunioPlayerId": "32178",
         "playerLink": "https://www.ligainsider.de/phillipp-mwene_2723/",
@@ -610,34 +640,19 @@
         "playerId": "2723"
       },
       {
-        "comunioPlayerId": "32786",
-        "playerLink": "https://www.ligainsider.de/stefan-posch_12798/",
-        "playerName": "Posch",
+        "comunioPlayerId": "33577",
+        "playerLink": "https://www.ligainsider.de/anthony-caci_26102/",
+        "playerName": "Caci",
         "clubId": "17",
-        "playerNote": "3,9",
+        "playerNote": "3,3",
         "last5MatchStatus": [
           {"1": "START"},
-          {"2": "NOTINTEAM"},
+          {"2": "START"},
           {"3": "START"},
           {"4": "START"},
-          {"5": "START"},
-          {"6": "BANK"},
-          {"7": "BANK"},
-          {"8": "NOTINTEAM"},
-          {"9": "NOTINTEAM"},
-          {"10": "BANK"},
-          {"11": "BANK"},
-          {"12": "START"},
-          {"13": "BANK"},
-          {"14": "SUBIN"},
-          {"15": "SUBIN"},
-          {"16": "START"},
-          {"17": "SUBIN"},
-          {"18": "START"},
-          {"19": "SUBIN"},
-          {"20": "BANK"}
+          {"5": "START"}
         ],
-        "playerId": "12798"
+        "playerId": "26102"
       },
       {
         "comunioPlayerId": "34158",
@@ -675,64 +690,34 @@
         "playerId": "3298"
       },
       {
-        "comunioPlayerId": "32395",
-        "playerLink": "https://www.ligainsider.de/nadiem-amiri_5815/",
-        "playerName": "Amiri",
+        "comunioPlayerId": "32786",
+        "playerLink": "https://www.ligainsider.de/stefan-posch_12798/",
+        "playerName": "Posch",
         "clubId": "17",
-        "playerNote": "3,6",
+        "playerNote": "3,9",
         "last5MatchStatus": [
           {"1": "START"},
-          {"2": "START"},
+          {"2": "NOTINTEAM"},
           {"3": "START"},
           {"4": "START"},
-          {"5": "START"}
+          {"5": "START"},
+          {"6": "BANK"},
+          {"7": "BANK"},
+          {"8": "NOTINTEAM"},
+          {"9": "NOTINTEAM"},
+          {"10": "BANK"},
+          {"11": "BANK"},
+          {"12": "START"},
+          {"13": "BANK"},
+          {"14": "SUBIN"},
+          {"15": "SUBIN"},
+          {"16": "START"},
+          {"17": "SUBIN"},
+          {"18": "START"},
+          {"19": "SUBIN"},
+          {"20": "BANK"}
         ],
-        "playerId": "5815"
-      },
-      {
-        "comunioPlayerId": "33577",
-        "playerLink": "https://www.ligainsider.de/anthony-caci_26102/",
-        "playerName": "Caci",
-        "clubId": "17",
-        "playerNote": "3,3",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "26102"
-      },
-      {
-        "comunioPlayerId": "33070",
-        "playerLink": "https://www.ligainsider.de/phillip-tietz_7480/",
-        "playerName": "Tietz",
-        "clubId": "17",
-        "playerNote": "3,3",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "SUBIN"},
-          {"3": "START"},
-          {"4": "SUBIN"},
-          {"5": "START"}
-        ],
-        "playerId": "7480"
-      },
-      {
-        "comunioPlayerId": "34454",
-        "playerLink": "https://www.ligainsider.de/fabio-gruber_26579/",
-        "playerName": "Gruber",
-        "clubId": "17",
-        "playerNote": "3,4",
-        "last5MatchStatus": [
-          {"1": "BANK"},
-          {"2": "START"},
-          {"3": "BANK"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "26579"
+        "playerId": "12798"
       },
       {
         "comunioPlayerId": "31762",
@@ -750,21 +735,6 @@
         "playerId": "650"
       },
       {
-        "comunioPlayerId": "33356",
-        "playerLink": "https://www.ligainsider.de/eric-martel_20728/",
-        "playerName": "Martel",
-        "clubId": "17",
-        "playerNote": "3,8",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "SUBIN"},
-          {"3": "SUBIN"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "20728"
-      },
-      {
         "comunioPlayerId": "34009",
         "playerLink": "https://www.ligainsider.de/kaishu-sano_36958/",
         "playerName": "Kaishu",
@@ -778,9 +748,184 @@
           {"5": "START"}
         ],
         "playerId": "36958"
+      },
+      {
+        "comunioPlayerId": "32395",
+        "playerLink": "https://www.ligainsider.de/nadiem-amiri_5815/",
+        "playerName": "Amiri",
+        "clubId": "17",
+        "playerNote": "3,6",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "5815"
+      },
+      {
+        "comunioPlayerId": "34454",
+        "playerLink": "https://www.ligainsider.de/fabio-gruber_26579/",
+        "playerName": "Gruber",
+        "clubId": "17",
+        "playerNote": "3,4",
+        "last5MatchStatus": [
+          {"1": "BANK"},
+          {"2": "START"},
+          {"3": "BANK"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "26579"
       }
     ],
     "1": [
+      {
+        "comunioPlayerId": "33494",
+        "playerLink": "https://www.ligainsider.de/jonas-urbig_26101/",
+        "playerName": "Urbig",
+        "clubId": "1",
+        "playerNote": "3,0",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "SUBIN"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "NOTINTEAM"},
+          {"6": "BANK"},
+          {"7": "BANK"},
+          {"8": "BANK"},
+          {"9": "BANK"},
+          {"10": "START"}
+        ],
+        "playerId": "26101"
+      },
+      {
+        "comunioPlayerId": "33386",
+        "playerLink": "https://www.ligainsider.de/josip-stanisic_20102/",
+        "playerName": "Stanišić",
+        "clubId": "1",
+        "playerNote": "3,7",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"},
+          {"6": "BANK"},
+          {"7": "SUBIN"},
+          {"8": "BANK"},
+          {"9": "START"},
+          {"10": "START"}
+        ],
+        "playerId": "20102"
+      },
+      {
+        "comunioPlayerId": "33504",
+        "playerLink": "https://www.ligainsider.de/tom-bischof_26133/",
+        "playerName": "Bischof",
+        "clubId": "1",
+        "playerNote": "3,4",
+        "last5MatchStatus": [
+          {"1": "BANK"},
+          {"2": "SUBIN"},
+          {"3": "SUBIN"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "26133"
+      },
+      {
+        "comunioPlayerId": "32157",
+        "playerLink": "https://www.ligainsider.de/jonathan-tah_2385/",
+        "playerName": "Tah",
+        "clubId": "1",
+        "playerNote": "3,2",
+        "last5MatchStatus": [
+          {"1": "BANK"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "2385"
+      },
+      {
+        "comunioPlayerId": "33975",
+        "playerLink": "https://www.ligainsider.de/nathaniel-brown_35857/",
+        "playerName": "Brown",
+        "clubId": "1",
+        "playerNote": "3,6",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "SUBIN"},
+          {"5": "START"},
+          {"6": "BANK"},
+          {"7": "SUBIN"},
+          {"8": "BANK"},
+          {"9": "BANK"},
+          {"10": "SUBIN"}
+        ],
+        "playerId": "35857"
+      },
+      {
+        "comunioPlayerId": "34206",
+        "playerLink": "https://www.ligainsider.de/lennart-karl_38411/",
+        "playerName": "Karl",
+        "clubId": "1",
+        "playerNote": "3,4",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "38411"
+      },
+      {
+        "comunioPlayerId": "33854",
+        "playerLink": "https://www.ligainsider.de/aleksandar-pavlovic_35918/",
+        "playerName": "Pavlović",
+        "clubId": "1",
+        "playerNote": "2,6",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "35918"
+      },
+      {
+        "comunioPlayerId": "34014",
+        "playerLink": "https://www.ligainsider.de/michael-olise_37170/",
+        "playerName": "Olise",
+        "clubId": "1",
+        "playerNote": "2,2",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "NOTINTEAM"},
+          {"5": "START"},
+          {"6": "NOTINTEAM"},
+          {"7": "NOTINTEAM"},
+          {"8": "BANK"},
+          {"9": "START"},
+          {"10": "SUBIN"},
+          {"11": "BANK"},
+          {"12": "BANK"},
+          {"13": "SUBIN"},
+          {"14": "BANK"},
+          {"15": "BANK"}
+        ],
+        "playerId": "37170"
+      },
       {
         "comunioPlayerId": "32720",
         "playerLink": "https://www.ligainsider.de/dayot-upamecano_11541/",
@@ -830,160 +975,30 @@
           {"5": "START"}
         ],
         "playerId": "39094"
-      },
-      {
-        "comunioPlayerId": "33494",
-        "playerLink": "https://www.ligainsider.de/jonas-urbig_26101/",
-        "playerName": "Urbig",
-        "clubId": "1",
-        "playerNote": "3,0",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "SUBIN"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "NOTINTEAM"},
-          {"6": "BANK"},
-          {"7": "BANK"},
-          {"8": "BANK"},
-          {"9": "BANK"},
-          {"10": "START"}
-        ],
-        "playerId": "26101"
-      },
-      {
-        "comunioPlayerId": "34014",
-        "playerLink": "https://www.ligainsider.de/michael-olise_37170/",
-        "playerName": "Olise",
-        "clubId": "1",
-        "playerNote": "2,2",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "NOTINTEAM"},
-          {"5": "START"},
-          {"6": "NOTINTEAM"},
-          {"7": "NOTINTEAM"},
-          {"8": "BANK"},
-          {"9": "START"},
-          {"10": "SUBIN"},
-          {"11": "BANK"},
-          {"12": "BANK"},
-          {"13": "SUBIN"},
-          {"14": "BANK"},
-          {"15": "BANK"}
-        ],
-        "playerId": "37170"
-      },
-      {
-        "comunioPlayerId": "33386",
-        "playerLink": "https://www.ligainsider.de/josip-stanisic_20102/",
-        "playerName": "Stanišić",
-        "clubId": "1",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"},
-          {"6": "BANK"},
-          {"7": "SUBIN"},
-          {"8": "BANK"},
-          {"9": "START"},
-          {"10": "START"}
-        ],
-        "playerId": "20102"
-      },
-      {
-        "comunioPlayerId": "34206",
-        "playerLink": "https://www.ligainsider.de/lennart-karl_38411/",
-        "playerName": "Karl",
-        "clubId": "1",
-        "playerNote": "3,4",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "38411"
-      },
-      {
-        "comunioPlayerId": "32157",
-        "playerLink": "https://www.ligainsider.de/jonathan-tah_2385/",
-        "playerName": "Tah",
-        "clubId": "1",
-        "playerNote": "3,2",
-        "last5MatchStatus": [
-          {"1": "BANK"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "2385"
-      },
-      {
-        "comunioPlayerId": "33504",
-        "playerLink": "https://www.ligainsider.de/tom-bischof_26133/",
-        "playerName": "Bischof",
-        "clubId": "1",
-        "playerNote": "3,4",
-        "last5MatchStatus": [
-          {"1": "BANK"},
-          {"2": "SUBIN"},
-          {"3": "SUBIN"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "26133"
-      },
-      {
-        "comunioPlayerId": "33854",
-        "playerLink": "https://www.ligainsider.de/aleksandar-pavlovic_35918/",
-        "playerName": "Pavlović",
-        "clubId": "1",
-        "playerNote": "2,6",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "35918"
-      },
-      {
-        "comunioPlayerId": "33975",
-        "playerLink": "https://www.ligainsider.de/nathaniel-brown_35857/",
-        "playerName": "Brown",
-        "clubId": "1",
-        "playerNote": "3,6",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "SUBIN"},
-          {"5": "START"},
-          {"6": "BANK"},
-          {"7": "SUBIN"},
-          {"8": "BANK"},
-          {"9": "BANK"},
-          {"10": "SUBIN"}
-        ],
-        "playerId": "35857"
       }
     ],
     "3": [
       {
-        "comunioPlayerId": "33601",
-        "playerLink": "https://www.ligainsider.de/fabio-chiarodia_26588/",
-        "playerName": "Chiarodia",
+        "comunioPlayerId": "34186",
+        "playerLink": "https://www.ligainsider.de/jens-castrop_24405/",
+        "playerName": "Castrop",
         "clubId": "5",
-        "playerNote": "3,7",
+        "playerNote": "3,5",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "SUBIN"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "24405"
+      },
+      {
+        "comunioPlayerId": "31693",
+        "playerLink": "https://www.ligainsider.de/daniel-batz_499/",
+        "playerName": "Batz",
+        "clubId": "5",
+        "playerNote": "2,5",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -991,7 +1006,7 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "26588"
+        "playerId": "499"
       },
       {
         "comunioPlayerId": "34187",
@@ -1007,36 +1022,6 @@
           {"5": "START"}
         ],
         "playerId": "11591"
-      },
-      {
-        "comunioPlayerId": "32931",
-        "playerLink": "https://www.ligainsider.de/florian-neuhaus_10416/",
-        "playerName": "Neuhaus",
-        "clubId": "5",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "10416"
-      },
-      {
-        "comunioPlayerId": "34186",
-        "playerLink": "https://www.ligainsider.de/jens-castrop_24405/",
-        "playerName": "Castrop",
-        "clubId": "5",
-        "playerNote": "3,5",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "SUBIN"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "24405"
       },
       {
         "comunioPlayerId": "34459",
@@ -1089,11 +1074,11 @@
         "playerId": "18612"
       },
       {
-        "comunioPlayerId": "33258",
-        "playerLink": "https://www.ligainsider.de/joe-scally_23700/",
-        "playerName": "Scally",
+        "comunioPlayerId": "33601",
+        "playerLink": "https://www.ligainsider.de/fabio-chiarodia_26588/",
+        "playerName": "Chiarodia",
         "clubId": "5",
-        "playerNote": "3,8",
+        "playerNote": "3,7",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -1101,22 +1086,7 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "23700"
-      },
-      {
-        "comunioPlayerId": "31693",
-        "playerLink": "https://www.ligainsider.de/daniel-batz_499/",
-        "playerName": "Batz",
-        "clubId": "5",
-        "playerNote": "2,5",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "499"
+        "playerId": "26588"
       },
       {
         "comunioPlayerId": "33817",
@@ -1144,6 +1114,36 @@
         "playerId": "23248"
       },
       {
+        "comunioPlayerId": "32931",
+        "playerLink": "https://www.ligainsider.de/florian-neuhaus_10416/",
+        "playerName": "Neuhaus",
+        "clubId": "5",
+        "playerNote": "3,7",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "10416"
+      },
+      {
+        "comunioPlayerId": "33258",
+        "playerLink": "https://www.ligainsider.de/joe-scally_23700/",
+        "playerName": "Scally",
+        "clubId": "5",
+        "playerNote": "3,8",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "23700"
+      },
+      {
         "comunioPlayerId": "34270",
         "playerLink": "https://www.ligainsider.de/wael-mohya_38636/",
         "playerName": "Mohya",
@@ -1161,34 +1161,49 @@
     ],
     "4": [
       {
-        "comunioPlayerId": "34526",
-        "playerLink": "https://www.ligainsider.de/mario-vuskovic_27206/",
-        "playerName": "Vušković",
+        "comunioPlayerId": "34233",
+        "playerLink": "https://www.ligainsider.de/nicolas-capaldo_26628/",
+        "playerName": "Capaldo",
         "clubId": "9",
-        "playerNote": "3,5",
+        "playerNote": "3,7",
         "last5MatchStatus": [
           {"1": "NOTINTEAM"},
           {"2": "NOTINTEAM"},
-          {"3": "BANK"},
+          {"3": "START"},
+          {"4": "NOTINTEAM"},
+          {"5": "SUBIN"}
+        ],
+        "playerId": "26628"
+      },
+      {
+        "comunioPlayerId": "34514",
+        "playerLink": "https://www.ligainsider.de/zakaria-el-ouahdi_38592/",
+        "playerName": "El Ouahdi",
+        "clubId": "9",
+        "playerNote": "3,7",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "START"},
+          {"3": "START"},
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "27206"
+        "playerId": "38592"
       },
       {
-        "comunioPlayerId": "34296",
-        "playerLink": "https://www.ligainsider.de/fabio-vieira_24438/",
-        "playerName": "Fábio Vieira",
+        "comunioPlayerId": "34477",
+        "playerLink": "https://www.ligainsider.de/martin-adeline_38937/",
+        "playerName": "Adeline",
         "clubId": "9",
-        "playerNote": "4,1",
+        "playerNote": "3,8",
         "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "NOTINTEAM"},
-          {"3": "SUBIN"},
-          {"4": "SUBIN"},
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "24438"
+        "playerId": "38937"
       },
       {
         "comunioPlayerId": "34337",
@@ -1204,6 +1219,36 @@
           {"5": "START"}
         ],
         "playerId": "35437"
+      },
+      {
+        "comunioPlayerId": "34521",
+        "playerLink": "https://www.ligainsider.de/david-moller-wolfe_37717/",
+        "playerName": "Møller Wolfe",
+        "clubId": "9",
+        "playerNote": "4,1",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "37717"
+      },
+      {
+        "comunioPlayerId": "33164",
+        "playerLink": "https://www.ligainsider.de/sebastiaan-bornauw_18822/",
+        "playerName": "Bornauw",
+        "clubId": "9",
+        "playerNote": "4,0",
+        "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "18822"
       },
       {
         "comunioPlayerId": "34249",
@@ -1231,51 +1276,6 @@
         "playerId": "38517"
       },
       {
-        "comunioPlayerId": "34514",
-        "playerLink": "https://www.ligainsider.de/zakaria-el-ouahdi_38592/",
-        "playerName": "El Ouahdi",
-        "clubId": "9",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "38592"
-      },
-      {
-        "comunioPlayerId": "34233",
-        "playerLink": "https://www.ligainsider.de/nicolas-capaldo_26628/",
-        "playerName": "Capaldo",
-        "clubId": "9",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "NOTINTEAM"},
-          {"3": "START"},
-          {"4": "NOTINTEAM"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "26628"
-      },
-      {
-        "comunioPlayerId": "33164",
-        "playerLink": "https://www.ligainsider.de/sebastiaan-bornauw_18822/",
-        "playerName": "Bornauw",
-        "clubId": "9",
-        "playerNote": "4,0",
-        "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "18822"
-      },
-      {
         "comunioPlayerId": "32629",
         "playerLink": "https://www.ligainsider.de/daniel-heuer-fernandes_6379/",
         "playerName": "Fernandes",
@@ -1291,34 +1291,19 @@
         "playerId": "6379"
       },
       {
-        "comunioPlayerId": "34477",
-        "playerLink": "https://www.ligainsider.de/martin-adeline_38937/",
-        "playerName": "Adeline",
+        "comunioPlayerId": "34526",
+        "playerLink": "https://www.ligainsider.de/mario-vuskovic_27206/",
+        "playerName": "Vušković",
         "clubId": "9",
-        "playerNote": "3,8",
+        "playerNote": "3,5",
         "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
+          {"1": "NOTINTEAM"},
+          {"2": "NOTINTEAM"},
+          {"3": "BANK"},
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "38937"
-      },
-      {
-        "comunioPlayerId": "34521",
-        "playerLink": "https://www.ligainsider.de/david-moller-wolfe_37717/",
-        "playerName": "Møller Wolfe",
-        "clubId": "9",
-        "playerNote": "4,1",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "37717"
+        "playerId": "27206"
       },
       {
         "comunioPlayerId": "34156",
@@ -1334,15 +1319,30 @@
           {"5": "START"}
         ],
         "playerId": "38495"
+      },
+      {
+        "comunioPlayerId": "34296",
+        "playerLink": "https://www.ligainsider.de/fabio-vieira_24438/",
+        "playerName": "Fábio Vieira",
+        "clubId": "9",
+        "playerNote": "4,1",
+        "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "NOTINTEAM"},
+          {"3": "SUBIN"},
+          {"4": "SUBIN"},
+          {"5": "START"}
+        ],
+        "playerId": "24438"
       }
     ],
     "5": [
       {
-        "comunioPlayerId": "34422",
-        "playerLink": "https://www.ligainsider.de/joane-gadou_37021/",
-        "playerName": "Gadou",
+        "comunioPlayerId": "33038",
+        "playerLink": "https://www.ligainsider.de/nico-schlotterbeck_20052/",
+        "playerName": "N. Schlotterbeck",
         "clubId": "14",
-        "playerNote": "3,6",
+        "playerNote": "3,1",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -1350,7 +1350,22 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "37021"
+        "playerId": "20052"
+      },
+      {
+        "comunioPlayerId": "34200",
+        "playerLink": "https://www.ligainsider.de/jobe-bellingham_38153/",
+        "playerName": "Jobe",
+        "clubId": "14",
+        "playerNote": "3,4",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "38153"
       },
       {
         "comunioPlayerId": "32452",
@@ -1393,21 +1408,6 @@
         "playerId": "37180"
       },
       {
-        "comunioPlayerId": "34283",
-        "playerLink": "https://www.ligainsider.de/fabio-silva_22570/",
-        "playerName": "Silva",
-        "clubId": "14",
-        "playerNote": "3,8",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "SUBIN"},
-          {"5": "START"}
-        ],
-        "playerId": "22570"
-      },
-      {
         "comunioPlayerId": "32638",
         "playerLink": "https://www.ligainsider.de/gregor-kobel_9357/",
         "playerName": "Kobel",
@@ -1421,6 +1421,36 @@
           {"5": "START"}
         ],
         "playerId": "9357"
+      },
+      {
+        "comunioPlayerId": "34422",
+        "playerLink": "https://www.ligainsider.de/joane-gadou_37021/",
+        "playerName": "Gadou",
+        "clubId": "14",
+        "playerNote": "3,6",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "37021"
+      },
+      {
+        "comunioPlayerId": "32667",
+        "playerLink": "https://www.ligainsider.de/serhou-guirassy_10454/",
+        "playerName": "Guirassy",
+        "clubId": "14",
+        "playerNote": "3,4",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "NOTINTEAM"},
+          {"3": "NOTINTEAM"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "10454"
       },
       {
         "comunioPlayerId": "33498",
@@ -1446,36 +1476,6 @@
           {"15": "NOTINTEAM"}
         ],
         "playerId": "25090"
-      },
-      {
-        "comunioPlayerId": "32667",
-        "playerLink": "https://www.ligainsider.de/serhou-guirassy_10454/",
-        "playerName": "Guirassy",
-        "clubId": "14",
-        "playerNote": "3,4",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "NOTINTEAM"},
-          {"3": "NOTINTEAM"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "10454"
-      },
-      {
-        "comunioPlayerId": "33038",
-        "playerLink": "https://www.ligainsider.de/nico-schlotterbeck_20052/",
-        "playerName": "N. Schlotterbeck",
-        "clubId": "14",
-        "playerNote": "3,1",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "20052"
       },
       {
         "comunioPlayerId": "33141",
@@ -1508,52 +1508,22 @@
         "playerId": "20804"
       },
       {
-        "comunioPlayerId": "34200",
-        "playerLink": "https://www.ligainsider.de/jobe-bellingham_38153/",
-        "playerName": "Jobe",
+        "comunioPlayerId": "34283",
+        "playerLink": "https://www.ligainsider.de/fabio-silva_22570/",
+        "playerName": "Silva",
         "clubId": "14",
-        "playerNote": "3,4",
+        "playerNote": "3,8",
         "last5MatchStatus": [
-          {"1": "START"},
+          {"1": "SUBIN"},
           {"2": "START"},
           {"3": "START"},
-          {"4": "START"},
+          {"4": "SUBIN"},
           {"5": "START"}
         ],
-        "playerId": "38153"
+        "playerId": "22570"
       }
     ],
     "6": [
-      {
-        "comunioPlayerId": "32754",
-        "playerLink": "https://www.ligainsider.de/marco-friedl_7047/",
-        "playerName": "Friedl",
-        "clubId": "2",
-        "playerNote": "3,3",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "7047"
-      },
-      {
-        "comunioPlayerId": "34274",
-        "playerLink": "https://www.ligainsider.de/karl-hein_25603/",
-        "playerName": "Hein",
-        "clubId": "2",
-        "playerNote": "2,9",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "25603"
-      },
       {
         "comunioPlayerId": "31916",
         "playerLink": "https://www.ligainsider.de/niclas-fuellkrug_1867/",
@@ -1568,21 +1538,6 @@
           {"5": "START"}
         ],
         "playerId": "1867"
-      },
-      {
-        "comunioPlayerId": "34442",
-        "playerLink": "https://www.ligainsider.de/chuki_38831/",
-        "playerName": "Chuki",
-        "clubId": "2",
-        "playerNote": "3,8",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "SUBIN"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "38831"
       },
       {
         "comunioPlayerId": "34513",
@@ -1615,26 +1570,11 @@
         "playerId": "22008"
       },
       {
-        "comunioPlayerId": "33923",
-        "playerLink": "https://www.ligainsider.de/marco-gruell_26702/",
-        "playerName": "Grüll",
+        "comunioPlayerId": "34274",
+        "playerLink": "https://www.ligainsider.de/karl-hein_25603/",
+        "playerName": "Hein",
         "clubId": "2",
-        "playerNote": "3,3",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "NOTINTEAM"},
-          {"4": "NOTINTEAM"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "26702"
-      },
-      {
-        "comunioPlayerId": "33224",
-        "playerLink": "https://www.ligainsider.de/amos-pieper_7061/",
-        "playerName": "Pieper",
-        "clubId": "2",
-        "playerNote": "3,2",
+        "playerNote": "2,9",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -1642,7 +1582,7 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "7061"
+        "playerId": "25603"
       },
       {
         "comunioPlayerId": "33772",
@@ -1665,6 +1605,21 @@
         "playerId": "35904"
       },
       {
+        "comunioPlayerId": "33224",
+        "playerLink": "https://www.ligainsider.de/amos-pieper_7061/",
+        "playerName": "Pieper",
+        "clubId": "2",
+        "playerNote": "3,2",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "7061"
+      },
+      {
         "comunioPlayerId": "34152",
         "playerLink": "https://www.ligainsider.de/ludovit-reis_24555/",
         "playerName": "Reis",
@@ -1680,6 +1635,21 @@
         "playerId": "24555"
       },
       {
+        "comunioPlayerId": "32754",
+        "playerLink": "https://www.ligainsider.de/marco-friedl_7047/",
+        "playerName": "Friedl",
+        "clubId": "2",
+        "playerNote": "3,3",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "7047"
+      },
+      {
         "comunioPlayerId": "33858",
         "playerLink": "https://www.ligainsider.de/olivier-deman_36310/",
         "playerName": "Deman",
@@ -1693,54 +1663,39 @@
           {"5": "START"}
         ],
         "playerId": "36310"
+      },
+      {
+        "comunioPlayerId": "33923",
+        "playerLink": "https://www.ligainsider.de/marco-gruell_26702/",
+        "playerName": "Grüll",
+        "clubId": "2",
+        "playerNote": "3,3",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "NOTINTEAM"},
+          {"4": "NOTINTEAM"},
+          {"5": "SUBIN"}
+        ],
+        "playerId": "26702"
+      },
+      {
+        "comunioPlayerId": "34442",
+        "playerLink": "https://www.ligainsider.de/chuki_38831/",
+        "playerName": "Chuki",
+        "clubId": "2",
+        "playerNote": "3,8",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "SUBIN"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "38831"
       }
     ],
     "8": [
-      {
-        "comunioPlayerId": "34496",
-        "playerLink": "https://www.ligainsider.de/miguel-gutierrez_24219/",
-        "playerName": "M. Gutiérrez",
-        "clubId": "4",
-        "playerNote": "3,2",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "24219"
-      },
-      {
-        "comunioPlayerId": "34289",
-        "playerLink": "https://www.ligainsider.de/equi-fernandez_38674/",
-        "playerName": "Fernández",
-        "clubId": "4",
-        "playerNote": "3,4",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "38674"
-      },
-      {
-        "comunioPlayerId": "33992",
-        "playerLink": "https://www.ligainsider.de/aleix-garcia_7138/",
-        "playerName": "Aleix García",
-        "clubId": "4",
-        "playerNote": "2,8",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "7138"
-      },
       {
         "comunioPlayerId": "34217",
         "playerLink": "https://www.ligainsider.de/jarell-quansah_36489/",
@@ -1755,86 +1710,6 @@
           {"5": "START"}
         ],
         "playerId": "36489"
-      },
-      {
-        "comunioPlayerId": "33122",
-        "playerLink": "https://www.ligainsider.de/moussa-diaby_20616/",
-        "playerName": "Diaby",
-        "clubId": "4",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "NOTINTEAM"},
-          {"3": "SUBIN"},
-          {"4": "SUBIN"},
-          {"5": "START"},
-          {"6": "NOTINTEAM"},
-          {"7": "NOTINTEAM"},
-          {"8": "START"},
-          {"9": "START"},
-          {"10": "SUBIN"}
-        ],
-        "playerId": "20616"
-      },
-      {
-        "comunioPlayerId": "33179",
-        "playerLink": "https://www.ligainsider.de/patrik-schick_7794/",
-        "playerName": "Schick",
-        "clubId": "4",
-        "playerNote": "2,7",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "7794"
-      },
-      {
-        "comunioPlayerId": "32925",
-        "playerLink": "https://www.ligainsider.de/mark-flekken_4530/",
-        "playerName": "Flekken",
-        "clubId": "4",
-        "playerNote": "3,5",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "4530"
-      },
-      {
-        "comunioPlayerId": "33207",
-        "playerLink": "https://www.ligainsider.de/edmond-tapsoba_19022/",
-        "playerName": "Tapsoba",
-        "clubId": "4",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "19022"
-      },
-      {
-        "comunioPlayerId": "33744",
-        "playerLink": "https://www.ligainsider.de/ibrahim-maza_35905/",
-        "playerName": "Maza",
-        "clubId": "4",
-        "playerNote": "2,8",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "BANK"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "35905"
       },
       {
         "comunioPlayerId": "34461",
@@ -1857,6 +1732,71 @@
         "playerId": "36841"
       },
       {
+        "comunioPlayerId": "33122",
+        "playerLink": "https://www.ligainsider.de/moussa-diaby_20616/",
+        "playerName": "Diaby",
+        "clubId": "4",
+        "playerNote": "3,7",
+        "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "NOTINTEAM"},
+          {"3": "SUBIN"},
+          {"4": "SUBIN"},
+          {"5": "START"},
+          {"6": "NOTINTEAM"},
+          {"7": "NOTINTEAM"},
+          {"8": "START"},
+          {"9": "START"},
+          {"10": "SUBIN"}
+        ],
+        "playerId": "20616"
+      },
+      {
+        "comunioPlayerId": "34289",
+        "playerLink": "https://www.ligainsider.de/equi-fernandez_38674/",
+        "playerName": "Fernández",
+        "clubId": "4",
+        "playerNote": "3,4",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "SUBIN"}
+        ],
+        "playerId": "38674"
+      },
+      {
+        "comunioPlayerId": "33207",
+        "playerLink": "https://www.ligainsider.de/edmond-tapsoba_19022/",
+        "playerName": "Tapsoba",
+        "clubId": "4",
+        "playerNote": "3,7",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "19022"
+      },
+      {
+        "comunioPlayerId": "33179",
+        "playerLink": "https://www.ligainsider.de/patrik-schick_7794/",
+        "playerName": "Schick",
+        "clubId": "4",
+        "playerNote": "2,7",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "SUBIN"}
+        ],
+        "playerId": "7794"
+      },
+      {
         "comunioPlayerId": "34272",
         "playerLink": "https://www.ligainsider.de/loic-bade_35823/",
         "playerName": "Badé",
@@ -1875,15 +1815,13 @@
           {"10": "SUBIN"}
         ],
         "playerId": "35823"
-      }
-    ],
-    "118": [
+      },
       {
-        "comunioPlayerId": "34168",
-        "playerLink": "https://www.ligainsider.de/lukas-pinckert_38539/",
-        "playerName": "Pinckert",
-        "clubId": "1331",
-        "playerNote": "3,9",
+        "comunioPlayerId": "32925",
+        "playerLink": "https://www.ligainsider.de/mark-flekken_4530/",
+        "playerName": "Flekken",
+        "clubId": "4",
+        "playerNote": "3,5",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -1891,8 +1829,55 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "38539"
+        "playerId": "4530"
       },
+      {
+        "comunioPlayerId": "33992",
+        "playerLink": "https://www.ligainsider.de/aleix-garcia_7138/",
+        "playerName": "Aleix García",
+        "clubId": "4",
+        "playerNote": "2,8",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "7138"
+      },
+      {
+        "comunioPlayerId": "33744",
+        "playerLink": "https://www.ligainsider.de/ibrahim-maza_35905/",
+        "playerName": "Maza",
+        "clubId": "4",
+        "playerNote": "2,8",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "BANK"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "35905"
+      },
+      {
+        "comunioPlayerId": "34496",
+        "playerLink": "https://www.ligainsider.de/miguel-gutierrez_24219/",
+        "playerName": "M. Gutiérrez",
+        "clubId": "4",
+        "playerNote": "3,2",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "24219"
+      }
+    ],
+    "118": [
       {
         "comunioPlayerId": "34170",
         "playerLink": "https://www.ligainsider.de/maximilian-rohr_24711/",
@@ -1924,11 +1909,11 @@
         "playerId": "24815"
       },
       {
-        "comunioPlayerId": "34427",
-        "playerLink": "https://www.ligainsider.de/francis-onyeka_36948/",
-        "playerName": "Onyeka",
+        "comunioPlayerId": "34165",
+        "playerLink": "https://www.ligainsider.de/nicolas-kristof_26473/",
+        "playerName": "Kristof",
         "clubId": "1331",
-        "playerNote": "3,6",
+        "playerNote": "3,3",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -1936,7 +1921,7 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "36948"
+        "playerId": "26473"
       },
       {
         "comunioPlayerId": "34153",
@@ -1952,41 +1937,6 @@
           {"5": "START"}
         ],
         "playerId": "36788"
-      },
-      {
-        "comunioPlayerId": "33398",
-        "playerLink": "https://www.ligainsider.de/lukas-petkov_20088/",
-        "playerName": "Petkov",
-        "clubId": "1331",
-        "playerNote": "3,5",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "20088"
-      },
-      {
-        "comunioPlayerId": "34482",
-        "playerLink": "https://www.ligainsider.de/luca-sirch_26346/",
-        "playerName": "Sirch",
-        "clubId": "1331",
-        "playerNote": "4,2",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "SUBIN"},
-          {"4": "SUBIN"},
-          {"5": "START"},
-          {"6": "NOTINTEAM"},
-          {"7": "NOTINTEAM"},
-          {"8": "START"},
-          {"9": "START"},
-          {"10": "NOTINTEAM"}
-        ],
-        "playerId": "26346"
       },
       {
         "comunioPlayerId": "34177",
@@ -2009,11 +1959,11 @@
         "playerId": "38111"
       },
       {
-        "comunioPlayerId": "34165",
-        "playerLink": "https://www.ligainsider.de/nicolas-kristof_26473/",
-        "playerName": "Kristof",
+        "comunioPlayerId": "34168",
+        "playerLink": "https://www.ligainsider.de/lukas-pinckert_38539/",
+        "playerName": "Pinckert",
         "clubId": "1331",
-        "playerNote": "3,3",
+        "playerNote": "3,9",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -2021,7 +1971,7 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "26473"
+        "playerId": "38539"
       },
       {
         "comunioPlayerId": "33451",
@@ -2052,9 +2002,74 @@
           {"5": "START"}
         ],
         "playerId": "27483"
+      },
+      {
+        "comunioPlayerId": "34482",
+        "playerLink": "https://www.ligainsider.de/luca-sirch_26346/",
+        "playerName": "Sirch",
+        "clubId": "1331",
+        "playerNote": "4,2",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "SUBIN"},
+          {"4": "SUBIN"},
+          {"5": "START"},
+          {"6": "NOTINTEAM"},
+          {"7": "NOTINTEAM"},
+          {"8": "START"},
+          {"9": "START"},
+          {"10": "NOTINTEAM"}
+        ],
+        "playerId": "26346"
+      },
+      {
+        "comunioPlayerId": "34427",
+        "playerLink": "https://www.ligainsider.de/francis-onyeka_36948/",
+        "playerName": "Onyeka",
+        "clubId": "1331",
+        "playerNote": "3,6",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "36948"
+      },
+      {
+        "comunioPlayerId": "33398",
+        "playerLink": "https://www.ligainsider.de/lukas-petkov_20088/",
+        "playerName": "Petkov",
+        "clubId": "1331",
+        "playerNote": "3,5",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "20088"
       }
     ],
     "9": [
+      {
+        "comunioPlayerId": "34008",
+        "playerLink": "https://www.ligainsider.de/can-uzun_35949/",
+        "playerName": "Uzun",
+        "clubId": "3",
+        "playerNote": "3,1",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "NOTINTEAM"},
+          {"4": "NOTINTEAM"},
+          {"5": "START"}
+        ],
+        "playerId": "35949"
+      },
       {
         "comunioPlayerId": "32948",
         "playerLink": "https://www.ligainsider.de/jonathan-burkardt_19272/",
@@ -2069,6 +2084,36 @@
           {"5": "START"}
         ],
         "playerId": "19272"
+      },
+      {
+        "comunioPlayerId": "34221",
+        "playerLink": "https://www.ligainsider.de/jeremiaha-maluze_38581/",
+        "playerName": "Maluze",
+        "clubId": "3",
+        "playerNote": "3,3",
+        "last5MatchStatus": [
+          {"1": "BANK"},
+          {"2": "BANK"},
+          {"3": "BANK"},
+          {"4": "BANK"},
+          {"5": "SUBIN"}
+        ],
+        "playerId": "38581"
+      },
+      {
+        "comunioPlayerId": "33869",
+        "playerLink": "https://www.ligainsider.de/elias-baum_35727/",
+        "playerName": "Baum",
+        "clubId": "3",
+        "playerNote": "3,5",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "NOTINTEAM"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "35727"
       },
       {
         "comunioPlayerId": "33439",
@@ -2086,11 +2131,11 @@
         "playerId": "22000"
       },
       {
-        "comunioPlayerId": "34493",
-        "playerLink": "https://www.ligainsider.de/raphael-onyedika_26786/",
-        "playerName": "Onyedika",
+        "comunioPlayerId": "33856",
+        "playerLink": "https://www.ligainsider.de/fares-chaibi_35910/",
+        "playerName": "Chaïbi",
         "clubId": "3",
-        "playerNote": "3,8",
+        "playerNote": "3,3",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -2098,7 +2143,7 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "26786"
+        "playerId": "35910"
       },
       {
         "comunioPlayerId": "33912",
@@ -2121,6 +2166,21 @@
         "playerId": "36931"
       },
       {
+        "comunioPlayerId": "34493",
+        "playerLink": "https://www.ligainsider.de/raphael-onyedika_26786/",
+        "playerName": "Onyedika",
+        "clubId": "3",
+        "playerNote": "3,8",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "26786"
+      },
+      {
         "comunioPlayerId": "33383",
         "playerLink": "https://www.ligainsider.de/ansgar-knauff_24398/",
         "playerName": "Knauff",
@@ -2134,21 +2194,6 @@
           {"5": "START"}
         ],
         "playerId": "24398"
-      },
-      {
-        "comunioPlayerId": "34221",
-        "playerLink": "https://www.ligainsider.de/jeremiaha-maluze_38581/",
-        "playerName": "Maluze",
-        "clubId": "3",
-        "playerNote": "3,3",
-        "last5MatchStatus": [
-          {"1": "BANK"},
-          {"2": "BANK"},
-          {"3": "BANK"},
-          {"4": "BANK"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "38581"
       },
       {
         "comunioPlayerId": "34511",
@@ -2166,36 +2211,6 @@
         "playerId": "24489"
       },
       {
-        "comunioPlayerId": "34008",
-        "playerLink": "https://www.ligainsider.de/can-uzun_35949/",
-        "playerName": "Uzun",
-        "clubId": "3",
-        "playerNote": "3,1",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "NOTINTEAM"},
-          {"4": "NOTINTEAM"},
-          {"5": "START"}
-        ],
-        "playerId": "35949"
-      },
-      {
-        "comunioPlayerId": "33856",
-        "playerLink": "https://www.ligainsider.de/fares-chaibi_35910/",
-        "playerName": "Chaïbi",
-        "clubId": "3",
-        "playerNote": "3,3",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "35910"
-      },
-      {
         "comunioPlayerId": "34316",
         "playerLink": "https://www.ligainsider.de/younes-ebnoutalib_38489/",
         "playerName": "Ebnoutalib",
@@ -2209,24 +2224,74 @@
           {"5": "START"}
         ],
         "playerId": "38489"
-      },
-      {
-        "comunioPlayerId": "33869",
-        "playerLink": "https://www.ligainsider.de/elias-baum_35727/",
-        "playerName": "Baum",
-        "clubId": "3",
-        "playerNote": "3,5",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "NOTINTEAM"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "35727"
       }
     ],
     "92": [
+      {
+        "comunioPlayerId": "33436",
+        "playerLink": "https://www.ligainsider.de/david-raum_12557/",
+        "playerName": "Raum",
+        "clubId": "1311",
+        "playerNote": "3,2",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "BANK"}
+        ],
+        "playerId": "12557"
+      },
+      {
+        "comunioPlayerId": "34039",
+        "playerLink": "https://www.ligainsider.de/antonio-nusa_37124/",
+        "playerName": "Nusa",
+        "clubId": "1311",
+        "playerNote": "2,7",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "SUBIN"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "SUBIN"}
+        ],
+        "playerId": "37124"
+      },
+      {
+        "comunioPlayerId": "32889",
+        "playerLink": "https://www.ligainsider.de/ridle-baku_15835/",
+        "playerName": "Baku",
+        "clubId": "1311",
+        "playerNote": "3,1",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "SUBIN"},
+          {"5": "BANK"},
+          {"6": "START"},
+          {"7": "SUBIN"},
+          {"8": "BANK"},
+          {"9": "START"},
+          {"10": "START"}
+        ],
+        "playerId": "15835"
+      },
+      {
+        "comunioPlayerId": "33695",
+        "playerLink": "https://www.ligainsider.de/brajan-gruda_35733/",
+        "playerName": "Gruda",
+        "clubId": "1311",
+        "playerNote": "3,3",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "SUBIN"}
+        ],
+        "playerId": "35733"
+      },
       {
         "comunioPlayerId": "33919",
         "playerLink": "https://www.ligainsider.de/maarten-vandevoordt_21774/",
@@ -2258,6 +2323,36 @@
         "playerId": "1667"
       },
       {
+        "comunioPlayerId": "34518",
+        "playerLink": "https://www.ligainsider.de/neil-el-aynaoui_36433/",
+        "playerName": "El Aynaoui",
+        "clubId": "1311",
+        "playerNote": "3,7",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "SUBIN"}
+        ],
+        "playerId": "36433"
+      },
+      {
+        "comunioPlayerId": "33837",
+        "playerLink": "https://www.ligainsider.de/castello-lukeba_27079/",
+        "playerName": "Castello Jr.",
+        "clubId": "1311",
+        "playerNote": "3,3",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "NOTINTEAM"},
+          {"5": "SUBIN"}
+        ],
+        "playerId": "27079"
+      },
+      {
         "comunioPlayerId": "33353",
         "playerLink": "https://www.ligainsider.de/rocco-reitz_24546/",
         "playerName": "Reitz",
@@ -2276,51 +2371,6 @@
           {"10": "START"}
         ],
         "playerId": "24546"
-      },
-      {
-        "comunioPlayerId": "33695",
-        "playerLink": "https://www.ligainsider.de/brajan-gruda_35733/",
-        "playerName": "Gruda",
-        "clubId": "1311",
-        "playerNote": "3,3",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "35733"
-      },
-      {
-        "comunioPlayerId": "33436",
-        "playerLink": "https://www.ligainsider.de/david-raum_12557/",
-        "playerName": "Raum",
-        "clubId": "1311",
-        "playerNote": "3,2",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "BANK"}
-        ],
-        "playerId": "12557"
-      },
-      {
-        "comunioPlayerId": "34039",
-        "playerLink": "https://www.ligainsider.de/antonio-nusa_37124/",
-        "playerName": "Nusa",
-        "clubId": "1311",
-        "playerNote": "2,7",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "SUBIN"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "37124"
       },
       {
         "comunioPlayerId": "34185",
@@ -2356,65 +2406,15 @@
           {"10": "START"}
         ],
         "playerId": "38565"
-      },
-      {
-        "comunioPlayerId": "32889",
-        "playerLink": "https://www.ligainsider.de/ridle-baku_15835/",
-        "playerName": "Baku",
-        "clubId": "1311",
-        "playerNote": "3,1",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "SUBIN"},
-          {"5": "BANK"},
-          {"6": "START"},
-          {"7": "SUBIN"},
-          {"8": "BANK"},
-          {"9": "START"},
-          {"10": "START"}
-        ],
-        "playerId": "15835"
-      },
-      {
-        "comunioPlayerId": "33837",
-        "playerLink": "https://www.ligainsider.de/castello-lukeba_27079/",
-        "playerName": "Castello Jr.",
-        "clubId": "1311",
-        "playerNote": "3,3",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "NOTINTEAM"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "27079"
-      },
-      {
-        "comunioPlayerId": "34518",
-        "playerLink": "https://www.ligainsider.de/neil-el-aynaoui_36433/",
-        "playerName": "El Aynaoui",
-        "clubId": "1311",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "36433"
       }
     ],
     "81": [
       {
-        "comunioPlayerId": "34419",
-        "playerLink": "https://www.ligainsider.de/stefano-marino_27339/",
-        "playerName": "Marino",
+        "comunioPlayerId": "34436",
+        "playerLink": "https://www.ligainsider.de/tom-baack_7463/",
+        "playerName": "Baack",
         "clubId": "1249",
-        "playerNote": "3,9",
+        "playerNote": "4,1",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -2422,22 +2422,27 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "27339"
+        "playerId": "7463"
       },
       {
-        "comunioPlayerId": "34402",
-        "playerLink": "https://www.ligainsider.de/tjark-scheller_36890/",
-        "playerName": "Scheller",
+        "comunioPlayerId": "34456",
+        "playerLink": "https://www.ligainsider.de/raphael-obermair_12780/",
+        "playerName": "Obermair",
         "clubId": "1249",
-        "playerNote": "3,3",
+        "playerNote": "3,4",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
-          {"5": "START"}
+          {"5": "NOTINTEAM"},
+          {"6": "START"},
+          {"7": "START"},
+          {"8": "START"},
+          {"9": "START"},
+          {"10": "NOTINTEAM"}
         ],
-        "playerId": "36890"
+        "playerId": "12780"
       },
       {
         "comunioPlayerId": "31586",
@@ -2455,49 +2460,19 @@
         "playerId": "10508"
       },
       {
-        "comunioPlayerId": "34440",
-        "playerLink": "https://www.ligainsider.de/clemens-lippmann_38885/",
-        "playerName": "Lippmann",
-        "clubId": "1249",
-        "playerNote": "4,5",
-        "last5MatchStatus": [
-          {"1": "BANK"},
-          {"2": "SUBIN"},
-          {"3": "BANK"},
-          {"4": "NOTINTEAM"},
-          {"5": "START"}
-        ],
-        "playerId": "38885"
-      },
-      {
-        "comunioPlayerId": "34436",
-        "playerLink": "https://www.ligainsider.de/tom-baack_7463/",
-        "playerName": "Baack",
+        "comunioPlayerId": "34412",
+        "playerLink": "https://www.ligainsider.de/ruben-mueller_37563/",
+        "playerName": "Müller",
         "clubId": "1249",
         "playerNote": "4,1",
         "last5MatchStatus": [
-          {"1": "START"},
+          {"1": "BANK"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "7463"
-      },
-      {
-        "comunioPlayerId": "34406",
-        "playerLink": "https://www.ligainsider.de/santiago-castaneda_37450/",
-        "playerName": "Castañeda",
-        "clubId": "1249",
-        "playerNote": "3,2",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "37450"
+        "playerId": "37563"
       },
       {
         "comunioPlayerId": "33397",
@@ -2513,6 +2488,21 @@
           {"5": "START"}
         ],
         "playerId": "24594"
+      },
+      {
+        "comunioPlayerId": "34401",
+        "playerLink": "https://www.ligainsider.de/mattes-hansen_35894/",
+        "playerName": "Hansen",
+        "clubId": "1249",
+        "playerNote": "3,5",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "35894"
       },
       {
         "comunioPlayerId": "33365",
@@ -2545,62 +2535,55 @@
         "playerId": "15810"
       },
       {
-        "comunioPlayerId": "34401",
-        "playerLink": "https://www.ligainsider.de/mattes-hansen_35894/",
-        "playerName": "Hansen",
+        "comunioPlayerId": "34440",
+        "playerLink": "https://www.ligainsider.de/clemens-lippmann_38885/",
+        "playerName": "Lippmann",
         "clubId": "1249",
-        "playerNote": "3,5",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "35894"
-      },
-      {
-        "comunioPlayerId": "34412",
-        "playerLink": "https://www.ligainsider.de/ruben-mueller_37563/",
-        "playerName": "Müller",
-        "clubId": "1249",
-        "playerNote": "4,1",
+        "playerNote": "4,5",
         "last5MatchStatus": [
           {"1": "BANK"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
+          {"2": "SUBIN"},
+          {"3": "BANK"},
+          {"4": "NOTINTEAM"},
           {"5": "START"}
         ],
-        "playerId": "37563"
+        "playerId": "38885"
       },
       {
-        "comunioPlayerId": "34456",
-        "playerLink": "https://www.ligainsider.de/raphael-obermair_12780/",
-        "playerName": "Obermair",
+        "comunioPlayerId": "34406",
+        "playerLink": "https://www.ligainsider.de/santiago-castaneda_37450/",
+        "playerName": "Castañeda",
         "clubId": "1249",
-        "playerNote": "3,4",
+        "playerNote": "3,2",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
-          {"5": "NOTINTEAM"},
-          {"6": "START"},
-          {"7": "START"},
-          {"8": "START"},
-          {"9": "START"},
-          {"10": "NOTINTEAM"}
+          {"5": "START"}
         ],
-        "playerId": "12780"
-      }
-    ],
-    "109": [
+        "playerId": "37450"
+      },
       {
-        "comunioPlayerId": "34061",
-        "playerLink": "https://www.ligainsider.de/derrick-koehn_14385/",
-        "playerName": "Köhn",
-        "clubId": "1246",
+        "comunioPlayerId": "34419",
+        "playerLink": "https://www.ligainsider.de/stefano-marino_27339/",
+        "playerName": "Marino",
+        "clubId": "1249",
+        "playerNote": "3,9",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "27339"
+      },
+      {
+        "comunioPlayerId": "34402",
+        "playerLink": "https://www.ligainsider.de/tjark-scheller_36890/",
+        "playerName": "Scheller",
+        "clubId": "1249",
         "playerNote": "3,3",
         "last5MatchStatus": [
           {"1": "START"},
@@ -2609,68 +2592,10 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "14385"
-      },
-      {
-        "comunioPlayerId": "33550",
-        "playerLink": "https://www.ligainsider.de/andras-schaefer_27369/",
-        "playerName": "Schäfer",
-        "clubId": "1246",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "27369"
-      },
-      {
-        "comunioPlayerId": "34455",
-        "playerLink": "https://www.ligainsider.de/zeno-van-den-bosch_25990/",
-        "playerName": "Van Den Bosch",
-        "clubId": "1246",
-        "playerNote": "4,2",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "NOTINTEAM"},
-          {"5": "START"}
-        ],
-        "playerId": "25990"
-      },
-      {
-        "comunioPlayerId": "32310",
-        "playerLink": "https://www.ligainsider.de/janik-haberer_3616/",
-        "playerName": "Haberer",
-        "clubId": "1246",
-        "playerNote": "3,8",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "3616"
-      },
-      {
-        "comunioPlayerId": "32921",
-        "playerLink": "https://www.ligainsider.de/frederik-roennow_7943/",
-        "playerName": "Rønnow",
-        "clubId": "1246",
-        "playerNote": "2,8",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "7943"
-      },
+        "playerId": "36890"
+      }
+    ],
+    "109": [
       {
         "comunioPlayerId": "33995",
         "playerLink": "https://www.ligainsider.de/leopold-querfeld_27234/",
@@ -2687,41 +2612,26 @@
         "playerId": "27234"
       },
       {
-        "comunioPlayerId": "34059",
-        "playerLink": "https://www.ligainsider.de/andrej-ilic_37532/",
-        "playerName": "Ilić",
+        "comunioPlayerId": "33567",
+        "playerLink": "https://www.ligainsider.de/tom-rothe_26243/",
+        "playerName": "Rothe",
         "clubId": "1246",
-        "playerNote": "4,0",
+        "playerNote": "3,7",
         "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
+          {"1": "BANK"},
           {"2": "SUBIN"},
-          {"3": "START"},
-          {"4": "START"},
+          {"3": "BANK"},
+          {"4": "BANK"},
           {"5": "START"}
         ],
-        "playerId": "37532"
+        "playerId": "26243"
       },
       {
-        "comunioPlayerId": "33035",
-        "playerLink": "https://www.ligainsider.de/wooyeong-jeong_14145/",
-        "playerName": "Jeong",
+        "comunioPlayerId": "34061",
+        "playerLink": "https://www.ligainsider.de/derrick-koehn_14385/",
+        "playerName": "Köhn",
         "clubId": "1246",
-        "playerNote": "4,2",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "SUBIN"},
-          {"3": "SUBIN"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "14145"
-      },
-      {
-        "comunioPlayerId": "34506",
-        "playerLink": "https://www.ligainsider.de/michel-aebischer_12508/",
-        "playerName": "Aebischer",
-        "clubId": "1246",
-        "playerNote": "4,2",
+        "playerNote": "3,3",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -2729,7 +2639,22 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "12508"
+        "playerId": "14385"
+      },
+      {
+        "comunioPlayerId": "32310",
+        "playerLink": "https://www.ligainsider.de/janik-haberer_3616/",
+        "playerName": "Haberer",
+        "clubId": "1246",
+        "playerNote": "3,8",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "3616"
       },
       {
         "comunioPlayerId": "34494",
@@ -2752,28 +2677,103 @@
         "playerId": "24183"
       },
       {
-        "comunioPlayerId": "33567",
-        "playerLink": "https://www.ligainsider.de/tom-rothe_26243/",
-        "playerName": "Rothe",
+        "comunioPlayerId": "34506",
+        "playerLink": "https://www.ligainsider.de/michel-aebischer_12508/",
+        "playerName": "Aebischer",
+        "clubId": "1246",
+        "playerNote": "4,2",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "12508"
+      },
+      {
+        "comunioPlayerId": "34059",
+        "playerLink": "https://www.ligainsider.de/andrej-ilic_37532/",
+        "playerName": "Ilić",
+        "clubId": "1246",
+        "playerNote": "4,0",
+        "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "SUBIN"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "37532"
+      },
+      {
+        "comunioPlayerId": "34455",
+        "playerLink": "https://www.ligainsider.de/zeno-van-den-bosch_25990/",
+        "playerName": "Van Den Bosch",
+        "clubId": "1246",
+        "playerNote": "4,2",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "NOTINTEAM"},
+          {"5": "START"}
+        ],
+        "playerId": "25990"
+      },
+      {
+        "comunioPlayerId": "32921",
+        "playerLink": "https://www.ligainsider.de/frederik-roennow_7943/",
+        "playerName": "Rønnow",
+        "clubId": "1246",
+        "playerNote": "2,8",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "7943"
+      },
+      {
+        "comunioPlayerId": "33035",
+        "playerLink": "https://www.ligainsider.de/wooyeong-jeong_14145/",
+        "playerName": "Jeong",
+        "clubId": "1246",
+        "playerNote": "4,2",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "SUBIN"},
+          {"3": "SUBIN"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "14145"
+      },
+      {
+        "comunioPlayerId": "33550",
+        "playerLink": "https://www.ligainsider.de/andras-schaefer_27369/",
+        "playerName": "Schäfer",
         "clubId": "1246",
         "playerNote": "3,7",
         "last5MatchStatus": [
-          {"1": "BANK"},
-          {"2": "SUBIN"},
-          {"3": "BANK"},
-          {"4": "BANK"},
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "26243"
+        "playerId": "27369"
       }
     ],
     "62": [
       {
-        "comunioPlayerId": "34202",
-        "playerLink": "https://www.ligainsider.de/leon-avdullahu_38223/",
-        "playerName": "Avdullahu",
+        "comunioPlayerId": "31489",
+        "playerLink": "https://www.ligainsider.de/oliver-baumann_567/",
+        "playerName": "Baumann",
         "clubId": "10",
-        "playerNote": "3,5",
+        "playerNote": "3,1",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -2781,37 +2781,7 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "38223"
-      },
-      {
-        "comunioPlayerId": "33536",
-        "playerLink": "https://www.ligainsider.de/fisnik-asllani_21986/",
-        "playerName": "Asllani",
-        "clubId": "10",
-        "playerNote": "3,4",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "SUBIN"},
-          {"5": "START"}
-        ],
-        "playerId": "21986"
-      },
-      {
-        "comunioPlayerId": "34257",
-        "playerLink": "https://www.ligainsider.de/vladimir-coufal_11929/",
-        "playerName": "Coufal",
-        "clubId": "10",
-        "playerNote": "3,5",
-        "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "11929"
+        "playerId": "567"
       },
       {
         "comunioPlayerId": "34446",
@@ -2829,6 +2799,81 @@
         "playerId": "37794"
       },
       {
+        "comunioPlayerId": "34257",
+        "playerLink": "https://www.ligainsider.de/vladimir-coufal_11929/",
+        "playerName": "Coufal",
+        "clubId": "10",
+        "playerNote": "3,5",
+        "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "11929"
+      },
+      {
+        "comunioPlayerId": "34202",
+        "playerLink": "https://www.ligainsider.de/leon-avdullahu_38223/",
+        "playerName": "Avdullahu",
+        "clubId": "10",
+        "playerNote": "3,5",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "38223"
+      },
+      {
+        "comunioPlayerId": "34034",
+        "playerLink": "https://www.ligainsider.de/alexander-prass_27057/",
+        "playerName": "Prass",
+        "clubId": "10",
+        "playerNote": "3,4",
+        "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "27057"
+      },
+      {
+        "comunioPlayerId": "33536",
+        "playerLink": "https://www.ligainsider.de/fisnik-asllani_21986/",
+        "playerName": "Asllani",
+        "clubId": "10",
+        "playerNote": "3,4",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "SUBIN"},
+          {"5": "START"}
+        ],
+        "playerId": "21986"
+      },
+      {
+        "comunioPlayerId": "34294",
+        "playerLink": "https://www.ligainsider.de/adam-daghim_37622/",
+        "playerName": "Daghim",
+        "clubId": "10",
+        "playerNote": "3,6",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "SUBIN"},
+          {"3": "SUBIN"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "37622"
+      },
+      {
         "comunioPlayerId": "33507",
         "playerLink": "https://www.ligainsider.de/patrick-wimmer_26236/",
         "playerName": "Wimmer",
@@ -2842,36 +2887,6 @@
           {"5": "START"}
         ],
         "playerId": "26236"
-      },
-      {
-        "comunioPlayerId": "33270",
-        "playerLink": "https://www.ligainsider.de/tim-lemperle_23854/",
-        "playerName": "Lemperle",
-        "clubId": "10",
-        "playerNote": "3,7",
-        "last5MatchStatus": [
-          {"1": "SUBIN"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "SUBIN"}
-        ],
-        "playerId": "23854"
-      },
-      {
-        "comunioPlayerId": "31489",
-        "playerLink": "https://www.ligainsider.de/oliver-baumann_567/",
-        "playerName": "Baumann",
-        "clubId": "10",
-        "playerNote": "3,1",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "567"
       },
       {
         "comunioPlayerId": "34213",
@@ -2919,43 +2934,28 @@
         "playerId": "27420"
       },
       {
-        "comunioPlayerId": "34294",
-        "playerLink": "https://www.ligainsider.de/adam-daghim_37622/",
-        "playerName": "Daghim",
+        "comunioPlayerId": "33270",
+        "playerLink": "https://www.ligainsider.de/tim-lemperle_23854/",
+        "playerName": "Lemperle",
         "clubId": "10",
-        "playerNote": "3,6",
+        "playerNote": "3,7",
         "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "SUBIN"},
-          {"3": "SUBIN"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "37622"
-      },
-      {
-        "comunioPlayerId": "34034",
-        "playerLink": "https://www.ligainsider.de/alexander-prass_27057/",
-        "playerName": "Prass",
-        "clubId": "10",
-        "playerNote": "3,4",
-        "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
+          {"1": "SUBIN"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
-          {"5": "START"}
+          {"5": "SUBIN"}
         ],
-        "playerId": "27057"
+        "playerId": "23854"
       }
     ],
     "21": [
       {
-        "comunioPlayerId": "31910",
-        "playerLink": "https://www.ligainsider.de/matthias-ginter_1835/",
-        "playerName": "Ginter",
+        "comunioPlayerId": "33647",
+        "playerLink": "https://www.ligainsider.de/mio-backhaus_27467/",
+        "playerName": "Backhaus",
         "clubId": "18",
-        "playerNote": "3,1",
+        "playerNote": "3,4",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -2963,7 +2963,7 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "1835"
+        "playerId": "27467"
       },
       {
         "comunioPlayerId": "34184",
@@ -2981,49 +2981,49 @@
         "playerId": "37105"
       },
       {
-        "comunioPlayerId": "33829",
-        "playerLink": "https://www.ligainsider.de/jordy-makengo_26088/",
-        "playerName": "Makengo",
-        "clubId": "18",
-        "playerNote": "3,3",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "NOTINTEAM"},
-          {"5": "START"}
-        ],
-        "playerId": "26088"
-      },
-      {
-        "comunioPlayerId": "32807",
-        "playerLink": "https://www.ligainsider.de/philipp-lienhart_13911/",
-        "playerName": "Lienhart",
+        "comunioPlayerId": "33947",
+        "playerLink": "https://www.ligainsider.de/philipp-treu_20344/",
+        "playerName": "Treu",
         "clubId": "18",
         "playerNote": "3,5",
         "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "20344"
+      },
+      {
+        "comunioPlayerId": "31910",
+        "playerLink": "https://www.ligainsider.de/matthias-ginter_1835/",
+        "playerName": "Ginter",
+        "clubId": "18",
+        "playerNote": "3,1",
+        "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "13911"
+        "playerId": "1835"
       },
       {
-        "comunioPlayerId": "33783",
-        "playerLink": "https://www.ligainsider.de/igor-matanovic_25780/",
-        "playerName": "Matanović",
+        "comunioPlayerId": "33603",
+        "playerLink": "https://www.ligainsider.de/yannik-engelhardt_20278/",
+        "playerName": "Engelhardt",
         "clubId": "18",
-        "playerNote": "3,1",
+        "playerNote": "3,6",
         "last5MatchStatus": [
-          {"1": "SUBIN"},
+          {"1": "START"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "25780"
+        "playerId": "20278"
       },
       {
         "comunioPlayerId": "32961",
@@ -3071,97 +3071,52 @@
         "playerId": "6131"
       },
       {
-        "comunioPlayerId": "33947",
-        "playerLink": "https://www.ligainsider.de/philipp-treu_20344/",
-        "playerName": "Treu",
+        "comunioPlayerId": "32807",
+        "playerLink": "https://www.ligainsider.de/philipp-lienhart_13911/",
+        "playerName": "Lienhart",
         "clubId": "18",
         "playerNote": "3,5",
         "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "20344"
-      },
-      {
-        "comunioPlayerId": "33647",
-        "playerLink": "https://www.ligainsider.de/mio-backhaus_27467/",
-        "playerName": "Backhaus",
-        "clubId": "18",
-        "playerNote": "3,4",
-        "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "27467"
+        "playerId": "13911"
       },
       {
-        "comunioPlayerId": "33603",
-        "playerLink": "https://www.ligainsider.de/yannik-engelhardt_20278/",
-        "playerName": "Engelhardt",
+        "comunioPlayerId": "33829",
+        "playerLink": "https://www.ligainsider.de/jordy-makengo_26088/",
+        "playerName": "Makengo",
         "clubId": "18",
-        "playerNote": "3,6",
+        "playerNote": "3,3",
         "last5MatchStatus": [
           {"1": "START"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "NOTINTEAM"},
+          {"5": "START"}
+        ],
+        "playerId": "26088"
+      },
+      {
+        "comunioPlayerId": "33783",
+        "playerLink": "https://www.ligainsider.de/igor-matanovic_25780/",
+        "playerName": "Matanović",
+        "clubId": "18",
+        "playerNote": "3,1",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "20278"
+        "playerId": "25780"
       }
     ],
     "10": [
-      {
-        "comunioPlayerId": "33184",
-        "playerLink": "https://www.ligainsider.de/vitalie-becker_37365/",
-        "playerName": "V. Becker",
-        "clubId": "13",
-        "playerNote": "4,1",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "SUBIN"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "37365"
-      },
-      {
-        "comunioPlayerId": "32190",
-        "playerLink": "https://www.ligainsider.de/kenan-karaman_2676/",
-        "playerName": "Karaman",
-        "clubId": "13",
-        "playerNote": "3,8",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "2676"
-      },
-      {
-        "comunioPlayerId": "34372",
-        "playerLink": "https://www.ligainsider.de/nikola-katic_23002/",
-        "playerName": "Katić",
-        "clubId": "13",
-        "playerNote": "3,5",
-        "last5MatchStatus": [
-          {"1": "START"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "23002"
-      },
       {
         "comunioPlayerId": "34371",
         "playerLink": "https://www.ligainsider.de/hasan-kurucay_35927/",
@@ -3193,69 +3148,34 @@
         "playerId": "16537"
       },
       {
-        "comunioPlayerId": "34387",
-        "playerLink": "https://www.ligainsider.de/moussa-sylla_16217/",
-        "playerName": "Sylla",
+        "comunioPlayerId": "31874",
+        "playerLink": "https://www.ligainsider.de/loris-karius_1641/",
+        "playerName": "Karius",
         "clubId": "13",
-        "playerNote": "4,4",
-        "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "NOTINTEAM"},
-          {"3": "SUBIN"},
-          {"4": "SUBIN"},
-          {"5": "START"},
-          {"6": "START"},
-          {"7": "START"},
-          {"8": "START"},
-          {"9": "SUBIN"},
-          {"10": "SUBIN"}
-        ],
-        "playerId": "16217"
-      },
-      {
-        "comunioPlayerId": "34391",
-        "playerLink": "https://www.ligainsider.de/soufiane-el-faouzi_26067/",
-        "playerName": "El-Faouzi",
-        "clubId": "13",
-        "playerNote": "4,0",
-        "last5MatchStatus": [
-          {"1": "NOTINTEAM"},
-          {"2": "START"},
-          {"3": "START"},
-          {"4": "START"},
-          {"5": "START"}
-        ],
-        "playerId": "26067"
-      },
-      {
-        "comunioPlayerId": "34392",
-        "playerLink": "https://www.ligainsider.de/mertcan-ayhan_38514/",
-        "playerName": "Ayhan",
-        "clubId": "13",
-        "playerNote": "4,1",
+        "playerNote": "2,8",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
-          {"3": "SUBIN"},
-          {"4": "SUBIN"},
+          {"3": "START"},
+          {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "38514"
+        "playerId": "1641"
       },
       {
-        "comunioPlayerId": "33453",
-        "playerLink": "https://www.ligainsider.de/dejan-ljubicic_24396/",
-        "playerName": "Ljubičić",
+        "comunioPlayerId": "32190",
+        "playerLink": "https://www.ligainsider.de/kenan-karaman_2676/",
+        "playerName": "Karaman",
         "clubId": "13",
-        "playerNote": "4,1",
+        "playerNote": "3,8",
         "last5MatchStatus": [
-          {"1": "SUBIN"},
+          {"1": "START"},
           {"2": "START"},
           {"3": "START"},
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "24396"
+        "playerId": "2676"
       },
       {
         "comunioPlayerId": "34382",
@@ -3278,11 +3198,76 @@
         "playerId": "22176"
       },
       {
-        "comunioPlayerId": "31874",
-        "playerLink": "https://www.ligainsider.de/loris-karius_1641/",
-        "playerName": "Karius",
+        "comunioPlayerId": "33453",
+        "playerLink": "https://www.ligainsider.de/dejan-ljubicic_24396/",
+        "playerName": "Ljubičić",
         "clubId": "13",
-        "playerNote": "2,8",
+        "playerNote": "4,1",
+        "last5MatchStatus": [
+          {"1": "SUBIN"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "24396"
+      },
+      {
+        "comunioPlayerId": "34387",
+        "playerLink": "https://www.ligainsider.de/moussa-sylla_16217/",
+        "playerName": "Sylla",
+        "clubId": "13",
+        "playerNote": "4,4",
+        "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "NOTINTEAM"},
+          {"3": "SUBIN"},
+          {"4": "SUBIN"},
+          {"5": "START"},
+          {"6": "START"},
+          {"7": "START"},
+          {"8": "START"},
+          {"9": "SUBIN"},
+          {"10": "SUBIN"}
+        ],
+        "playerId": "16217"
+      },
+      {
+        "comunioPlayerId": "33184",
+        "playerLink": "https://www.ligainsider.de/vitalie-becker_37365/",
+        "playerName": "V. Becker",
+        "clubId": "13",
+        "playerNote": "4,1",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "SUBIN"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "37365"
+      },
+      {
+        "comunioPlayerId": "34392",
+        "playerLink": "https://www.ligainsider.de/mertcan-ayhan_38514/",
+        "playerName": "Ayhan",
+        "clubId": "13",
+        "playerNote": "4,1",
+        "last5MatchStatus": [
+          {"1": "START"},
+          {"2": "START"},
+          {"3": "SUBIN"},
+          {"4": "SUBIN"},
+          {"5": "START"}
+        ],
+        "playerId": "38514"
+      },
+      {
+        "comunioPlayerId": "34372",
+        "playerLink": "https://www.ligainsider.de/nikola-katic_23002/",
+        "playerName": "Katić",
+        "clubId": "13",
+        "playerNote": "3,5",
         "last5MatchStatus": [
           {"1": "START"},
           {"2": "START"},
@@ -3290,7 +3275,22 @@
           {"4": "START"},
           {"5": "START"}
         ],
-        "playerId": "1641"
+        "playerId": "23002"
+      },
+      {
+        "comunioPlayerId": "34391",
+        "playerLink": "https://www.ligainsider.de/soufiane-el-faouzi_26067/",
+        "playerName": "El-Faouzi",
+        "clubId": "13",
+        "playerNote": "4,0",
+        "last5MatchStatus": [
+          {"1": "NOTINTEAM"},
+          {"2": "START"},
+          {"3": "START"},
+          {"4": "START"},
+          {"5": "START"}
+        ],
+        "playerId": "26067"
       }
     ]
   }
