@@ -160,6 +160,19 @@
       "club": "Augsburg",
       "status": "VERLETZT"
     },
+    "33254": {
+      "comunioPlayerId": "33254",
+      "reason": "Krankheit",
+      "playerLink": "https://www.ligainsider.de/immanuel-pherai_14097/",
+      "ligainsiderPlayerId": "14097",
+      "playerName": "Immanuel Pherai",
+      "sinceTimestamp": "2026-12-07T23:00:00Z",
+      "abfrageTimestamp": "2026-12-10T06:15:50.842295954Z",
+      "quelle": "ligainsider",
+      "club": "Hamburger SV",
+      "sinceString": "2 Tagen",
+      "status": "VERLETZT"
+    },
     "33935": {
       "reason": "Kreuzbandriss",
       "lastNewsText": "Sorge um Remberg: Verdacht auf schwere Knieverletzung",
@@ -207,6 +220,21 @@
       "lastNewsLink": "https://www.ligainsider.de/thijs-dallinga_36506/kreuzbandverletzung-dallinga-faellt-mehrere-monate-aus-418682/",
       "quelle": "ligainsider",
       "club": "1. FC Köln",
+      "status": "VERLETZT"
+    },
+    "34450": {
+      "reason": "",
+      "lastNewsText": "Tanaka fehlt Schalke krankheitsbedingt",
+      "ligainsiderPlayerId": "38876",
+      "playerName": "Satoshi Tanaka",
+      "sinceTimestamp": "2026-12-05T23:00:00Z",
+      "abfrageTimestamp": "2026-12-10T06:15:50.858592278Z",
+      "sinceString": "4 Tagen",
+      "comunioPlayerId": "34450",
+      "playerLink": "https://www.ligainsider.de/satoshi-tanaka_38876/",
+      "lastNewsLink": "https://www.ligainsider.de/satoshi-tanaka_38876/tanaka-fehlt-schalke-krankheitsbedingt-421748/",
+      "quelle": "ligainsider",
+      "club": "FC Schalke 04",
       "status": "VERLETZT"
     },
     "34051": {
@@ -999,6 +1027,21 @@
       "club": "SV 07 Elversberg",
       "status": "VERLETZT"
     },
+    "34258": {
+      "reason": "Knöchelverletzung",
+      "lastNewsText": "Bittere Diagnose: Omari fällt länger aus",
+      "ligainsiderPlayerId": "25626",
+      "playerName": "Warmed Omari",
+      "sinceTimestamp": "2026-12-07T23:00:00Z",
+      "abfrageTimestamp": "2026-12-10T06:15:50.837550122Z",
+      "sinceString": "2 Tagen",
+      "comunioPlayerId": "34258",
+      "playerLink": "https://www.ligainsider.de/warmed-omari_25626/",
+      "lastNewsLink": "https://www.ligainsider.de/warmed-omari_25626/bittere-diagnose-omari-faellt-laenger-aus-421880/",
+      "quelle": "ligainsider",
+      "club": "Hamburger SV",
+      "status": "VERLETZT"
+    },
     "33288": {
       "reason": "Wadenverletzung",
       "lastNewsText": "Rückkehr: Anfang Dezember 2026",
@@ -1176,22 +1219,6 @@
       "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "wettbasis",
       "club": "Union Berlin",
-      "status": "VERLETZT"
-    },
-    "34369": {
-      "reason": "Bauchmuskelverletzung",
-      "lastNewsText": "",
-      "ligainsiderPlayerId": "38861",
-      "playerName": "Johannes Siebeking",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-09-11T22:00:00Z",
-      "abfrageTimestamp": "2026-11-26T14:01:35.524001237Z",
-      "sinceString": "2 Monaten und 2 Wochen",
-      "comunioPlayerId": "34369",
-      "playerLink": "https://www.ligainsider.de/johannes-siebeking_38861/",
-      "lastNewsLink": "",
-      "quelle": "ligainsider",
-      "club": "FC Schalke 04",
       "status": "VERLETZT"
     },
     "34523": {
@@ -1548,6 +1575,19 @@
       "club": "TSG Hoffenheim",
       "status": "VERLETZT"
     },
+    "32693": {
+      "comunioPlayerId": "32693",
+      "reason": "Muskelverletzung Adduktoren",
+      "playerLink": "https://www.ligainsider.de/bernardo_11324/",
+      "ligainsiderPlayerId": "11324",
+      "playerName": "Bernardo",
+      "sinceTimestamp": "2026-12-09T23:00:00Z",
+      "abfrageTimestamp": "2026-12-10T06:15:50.810475083Z",
+      "quelle": "ligainsider",
+      "club": "TSG Hoffenheim",
+      "sinceString": "Gestern",
+      "status": "VERLETZT"
+    },
     "34517": {
       "reason": "Leistenverletzung",
       "lastNewsText": "Rückkehr: Anfang Dezember 2026",
@@ -1600,7 +1640,7 @@
       "status": "VERLETZT"
     }
   },
-  "lastUpdate": "2026-12-09T06:15:57.609336525Z",
+  "lastUpdate": "2026-12-10T06:15:52.413716680Z",
   "history": {
     "34187": [
       {
@@ -4508,6 +4548,23 @@
         "abfrageTimestamp": "2026-10-29T09:01:37.285602772Z",
         "sinceString": "1 Monat und 2 Wochen",
         "statusChangeTimestamp": "2026-11-24T23:00:00Z",
+        "comunioPlayerId": "34369",
+        "playerLink": "https://www.ligainsider.de/johannes-siebeking_38861/",
+        "lastNewsLink": "",
+        "quelle": "ligainsider",
+        "club": "FC Schalke 04",
+        "status": "VERLETZT"
+      },
+      {
+        "reason": "Bauchmuskelverletzung",
+        "lastNewsText": "",
+        "ligainsiderPlayerId": "38861",
+        "playerName": "Johannes Siebeking",
+        "statusChangeString": "10.12.2026",
+        "sinceTimestamp": "2026-09-11T22:00:00Z",
+        "abfrageTimestamp": "2026-11-26T14:01:35.524001237Z",
+        "sinceString": "2 Monaten und 2 Wochen",
+        "statusChangeTimestamp": "2026-12-09T23:00:00Z",
         "comunioPlayerId": "34369",
         "playerLink": "https://www.ligainsider.de/johannes-siebeking_38861/",
         "lastNewsLink": "",
