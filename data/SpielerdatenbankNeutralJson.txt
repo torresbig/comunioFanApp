@@ -18853,7 +18853,7 @@
           }
         ],
         "withinSquad": true,
-        "onMarket": false,
+        "onMarket": true,
         "retired": false,
         "position": "STURM",
         "possibleNames": [
@@ -21382,6 +21382,11 @@
     },
     {
       "data": {
+        "ligainsider": {
+          "playerLink": "https://www.ligainsider.de/ron-robert-zieler_613/",
+          "playerName": "Zieler",
+          "playerId": "613"
+        },
         "lastWert": 310000,
         "spielerDaten": {
           "groesse": "1,88",
@@ -37201,7 +37206,7 @@
       "data": {
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/dan-axel-zagadou_12683/",
-          "playerName": "Dan-Axel Zagadou",
+          "playerName": "Zagadou",
           "playerId": "12683"
         },
         "lastWert": 640000,
