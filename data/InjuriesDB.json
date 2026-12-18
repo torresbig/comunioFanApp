@@ -1,21 +1,5 @@
 {
   "injuriedAndBannedPlayer": {
-    "33494": {
-      "reason": "Gehirnerschütterung",
-      "lastNewsText": "Rückkehr: Ungefähr eine Woche",
-      "ligainsiderPlayerId": "26101",
-      "playerName": "Jonas Urbig",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-12-12T23:00:00Z",
-      "abfrageTimestamp": "2026-12-13T06:15:54.066513517Z",
-      "sinceString": "Ungefähr eine Woche",
-      "comunioPlayerId": "33494",
-      "playerLink": "https://www.ligainsider.de/jonas-urbig_26101/",
-      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
-      "quelle": "wettbasis",
-      "club": "Bayern München",
-      "status": "VERLETZT"
-    },
     "34140": {
       "reason": "Muskelverletzung Oberschenkel",
       "lastNewsText": "Rückkehr: Ende November 2026",
@@ -79,6 +63,21 @@
       "quelle": "ligainsider",
       "club": "FC Bayern München",
       "status": "ROTE_KARTE"
+    },
+    "33854": {
+      "reason": "",
+      "lastNewsText": "Bayern muss kurzfristig auf Pavlović verzichten",
+      "ligainsiderPlayerId": "35918",
+      "playerName": "Aleksandar Pavlović",
+      "sinceTimestamp": "2026-12-17T23:00:00Z",
+      "abfrageTimestamp": "2026-12-18T16:17:16.552924790Z",
+      "sinceString": "Heute",
+      "comunioPlayerId": "33854",
+      "playerLink": "https://www.ligainsider.de/aleksandar-pavlovic_35918/",
+      "lastNewsLink": "https://www.ligainsider.de/aleksandar-pavlovic_35918/bayern-muss-kurzfristig-auf-pavlovi-verzichten-422317/",
+      "quelle": "ligainsider",
+      "club": "FC Bayern München",
+      "status": "VERLETZT"
     },
     "34347": {
       "reason": "Meniskusverletzung",
@@ -144,20 +143,19 @@
       "status": "VERLETZT"
     },
     "33896": {
-      "reason": "",
-      "lastNewsText": "Alvero meldet sich im Teamtraining zurück",
+      "reason": "Grippaler Infekt",
       "ligainsiderPlayerId": "35903",
       "playerName": "Skelly Alvero",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-10-04T22:00:00Z",
+      "statusChangeString": "18.12.2026",
+      "sinceTimestamp": "2026-12-03T23:00:00Z",
       "abfrageTimestamp": "2026-12-12T06:15:49.675632678Z",
-      "sinceString": "2 Monaten und 1 Woche",
+      "sinceString": "2 Wochen",
+      "statusChangeTimestamp": "2026-12-17T23:00:00Z",
       "comunioPlayerId": "33896",
       "playerLink": "https://www.ligainsider.de/skelly-alvero_35903/",
-      "lastNewsLink": "https://www.ligainsider.de/skelly-alvero_35903/alvero-meldet-sich-im-teamtraining-zurueck-421683/",
       "quelle": "ligainsider",
       "club": "SV Werder Bremen",
-      "status": "AUFBAUTRAINING"
+      "status": "VERLETZT"
     },
     "33214": {
       "reason": "Oberschenkelverletzung",
@@ -289,6 +287,19 @@
       "club": "Bayer 04 Leverkusen",
       "status": "VERLETZT"
     },
+    "31959": {
+      "comunioPlayerId": "31959",
+      "reason": "Grippaler Infekt",
+      "playerLink": "https://www.ligainsider.de/dominik-kohr_1821/",
+      "ligainsiderPlayerId": "1821",
+      "playerName": "Dominik Kohr",
+      "sinceTimestamp": "2026-12-17T23:00:00Z",
+      "abfrageTimestamp": "2026-12-18T16:17:21.355389851Z",
+      "quelle": "ligainsider",
+      "club": "1. FSV Mainz 05",
+      "sinceString": "Heute",
+      "status": "VERLETZT"
+    },
     "32801": {
       "reason": "Oberschenkelzerrung",
       "lastNewsText": "Rückkehr: Anfang Dezember 2026",
@@ -386,6 +397,19 @@
       "quelle": "ligainsider",
       "club": "1. FC Köln",
       "status": "VERLETZT"
+    },
+    "32206": {
+      "comunioPlayerId": "32206",
+      "reason": "Nicht berücksichtigt",
+      "playerLink": "https://www.ligainsider.de/luca-waldschmidt_2594/",
+      "ligainsiderPlayerId": "2594",
+      "playerName": "Luca Waldschmidt",
+      "sinceTimestamp": "2026-12-17T23:00:00Z",
+      "abfrageTimestamp": "2026-12-18T16:17:21.383243488Z",
+      "quelle": "ligainsider",
+      "club": "1. FC Köln",
+      "sinceString": "",
+      "status": "NICHT_IM_KADER"
     },
     "32800": {
       "reason": "Knöchelverletzung",
@@ -663,23 +687,6 @@
       "club": "Werder Bremen",
       "status": "VERLETZT"
     },
-    "33288": {
-      "reason": "Wadenverletzung",
-      "lastNewsText": "Rückkehr: Anfang Dezember 2026",
-      "ligainsiderPlayerId": "21590",
-      "playerName": "Felix Agu",
-      "statusChangeString": "23.11.2026",
-      "sinceTimestamp": "2026-11-22T23:00:00Z",
-      "abfrageTimestamp": "2026-10-19T08:00:42.930872871Z",
-      "sinceString": "Anfang Dezember 2026",
-      "statusChangeTimestamp": "2026-11-22T23:00:00Z",
-      "comunioPlayerId": "33288",
-      "playerLink": "https://www.ligainsider.de/felix-agu_21590/",
-      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
-      "quelle": "wettbasis",
-      "club": "Werder Bremen",
-      "status": "VERLETZT"
-    },
     "34498": {
       "reason": "Rote Karten",
       "lastNewsText": "Rückkehr: Nach 3 Spielen",
@@ -728,20 +735,19 @@
       "club": "Paderborn",
       "status": "VERLETZT"
     },
-    "34014": {
-      "reason": "Fußverletzung",
-      "lastNewsText": "Olise droht gegen Hoffenheim auszufallen",
-      "ligainsiderPlayerId": "37170",
-      "playerName": "Michael Olise",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-12-07T23:00:00Z",
-      "abfrageTimestamp": "2026-12-12T06:15:49.617807245Z",
-      "sinceString": "4 Tagen",
-      "comunioPlayerId": "34014",
-      "playerLink": "https://www.ligainsider.de/michael-olise_37170/",
-      "lastNewsLink": "https://www.ligainsider.de/michael-olise_37170/olise-droht-gegen-hoffenheim-auszufallen-422029/",
+    "34057": {
+      "reason": "Zahnoperation",
+      "lastNewsText": "Rückkehr: Einige Wochen",
+      "ligainsiderPlayerId": "26695",
+      "playerName": "Chrislain Matsima",
+      "sinceTimestamp": "2026-12-17T23:00:00Z",
+      "abfrageTimestamp": "2026-12-18T16:17:21.352979004Z",
+      "sinceString": "Gestern",
+      "comunioPlayerId": "34057",
+      "playerLink": "https://www.ligainsider.de/chrislain-matsima_26695/",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "ligainsider",
-      "club": "FC Bayern München",
+      "club": "FC Augsburg",
       "status": "VERLETZT"
     },
     "34012": {
@@ -937,6 +943,21 @@
       "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "ligainsider",
       "club": "FC Bayern München",
+      "status": "VERLETZT"
+    },
+    "34401": {
+      "reason": "Gehirnerschütterung",
+      "lastNewsText": "Hansen fällt mit Gehirnerschütterung aus",
+      "ligainsiderPlayerId": "35894",
+      "playerName": "Mattes Hansen",
+      "sinceTimestamp": "2026-12-11T23:00:00Z",
+      "abfrageTimestamp": "2026-12-18T16:17:21.401913621Z",
+      "sinceString": "6 Tagen",
+      "comunioPlayerId": "34401",
+      "playerLink": "https://www.ligainsider.de/mattes-hansen_35894/",
+      "lastNewsLink": "https://www.ligainsider.de/mattes-hansen_35894/hansen-faellt-mit-gehirnerschuetterung-aus-422264/",
+      "quelle": "ligainsider",
+      "club": "SC Paderborn 07",
       "status": "VERLETZT"
     },
     "33552": {
@@ -1212,6 +1233,21 @@
       "club": "1. FC Köln",
       "status": "VERLETZT"
     },
+    "34009": {
+      "reason": "",
+      "lastNewsText": "Augenprellung: Sano fällt gegen Köln aus",
+      "ligainsiderPlayerId": "36958",
+      "playerName": "Kaishu Sano",
+      "sinceTimestamp": "2026-12-12T23:00:00Z",
+      "abfrageTimestamp": "2026-12-18T16:17:21.356354588Z",
+      "sinceString": "5 Tagen",
+      "comunioPlayerId": "34009",
+      "playerLink": "https://www.ligainsider.de/kaishu-sano_36958/",
+      "lastNewsLink": "https://www.ligainsider.de/kaishu-sano_36958/augenprellung-sano-faellt-gegen-koeln-aus-422307/",
+      "quelle": "ligainsider",
+      "club": "1. FSV Mainz 05",
+      "status": "VERLETZT"
+    },
     "34275": {
       "reason": "Meniskusverletzung",
       "lastNewsText": "Neue Verletzung: Hajdari fällt mehrere Wochen aus",
@@ -1325,6 +1361,19 @@
       "club": "Borussia Dortmund",
       "status": "VERLETZT"
     },
+    "33783": {
+      "comunioPlayerId": "33783",
+      "reason": "Schlagverletzung",
+      "lastNewsText": "Rückkehr: Einige Tage",
+      "playerName": "Igor Matanovic",
+      "sinceTimestamp": "2026-12-17T23:00:00Z",
+      "abfrageTimestamp": "2026-12-18T16:17:21.727776059Z",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "SC Freiburg",
+      "sinceString": "Einige Tage",
+      "status": "VERLETZT"
+    },
     "33465": {
       "reason": "Oberschenkelverletzung",
       "lastNewsText": "Rückkehr: Mitte Dezember 2026",
@@ -1339,6 +1388,21 @@
       "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "wettbasis",
       "club": "Schalke 04",
+      "status": "VERLETZT"
+    },
+    "34430": {
+      "reason": "Grippaler Infekt",
+      "lastNewsText": "Rückkehr: Ungefähr 1-2 Wochen",
+      "ligainsiderPlayerId": "38826",
+      "playerName": "Kenny Quetant",
+      "sinceTimestamp": "2026-12-17T23:00:00Z",
+      "abfrageTimestamp": "2026-12-18T16:17:21.394256982Z",
+      "sinceString": "Gestern",
+      "comunioPlayerId": "34430",
+      "playerLink": "https://www.ligainsider.de/kenny-quetant_38826/",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "ligainsider",
+      "club": "SV Werder Bremen",
       "status": "VERLETZT"
     },
     "34474": {
@@ -1473,7 +1537,7 @@
       "status": "VERLETZT"
     }
   },
-  "lastUpdate": "2026-12-16T06:15:58.190785190Z",
+  "lastUpdate": "2026-12-18T16:17:23.791867986Z",
   "history": {
     "34187": [
       {
@@ -1801,6 +1865,21 @@
         "comunioPlayerId": "33896",
         "playerLink": "https://www.ligainsider.de/skelly-alvero_35903/",
         "lastNewsLink": "https://www.ligainsider.de/skelly-alvero_35903/wadenverletzung-alvero-faellt-vorerst-aus-418742/",
+        "quelle": "ligainsider",
+        "club": "SV Werder Bremen",
+        "status": "VERLETZT"
+      },
+      {
+        "reason": "Grippaler Infekt",
+        "ligainsiderPlayerId": "35903",
+        "playerName": "Skelly Alvero",
+        "statusChangeString": "18.12.2026",
+        "sinceTimestamp": "2026-12-03T23:00:00Z",
+        "abfrageTimestamp": "2026-12-12T06:15:49.675632678Z",
+        "sinceString": "2 Wochen",
+        "statusChangeTimestamp": "2026-12-17T23:00:00Z",
+        "comunioPlayerId": "33896",
+        "playerLink": "https://www.ligainsider.de/skelly-alvero_35903/",
         "quelle": "ligainsider",
         "club": "SV Werder Bremen",
         "status": "VERLETZT"
@@ -4022,25 +4101,61 @@
         "quelle": "wettbasis",
         "club": "Werder Bremen",
         "status": "VERLETZT"
+      },
+      {
+        "reason": "Wadenverletzung",
+        "lastNewsText": "Rückkehr: Anfang Dezember 2026",
+        "ligainsiderPlayerId": "21590",
+        "playerName": "Felix Agu",
+        "statusChangeString": "18.12.2026",
+        "sinceTimestamp": "2026-11-22T23:00:00Z",
+        "abfrageTimestamp": "2026-10-19T08:00:42.930872871Z",
+        "sinceString": "Anfang Dezember 2026",
+        "statusChangeTimestamp": "2026-12-17T23:00:00Z",
+        "comunioPlayerId": "33288",
+        "playerLink": "https://www.ligainsider.de/felix-agu_21590/",
+        "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+        "quelle": "wettbasis",
+        "club": "Werder Bremen",
+        "status": "VERLETZT"
       }
     ],
-    "34014": [{
-      "reason": "Fußverletzung",
-      "lastNewsText": "Rückkehr: Fraglich",
-      "ligainsiderPlayerId": "37170",
-      "playerName": "Michael Olise",
-      "statusChangeString": "02.12.2026",
-      "sinceTimestamp": "2026-11-22T23:00:00Z",
-      "abfrageTimestamp": "2026-11-23T15:25:24.904823900Z",
-      "sinceString": "Fraglich",
-      "statusChangeTimestamp": "2026-12-01T23:00:00Z",
-      "comunioPlayerId": "34014",
-      "playerLink": "https://www.ligainsider.de/michael-olise_37170/",
-      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
-      "quelle": "wettbasis",
-      "club": "Bayern München",
-      "status": "VERLETZT"
-    }],
+    "34014": [
+      {
+        "reason": "Fußverletzung",
+        "lastNewsText": "Rückkehr: Fraglich",
+        "ligainsiderPlayerId": "37170",
+        "playerName": "Michael Olise",
+        "statusChangeString": "02.12.2026",
+        "sinceTimestamp": "2026-11-22T23:00:00Z",
+        "abfrageTimestamp": "2026-11-23T15:25:24.904823900Z",
+        "sinceString": "Fraglich",
+        "statusChangeTimestamp": "2026-12-01T23:00:00Z",
+        "comunioPlayerId": "34014",
+        "playerLink": "https://www.ligainsider.de/michael-olise_37170/",
+        "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+        "quelle": "wettbasis",
+        "club": "Bayern München",
+        "status": "VERLETZT"
+      },
+      {
+        "reason": "Fußverletzung",
+        "lastNewsText": "Olise droht gegen Hoffenheim auszufallen",
+        "ligainsiderPlayerId": "37170",
+        "playerName": "Michael Olise",
+        "statusChangeString": "18.12.2026",
+        "sinceTimestamp": "2026-12-07T23:00:00Z",
+        "abfrageTimestamp": "2026-12-12T06:15:49.617807245Z",
+        "sinceString": "4 Tagen",
+        "statusChangeTimestamp": "2026-12-17T23:00:00Z",
+        "comunioPlayerId": "34014",
+        "playerLink": "https://www.ligainsider.de/michael-olise_37170/",
+        "lastNewsLink": "https://www.ligainsider.de/michael-olise_37170/olise-droht-gegen-hoffenheim-auszufallen-422029/",
+        "quelle": "ligainsider",
+        "club": "FC Bayern München",
+        "status": "VERLETZT"
+      }
+    ],
     "34377": [
       {
         "reason": "",
@@ -5444,23 +5559,42 @@
       "club": "1. FC Köln",
       "status": "VERLETZT"
     }],
-    "33494": [{
-      "reason": "Gehirnerschütterung",
-      "lastNewsText": "Diagnose da: Urbig erleidet Schädelprellung",
-      "ligainsiderPlayerId": "26101",
-      "playerName": "Jonas Urbig",
-      "statusChangeString": "12.12.2026",
-      "sinceTimestamp": "2026-12-01T23:00:00Z",
-      "abfrageTimestamp": "2026-12-02T14:47:06.942677500Z",
-      "sinceString": "Gestern",
-      "statusChangeTimestamp": "2026-12-11T23:00:00Z",
-      "comunioPlayerId": "33494",
-      "playerLink": "https://www.ligainsider.de/jonas-urbig_26101/",
-      "lastNewsLink": "https://www.ligainsider.de/jonas-urbig_26101/diagnose-da-urbig-erleidet-schaedelprellung-421527/",
-      "quelle": "ligainsider",
-      "club": "FC Bayern München",
-      "status": "VERLETZT"
-    }],
+    "33494": [
+      {
+        "reason": "Gehirnerschütterung",
+        "lastNewsText": "Diagnose da: Urbig erleidet Schädelprellung",
+        "ligainsiderPlayerId": "26101",
+        "playerName": "Jonas Urbig",
+        "statusChangeString": "12.12.2026",
+        "sinceTimestamp": "2026-12-01T23:00:00Z",
+        "abfrageTimestamp": "2026-12-02T14:47:06.942677500Z",
+        "sinceString": "Gestern",
+        "statusChangeTimestamp": "2026-12-11T23:00:00Z",
+        "comunioPlayerId": "33494",
+        "playerLink": "https://www.ligainsider.de/jonas-urbig_26101/",
+        "lastNewsLink": "https://www.ligainsider.de/jonas-urbig_26101/diagnose-da-urbig-erleidet-schaedelprellung-421527/",
+        "quelle": "ligainsider",
+        "club": "FC Bayern München",
+        "status": "VERLETZT"
+      },
+      {
+        "reason": "Gehirnerschütterung",
+        "lastNewsText": "Rückkehr: Ungefähr eine Woche",
+        "ligainsiderPlayerId": "26101",
+        "playerName": "Jonas Urbig",
+        "statusChangeString": "18.12.2026",
+        "sinceTimestamp": "2026-12-12T23:00:00Z",
+        "abfrageTimestamp": "2026-12-13T06:15:54.066513517Z",
+        "sinceString": "Ungefähr eine Woche",
+        "statusChangeTimestamp": "2026-12-17T23:00:00Z",
+        "comunioPlayerId": "33494",
+        "playerLink": "https://www.ligainsider.de/jonas-urbig_26101/",
+        "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+        "quelle": "wettbasis",
+        "club": "Bayern München",
+        "status": "VERLETZT"
+      }
+    ],
     "34460": [{
       "reason": "",
       "lastNewsText": "Ter Horst fehlt Paderborn erkältet",
