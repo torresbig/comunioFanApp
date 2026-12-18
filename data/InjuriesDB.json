@@ -69,6 +69,7 @@
       "lastNewsText": "Bayern muss kurzfristig auf Pavlović verzichten",
       "ligainsiderPlayerId": "35918",
       "playerName": "Aleksandar Pavlović",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-17T23:00:00Z",
       "abfrageTimestamp": "2026-12-18T16:17:16.552924790Z",
       "sinceString": "Heute",
@@ -144,6 +145,7 @@
     },
     "33896": {
       "reason": "Grippaler Infekt",
+      "lastNewsText": "",
       "ligainsiderPlayerId": "35903",
       "playerName": "Skelly Alvero",
       "statusChangeString": "18.12.2026",
@@ -153,6 +155,7 @@
       "statusChangeTimestamp": "2026-12-17T23:00:00Z",
       "comunioPlayerId": "33896",
       "playerLink": "https://www.ligainsider.de/skelly-alvero_35903/",
+      "lastNewsLink": "",
       "quelle": "ligainsider",
       "club": "SV Werder Bremen",
       "status": "VERLETZT"
@@ -288,16 +291,19 @@
       "status": "VERLETZT"
     },
     "31959": {
-      "comunioPlayerId": "31959",
       "reason": "Grippaler Infekt",
-      "playerLink": "https://www.ligainsider.de/dominik-kohr_1821/",
+      "lastNewsText": "",
       "ligainsiderPlayerId": "1821",
       "playerName": "Dominik Kohr",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-17T23:00:00Z",
       "abfrageTimestamp": "2026-12-18T16:17:21.355389851Z",
+      "sinceString": "Heute",
+      "comunioPlayerId": "31959",
+      "playerLink": "https://www.ligainsider.de/dominik-kohr_1821/",
+      "lastNewsLink": "",
       "quelle": "ligainsider",
       "club": "1. FSV Mainz 05",
-      "sinceString": "Heute",
       "status": "VERLETZT"
     },
     "32801": {
@@ -399,16 +405,19 @@
       "status": "VERLETZT"
     },
     "32206": {
-      "comunioPlayerId": "32206",
       "reason": "Nicht berücksichtigt",
-      "playerLink": "https://www.ligainsider.de/luca-waldschmidt_2594/",
+      "lastNewsText": "",
       "ligainsiderPlayerId": "2594",
       "playerName": "Luca Waldschmidt",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-17T23:00:00Z",
       "abfrageTimestamp": "2026-12-18T16:17:21.383243488Z",
+      "sinceString": "",
+      "comunioPlayerId": "32206",
+      "playerLink": "https://www.ligainsider.de/luca-waldschmidt_2594/",
+      "lastNewsLink": "",
       "quelle": "ligainsider",
       "club": "1. FC Köln",
-      "sinceString": "",
       "status": "NICHT_IM_KADER"
     },
     "32800": {
@@ -740,6 +749,7 @@
       "lastNewsText": "Rückkehr: Einige Wochen",
       "ligainsiderPlayerId": "26695",
       "playerName": "Chrislain Matsima",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-17T23:00:00Z",
       "abfrageTimestamp": "2026-12-18T16:17:21.352979004Z",
       "sinceString": "Gestern",
@@ -950,6 +960,7 @@
       "lastNewsText": "Hansen fällt mit Gehirnerschütterung aus",
       "ligainsiderPlayerId": "35894",
       "playerName": "Mattes Hansen",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-11T23:00:00Z",
       "abfrageTimestamp": "2026-12-18T16:17:21.401913621Z",
       "sinceString": "6 Tagen",
@@ -1238,6 +1249,7 @@
       "lastNewsText": "Augenprellung: Sano fällt gegen Köln aus",
       "ligainsiderPlayerId": "36958",
       "playerName": "Kaishu Sano",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-12T23:00:00Z",
       "abfrageTimestamp": "2026-12-18T16:17:21.356354588Z",
       "sinceString": "5 Tagen",
@@ -1362,16 +1374,19 @@
       "status": "VERLETZT"
     },
     "33783": {
-      "comunioPlayerId": "33783",
       "reason": "Schlagverletzung",
       "lastNewsText": "Rückkehr: Einige Tage",
+      "ligainsiderPlayerId": "",
       "playerName": "Igor Matanovic",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-17T23:00:00Z",
       "abfrageTimestamp": "2026-12-18T16:17:21.727776059Z",
+      "sinceString": "Einige Tage",
+      "comunioPlayerId": "33783",
+      "playerLink": "",
       "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "wettbasis",
       "club": "SC Freiburg",
-      "sinceString": "Einige Tage",
       "status": "VERLETZT"
     },
     "33465": {
@@ -1395,6 +1410,7 @@
       "lastNewsText": "Rückkehr: Ungefähr 1-2 Wochen",
       "ligainsiderPlayerId": "38826",
       "playerName": "Kenny Quetant",
+      "statusChangeString": "",
       "sinceTimestamp": "2026-12-17T23:00:00Z",
       "abfrageTimestamp": "2026-12-18T16:17:21.394256982Z",
       "sinceString": "Gestern",
@@ -1871,6 +1887,7 @@
       },
       {
         "reason": "Grippaler Infekt",
+        "lastNewsText": "",
         "ligainsiderPlayerId": "35903",
         "playerName": "Skelly Alvero",
         "statusChangeString": "18.12.2026",
@@ -1880,6 +1897,7 @@
         "statusChangeTimestamp": "2026-12-17T23:00:00Z",
         "comunioPlayerId": "33896",
         "playerLink": "https://www.ligainsider.de/skelly-alvero_35903/",
+        "lastNewsLink": "",
         "quelle": "ligainsider",
         "club": "SV Werder Bremen",
         "status": "VERLETZT"
