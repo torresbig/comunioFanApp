@@ -1985,7 +1985,7 @@
             "key": 13
           }
         ],
-        "onMarket": true,
+        "onMarket": false,
         "position": "MITTELFELD"
       },
       "name": "Pavlović",
@@ -2072,6 +2072,11 @@
     },
     {
       "data": {
+        "ligainsider": {
+          "playerLink": "https://www.ligainsider.de/kaua-santos_36306/",
+          "playerName": "Kauã S.",
+          "playerId": "36306"
+        },
         "lastWert": 430000,
         "spielerDaten": {
           "groesse": "1,96",
@@ -14576,7 +14581,7 @@
         "comAnalystics": {"link": "https://www.com-analytics.de/player/33335"},
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/ritsu-doan_22974/",
-          "playerName": "Ritsu Dōan",
+          "playerName": "Dōan",
           "playerId": "22974"
         },
         "lastWert": 3650000,
@@ -25649,6 +25654,11 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/34334"},
+        "ligainsider": {
+          "playerLink": "https://www.ligainsider.de/sander-tangvik_24494/",
+          "playerName": "Tangvik",
+          "playerId": "24494"
+        },
         "lastWert": 170000,
         "spielerDaten": {
           "groesse": "1,93",
