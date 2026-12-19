@@ -233,11 +233,18 @@
       "timestamp": "2026-12-18T16:17:16.564899569Z"
     }
   ],
-  "2026-12-19": [{
-    "errorType": "LIGAINSIDERSTATUS",
-    "message": "Kein match für den Status: 5. Gelbe Karte gefunden! Spieler: Felix Nmecha",
-    "timestamp": "2026-12-19T06:15:50.469294999Z"
-  }],
+  "2026-12-19": [
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Kein match für den Status: 5. Gelbe Karte gefunden! Spieler: Wouter Burger",
+      "timestamp": "2026-12-19T06:15:53.272365826Z"
+    },
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Kein match für den Status: 5. Gelbe Karte gefunden! Spieler: Felix Nmecha",
+      "timestamp": "2026-12-19T06:15:50.469294999Z"
+    }
+  ],
   "2026-12-14": [
     {
       "methode": "",
