@@ -1057,11 +1057,18 @@
       "timestamp": "2026-11-02T21:01:06.641788968Z"
     }
   ],
-  "2026-12-20": [{
-    "errorType": "LIGAINSIDERSTATUS",
-    "message": "Kein match für den Status: 5. Gelbe Karte gefunden! Spieler: Wouter Burger",
-    "timestamp": "2026-12-20T06:15:51.452678158Z"
-  }],
+  "2026-12-20": [
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Kein match für den Status: 5. Gelbe Karte gefunden! Spieler: Raphael Onyedika",
+      "timestamp": "2026-12-20T06:15:53.535648649Z"
+    },
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Kein match für den Status: 5. Gelbe Karte gefunden! Spieler: Wouter Burger",
+      "timestamp": "2026-12-20T06:15:51.452678158Z"
+    }
+  ],
   "2026-11-19": [
     {
       "methode": "",
