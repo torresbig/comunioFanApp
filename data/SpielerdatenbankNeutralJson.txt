@@ -1181,7 +1181,7 @@
         "isNotName": [],
         "wert": 10150000,
         "verein": "14",
-        "lastPoints": 0,
+        "lastPoints": 2,
         "transfermarktDoDe": {
           "date": "01.09.2026",
           "name": "Deniz Undav",
@@ -2754,7 +2754,7 @@
         "isNotName": [],
         "wert": 10190000,
         "verein": "14",
-        "lastPoints": 7,
+        "lastPoints": 6,
         "transfermarktDoDe": {
           "date": "07.09.2026",
           "name": "Chris Führich",
@@ -4248,7 +4248,7 @@
         "isNotName": [],
         "wert": 6140000,
         "verein": "21",
-        "lastPoints": 3,
+        "lastPoints": 4,
         "transfermarktDoDe": {
           "date": "02.09.2026",
           "name": "Philipp Treu",
@@ -4571,7 +4571,7 @@
         "isNotName": [],
         "wert": 10100000,
         "verein": "21",
-        "lastPoints": 6,
+        "lastPoints": 7,
         "transfermarktDoDe": {
           "date": "27.08.2026",
           "name": "Matthias Ginter",
@@ -5493,7 +5493,7 @@
         "isNotName": [],
         "wert": 2070000,
         "verein": "109",
-        "lastPoints": 0,
+        "lastPoints": 8,
         "transfermarktDoDe": {
           "date": "28.08.2026",
           "name": "Leopold Querfeld",
@@ -6112,8 +6112,8 @@
             "rang": 1
           },
           "SonstigeInfos": [
-            "teuerster Spieler (26.310.000 \u20ac)",
-            "teuerster Spieler (Realwert) (170.000.000 \u20ac)"
+            "teuerster Spieler (26,310,000 \u20ac)",
+            "teuerster Spieler (Realwert) (170,000,000 \u20ac)"
           ]
         },
         "position": "STURM",
@@ -7155,7 +7155,7 @@
         "isNotName": [],
         "wert": 1380000,
         "verein": "62",
-        "lastPoints": 0,
+        "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "30.08.2026",
           "name": "Robin Hranac",
@@ -7791,7 +7791,7 @@
         "isNotName": [],
         "wert": 2630000,
         "verein": "109",
-        "lastPoints": 0,
+        "lastPoints": -1,
         "transfermarktDoDe": {
           "date": "01.09.2026",
           "haveToCheck": false,
@@ -9007,7 +9007,7 @@
         "isNotName": [],
         "wert": 4640000,
         "verein": "14",
-        "lastPoints": 4,
+        "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "02.09.2026",
           "name": "Finn Jeltsch",
@@ -11312,7 +11312,7 @@
         "isNotName": [],
         "wert": 10490000,
         "verein": "21",
-        "lastPoints": 12,
+        "lastPoints": 13,
         "transfermarktDoDe": {
           "date": "04.09.2026",
           "haveToCheck": false,
@@ -12144,7 +12144,7 @@
         "isNotName": [],
         "wert": 5680000,
         "verein": "62",
-        "lastPoints": 0,
+        "lastPoints": 9,
         "transfermarktDoDe": {
           "date": "06.09.2026",
           "name": "Leon Avdullahu",
@@ -15593,7 +15593,7 @@
         "isNotName": [],
         "wert": 8310000,
         "verein": "21",
-        "lastPoints": -1,
+        "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "08.09.2026",
           "name": "Maximilian Eggestein",
@@ -17269,7 +17269,7 @@
         "isNotName": [],
         "wert": 15020000,
         "verein": "62",
-        "lastPoints": 0,
+        "lastPoints": 7,
         "transfermarktDoDe": {
           "date": "24.08.2026",
           "name": "Fisnik Asllani",
@@ -17351,7 +17351,7 @@
         "isNotName": [],
         "wert": 2000000,
         "verein": "62",
-        "lastPoints": 0,
+        "lastPoints": 6,
         "transfermarktDoDe": {
           "date": "27.08.2026",
           "name": "Oliver Baumann",
@@ -17395,7 +17395,11 @@
           {"2023": 168},
           {"2024": 94}
         ],
-        "spieltagspunkte": [],
+        "spieltagspunkte": [{
+          "totalPoints": 54,
+          "value": 6,
+          "key": 13
+        }],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
@@ -17525,7 +17529,7 @@
           }
         ],
         "withinSquad": true,
-        "onMarket": false,
+        "onMarket": true,
         "retired": false,
         "position": "MITTELFELD",
         "attribute": {"ligainsiderRanking": {
@@ -17735,7 +17739,7 @@
         "isNotName": [],
         "wert": 2320000,
         "verein": "109",
-        "lastPoints": 0,
+        "lastPoints": -3,
         "transfermarktDoDe": {
           "date": "27.08.2026",
           "name": "Tom Rothe",
@@ -18214,7 +18218,7 @@
         "isNotName": [],
         "wert": 4510000,
         "verein": "62",
-        "lastPoints": 0,
+        "lastPoints": 5,
         "lastSeasonPoints": 220,
         "punkte": 24,
         "realWert": 2500000,
@@ -18688,7 +18692,7 @@
         "isNotName": [],
         "wert": 1160000,
         "verein": "109",
-        "lastPoints": 0,
+        "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "24.08.2026",
           "name": "Tim Skarke",
@@ -19417,7 +19421,7 @@
         "isNotName": [],
         "wert": 2630000,
         "verein": "21",
-        "lastPoints": 6,
+        "lastPoints": 7,
         "transfermarktDoDe": {
           "date": "02.09.2026",
           "name": "Mio Backhaus",
@@ -23449,7 +23453,7 @@
         "isNotName": [],
         "verein": "62",
         "wert": 8590000,
-        "lastPoints": 0,
+        "lastPoints": 13,
         "transfermarktDoDe": {
           "date": "05.09.2026",
           "name": "Vladimír Coufal",
@@ -24893,7 +24897,7 @@
         "isNotName": [],
         "verein": "14",
         "wert": 13600000,
-        "lastPoints": 6,
+        "lastPoints": 7,
         "transfermarktDoDe": {
           "date": "25.08.2026",
           "name": "Bilal El Khannouss",
@@ -33911,7 +33915,7 @@
         "punktekorrektur": [],
         "verein": "14",
         "wert": 1790000,
-        "lastPoints": 4,
+        "lastPoints": 7,
         "transfermarktDoDe": {
           "date": "31.08.2026",
           "haveToCheck": true,
@@ -39110,7 +39114,7 @@
         "punktekorrektur": [],
         "verein": "21",
         "wert": 2910000,
-        "lastPoints": 2,
+        "lastPoints": 6,
         "transfermarktDoDe": {
           "date": "25.08.2026",
           "haveToCheck": false,
