@@ -1,5 +1,5 @@
 {
-  "lastProcessedMatchday": 13,
+  "lastProcessedMatchday": 14,
   "lastBigUpdate": "21.09.2026",
   "lastProcessedComstatsSpieltagsdaten": 5,
   "lastUpdate": "21.09.2026",
@@ -282,7 +282,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 5880000,
+        "wert": 5430000,
         "verein": "3",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -344,6 +344,11 @@
             "totalPoints": 42,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 42,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -673,7 +678,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 760000,
+        "wert": 790000,
         "verein": "1",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -757,6 +762,11 @@
             "value": 0,
             "key": 12,
             "info": "Interpoliert, weil Datenlücke erkannt"
+          },
+          {
+            "totalPoints": 20,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -951,7 +961,7 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 1590000,
+        "wert": 1470000,
         "verein": "18",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -1023,6 +1033,11 @@
             "totalPoints": 32,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 32,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -1061,9 +1076,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 5850000,
+        "wert": 6000000,
         "verein": "21",
-        "lastPoints": 5,
+        "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "01.09.2026",
           "name": "Philipp Lienhart",
@@ -1072,7 +1087,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 69,
-        "punkte": 60,
+        "punkte": 63,
         "realWert": 10000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -1124,6 +1139,11 @@
             "totalPoints": 60,
             "value": 5,
             "key": 13
+          },
+          {
+            "totalPoints": 63,
+            "value": 3,
+            "key": 14
           }
         ],
         "retired": false,
@@ -1179,7 +1199,7 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 10150000,
+        "wert": 9990000,
         "verein": "14",
         "lastPoints": 2,
         "transfermarktDoDe": {
@@ -1190,7 +1210,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 218,
-        "punkte": 49,
+        "punkte": 51,
         "realWert": 22000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -1251,6 +1271,11 @@
             "totalPoints": 49,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 51,
+            "value": 2,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -1460,7 +1485,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 4920000,
+        "wert": 5190000,
         "verein": "92",
         "lastPoints": 7,
         "transfermarktDoDe": {
@@ -1472,7 +1497,7 @@
         },
         "wettbasis": {"playerName": "Castello Lukeba"},
         "lastSeasonPoints": 105,
-        "punkte": 38,
+        "punkte": 45,
         "realWert": 50000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -1533,6 +1558,11 @@
             "totalPoints": 38,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 45,
+            "value": 7,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -1921,7 +1951,7 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 19460000,
+        "wert": 18490000,
         "verein": "1",
         "lastPoints": 0,
         "lastSeasonPoints": 128,
@@ -1972,6 +2002,11 @@
             "totalPoints": 93,
             "value": 3,
             "key": 13
+          },
+          {
+            "totalPoints": 93,
+            "value": 0,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -2003,7 +2038,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 3180000,
+        "wert": 3130000,
         "verein": "14",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -2040,11 +2075,18 @@
           {"2022": 9},
           {"2024": 1}
         ],
-        "spieltagspunkte": [{
-          "totalPoints": 24,
-          "value": 7,
-          "key": 13
-        }],
+        "spieltagspunkte": [
+          {
+            "totalPoints": 24,
+            "value": 7,
+            "key": 13
+          },
+          {
+            "totalPoints": 24,
+            "value": 0,
+            "key": 14
+          }
+        ],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
@@ -2151,7 +2193,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 8420000,
+        "wert": 8610000,
         "verein": "9",
         "lastPoints": 6,
         "transfermarktDoDe": {
@@ -2162,7 +2204,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 114,
-        "punkte": 56,
+        "punkte": 62,
         "realWert": 15000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -2223,6 +2265,11 @@
             "totalPoints": 56,
             "value": 7,
             "key": 13
+          },
+          {
+            "totalPoints": 62,
+            "value": 6,
+            "key": 14
           }
         ],
         "retired": false,
@@ -2277,7 +2324,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 2220000,
+        "wert": 2210000,
         "verein": "6",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -2325,6 +2372,11 @@
             "totalPoints": 41,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 41,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -2545,7 +2597,7 @@
         "comAnalystics": {"link": "https://www.com-analytics.de/player/33869"},
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/elias-baum_35727/",
-          "playerName": "Baum",
+          "playerName": "Elias Baum",
           "playerId": "35727"
         },
         "lastWert": 2380000,
@@ -2577,6 +2629,7 @@
           "leistungsDaten": {},
           "alter": 19
         },
+        "wettbasis": {"playerName": "Elias Baum"},
         "lastSeasonPoints": 7,
         "punkte": 30,
         "realWert": 4000000,
@@ -2763,7 +2816,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 181,
-        "punkte": 72,
+        "punkte": 78,
         "realWert": 12000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -2827,6 +2880,11 @@
             "totalPoints": 72,
             "value": 16,
             "key": 13
+          },
+          {
+            "totalPoints": 78,
+            "value": 6,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -2884,7 +2942,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2160000,
+        "wert": 2170000,
         "verein": "21",
         "lastPoints": 4,
         "transfermarktDoDe": {
@@ -2895,7 +2953,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 102,
-        "punkte": 31,
+        "punkte": 35,
         "realWert": 3000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -2962,6 +3020,11 @@
             "totalPoints": 31,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 35,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -3001,7 +3064,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 1200000,
+        "wert": 1380000,
         "verein": "62",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -3077,6 +3140,11 @@
             "totalPoints": 16,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 16,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -3221,9 +3289,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2260000,
+        "wert": 2370000,
         "verein": "68",
-        "lastPoints": 1,
+        "lastPoints": 5,
         "transfermarktDoDe": {
           "date": "24.08.2026",
           "name": "Finn Dahmen",
@@ -3232,7 +3300,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 103,
-        "punkte": 62,
+        "punkte": 67,
         "realWert": 12000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -3296,6 +3364,11 @@
             "totalPoints": 62,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 67,
+            "value": 5,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -3429,7 +3502,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 3830000,
+        "wert": 3580000,
         "verein": "13",
         "lastPoints": 4,
         "transfermarktDoDe": {
@@ -3444,7 +3517,7 @@
           "alter": 26
         },
         "lastSeasonPoints": 69,
-        "punkte": 52,
+        "punkte": 56,
         "realWert": 3000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -3507,6 +3580,11 @@
             "totalPoints": 52,
             "value": 5,
             "key": 13
+          },
+          {
+            "totalPoints": 56,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -3746,6 +3824,11 @@
             "totalPoints": 20,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 20,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -3798,7 +3881,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2710000,
+        "wert": 2620000,
         "verein": "92",
         "lastPoints": 3,
         "transfermarktDoDe": {
@@ -3809,7 +3892,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 40,
-        "punkte": 63,
+        "punkte": 66,
         "realWert": 15000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -3867,6 +3950,11 @@
             "totalPoints": 63,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 66,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -3985,11 +4073,11 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 6480000,
+        "wert": 6560000,
         "verein": "6",
         "lastPoints": 2,
         "lastSeasonPoints": 115,
-        "punkte": 67,
+        "punkte": 69,
         "realWert": 4000000,
         "lastUpdate": "26.09.2026",
         "historicalPoints": [{"2024": 85}],
@@ -4033,6 +4121,11 @@
             "totalPoints": 67,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 69,
+            "value": 2,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -4246,7 +4339,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 6140000,
+        "wert": 6060000,
         "verein": "21",
         "lastPoints": 4,
         "transfermarktDoDe": {
@@ -4261,7 +4354,7 @@
           "alter": 24
         },
         "lastSeasonPoints": 75,
-        "punkte": 55,
+        "punkte": 59,
         "realWert": 15000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -4319,6 +4412,11 @@
             "totalPoints": 55,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 59,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -4359,7 +4457,7 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 2080000,
+        "wert": 2060000,
         "verein": "8",
         "lastPoints": 4,
         "transfermarktDoDe": {
@@ -4374,7 +4472,7 @@
           "alter": 32
         },
         "lastSeasonPoints": 76,
-        "punkte": 53,
+        "punkte": 57,
         "realWert": 6000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -4438,6 +4536,11 @@
             "totalPoints": 53,
             "value": 6,
             "key": 13
+          },
+          {
+            "totalPoints": 57,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -4569,7 +4672,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 10100000,
+        "wert": 10320000,
         "verein": "21",
         "lastPoints": 7,
         "transfermarktDoDe": {
@@ -4580,7 +4683,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 143,
-        "punkte": 74,
+        "punkte": 81,
         "realWert": 5000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -4653,6 +4756,11 @@
             "totalPoints": 74,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 81,
+            "value": 7,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -4780,7 +4888,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 12080000,
+        "wert": 12090000,
         "verein": "1",
         "lastPoints": 5,
         "transfermarktDoDe": {
@@ -4795,7 +4903,7 @@
           "alter": 22
         },
         "lastSeasonPoints": 141,
-        "punkte": 70,
+        "punkte": 75,
         "realWert": 50000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -4853,6 +4961,11 @@
             "totalPoints": 70,
             "value": 15,
             "key": 13
+          },
+          {
+            "totalPoints": 75,
+            "value": 5,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -5060,7 +5173,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 8110000,
+        "wert": 8150000,
         "verein": "21",
         "lastPoints": 2,
         "transfermarktDoDe": {
@@ -5072,7 +5185,7 @@
         },
         "wettbasis": {"playerName": "Jan-Niklas Beste"},
         "lastSeasonPoints": 98,
-        "punkte": 65,
+        "punkte": 67,
         "realWert": 10000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -5133,6 +5246,11 @@
             "totalPoints": 65,
             "value": 13,
             "key": 13
+          },
+          {
+            "totalPoints": 67,
+            "value": 2,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -5308,7 +5426,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 3620000,
+        "wert": 3870000,
         "verein": "92",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -5318,11 +5436,7 @@
           "id": 897424,
           "leistungsDaten": {}
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/assan-ouedraogo_36735/",
-          "playerName": "Assan Ouédraogo",
-          "playerId": "36735"
-        },
+        "wettbasis": {"playerName": "Assan Ouédraogo"},
         "lastSeasonPoints": 80,
         "punkte": 6,
         "realWert": 28000000,
@@ -5390,9 +5504,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 18650000,
+        "wert": 18850000,
         "verein": "8",
-        "lastPoints": 10,
+        "lastPoints": 4,
         "transfermarktDoDe": {
           "date": "27.08.2026",
           "name": "Aleix García",
@@ -5401,7 +5515,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 212,
-        "punkte": 104,
+        "punkte": 108,
         "realWert": 20000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -5439,6 +5553,11 @@
             "totalPoints": 104,
             "value": 10,
             "key": 13
+          },
+          {
+            "totalPoints": 108,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -5491,7 +5610,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2070000,
+        "wert": 2280000,
         "verein": "109",
         "lastPoints": 8,
         "transfermarktDoDe": {
@@ -5502,7 +5621,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 126,
-        "punkte": 20,
+        "punkte": 28,
         "realWert": 20000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -5560,6 +5679,11 @@
             "totalPoints": 20,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 28,
+            "value": 8,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -5670,7 +5794,7 @@
         "comAnalystics": {"link": "https://www.com-analytics.de/player/34001"},
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/ramon-hendriks_23957/",
-          "playerName": "Hendriks",
+          "playerName": "Ramon Hendriks",
           "playerId": "23957"
         },
         "lastWert": 2600000,
@@ -5904,11 +6028,11 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 10010000,
+        "wert": 10260000,
         "verein": "9",
         "lastPoints": 7,
         "lastSeasonPoints": 111,
-        "punkte": 56,
+        "punkte": 63,
         "realWert": 45000000,
         "lastUpdate": "26.09.2026",
         "historicalPoints": [{"2024": 77}],
@@ -5952,6 +6076,11 @@
             "totalPoints": 56,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 63,
+            "value": 7,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -6304,7 +6433,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 690000,
+        "wert": 650000,
         "verein": "9",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -6368,6 +6497,11 @@
             "totalPoints": 7,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 7,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -6843,7 +6977,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 15980000,
+        "wert": 16590000,
         "verein": "92",
         "lastPoints": 11,
         "transfermarktDoDe": {
@@ -6858,7 +6992,7 @@
           "alter": 20
         },
         "lastSeasonPoints": 151,
-        "punkte": 95,
+        "punkte": 106,
         "realWert": 32000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -6916,10 +7050,15 @@
             "totalPoints": 95,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 106,
+            "value": 11,
+            "key": 14
           }
         ],
         "withinSquad": true,
-        "onMarket": true,
+        "onMarket": false,
         "retired": false,
         "attribute": {"ligainsiderRanking": {
           "punkte": 260,
@@ -7041,7 +7180,7 @@
         },
         "wettbasis": {"playerName": "Alphonso Davies"},
         "lastSeasonPoints": 45,
-        "punkte": 49,
+        "punkte": 54,
         "realWert": 40000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -7102,6 +7241,11 @@
             "totalPoints": 49,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 54,
+            "value": 5,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -7153,7 +7297,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 1380000,
+        "wert": 1470000,
         "verein": "62",
         "lastPoints": 4,
         "transfermarktDoDe": {
@@ -7169,7 +7313,7 @@
         },
         "wettbasis": {"playerName": "Robin Hranac"},
         "lastSeasonPoints": 88,
-        "punkte": 9,
+        "punkte": 13,
         "realWert": 10000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -7227,6 +7371,11 @@
             "totalPoints": 9,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 13,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -7307,7 +7456,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 3780000,
+        "wert": 4000000,
         "verein": "62",
         "lastPoints": 0,
         "lastSeasonPoints": 113,
@@ -7361,6 +7510,11 @@
             "totalPoints": 43,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 43,
+            "value": 0,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -7789,7 +7943,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2630000,
+        "wert": 2390000,
         "verein": "109",
         "lastPoints": -1,
         "transfermarktDoDe": {
@@ -7805,7 +7959,7 @@
           "alter": 25
         },
         "lastSeasonPoints": 134,
-        "punkte": 13,
+        "punkte": 12,
         "realWert": 9000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -7852,6 +8006,11 @@
             "totalPoints": 13,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 12,
+            "value": -1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -7893,7 +8052,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 13000000,
+        "wert": 12940000,
         "verein": "5",
         "lastPoints": 3,
         "transfermarktDoDe": {
@@ -7904,7 +8063,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 188,
-        "punkte": 62,
+        "punkte": 65,
         "realWert": 55000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -7970,6 +8129,11 @@
             "totalPoints": 62,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 65,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -7998,6 +8162,7 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/34063"},
+        "elfDesSpieltages": 1,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/alexis-claude-maurice_20630/",
           "playerName": "Claude-Maurice",
@@ -8033,7 +8198,7 @@
           "alter": 27
         },
         "lastSeasonPoints": 154,
-        "punkte": 44,
+        "punkte": 60,
         "realWert": 15000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -8086,6 +8251,11 @@
             "totalPoints": 44,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 60,
+            "value": 16,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -8363,9 +8533,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 12030000,
+        "wert": 12220000,
         "verein": "18",
-        "lastPoints": 2,
+        "lastPoints": 8,
         "transfermarktDoDe": {
           "date": "01.09.2026",
           "name": "Phillip Tietz",
@@ -8374,7 +8544,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 98,
-        "punkte": 82,
+        "punkte": 90,
         "realWert": 4000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -8435,6 +8605,11 @@
             "totalPoints": 82,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 90,
+            "value": 8,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -8552,7 +8727,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 3640000,
+        "wert": 3520000,
         "verein": "68",
         "lastPoints": 4,
         "transfermarktDoDe": {
@@ -8568,7 +8743,7 @@
           "alter": 20
         },
         "lastSeasonPoints": 66,
-        "punkte": 54,
+        "punkte": 58,
         "realWert": 5000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -8626,6 +8801,11 @@
             "totalPoints": 54,
             "value": -1,
             "key": 13
+          },
+          {
+            "totalPoints": 58,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -8674,7 +8854,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2660000,
+        "wert": 2910000,
         "verein": "14",
         "lastPoints": 6,
         "transfermarktDoDe": {
@@ -8685,7 +8865,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 80,
-        "punkte": 22,
+        "punkte": 28,
         "realWert": 8000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -8749,6 +8929,11 @@
             "totalPoints": 22,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 28,
+            "value": 6,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -8883,7 +9068,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 5630000,
+        "wert": 5680000,
         "verein": "5",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -8957,6 +9142,11 @@
             "totalPoints": 60,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 60,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -9005,7 +9195,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 4640000,
+        "wert": 4590000,
         "verein": "14",
         "lastPoints": 3,
         "transfermarktDoDe": {
@@ -9017,7 +9207,7 @@
         },
         "wettbasis": {"playerName": "Finn Jeltsch"},
         "lastSeasonPoints": 59,
-        "punkte": 47,
+        "punkte": 50,
         "realWert": 35000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -9075,6 +9265,11 @@
             "totalPoints": 47,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 50,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -9123,7 +9318,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 4550000,
+        "wert": 4120000,
         "verein": "92",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -9192,6 +9387,11 @@
             "totalPoints": 52,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 52,
+            "value": 0,
+            "key": 14
           }
         ],
         "retired": false,
@@ -9523,11 +9723,7 @@
           "id": 124410,
           "leistungsDaten": {}
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/rani-khedira_2122/",
-          "playerName": "Rani Khedira",
-          "playerId": "2122"
-        },
+        "wettbasis": {"playerName": "Rani Khedira"},
         "lastSeasonPoints": 110,
         "punkte": 16,
         "realWert": 2000000,
@@ -9629,7 +9825,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 1750000,
+        "wert": 1700000,
         "verein": "8",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -9712,6 +9908,11 @@
             "totalPoints": 25,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 25,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -9767,11 +9968,7 @@
           "leistungsDaten": {},
           "alter": 26
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/joel-schmied_38328/",
-          "playerName": "Joël Schmied",
-          "playerId": "38328"
-        },
+        "wettbasis": {"playerName": "Joël Schmied"},
         "lastSeasonPoints": 23,
         "punkte": 28,
         "realWert": 3000000,
@@ -9829,9 +10026,9 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 12870000,
+        "wert": 13550000,
         "verein": "13",
-        "lastPoints": 13,
+        "lastPoints": 8,
         "transfermarktDoDe": {
           "date": "02.09.2026",
           "haveToCheck": false,
@@ -9845,7 +10042,7 @@
           "alter": 19
         },
         "lastSeasonPoints": 151,
-        "punkte": 58,
+        "punkte": 66,
         "realWert": 45000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -9903,6 +10100,11 @@
             "totalPoints": 58,
             "value": 13,
             "key": 13
+          },
+          {
+            "totalPoints": 66,
+            "value": 8,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -10089,11 +10291,7 @@
           "leistungsDaten": {},
           "alter": 27
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/miro-muheim_26094/",
-          "playerName": "Miro Muheim",
-          "playerId": "26094"
-        },
+        "wettbasis": {"playerName": "Miro Muheim"},
         "lastBigUpdate": "21.09.2026",
         "stats": {
           "notenDurchschnitt": "0",
@@ -10137,7 +10335,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 4070000,
+        "wert": 4140000,
         "verein": "4",
         "lastPoints": 0,
         "lastSeasonPoints": 114,
@@ -10185,6 +10383,11 @@
             "totalPoints": 44,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 44,
+            "value": 0,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -10219,7 +10422,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 6680000,
+        "wert": 6290000,
         "verein": "13",
         "lastPoints": 3,
         "transfermarktDoDe": {
@@ -10231,7 +10434,7 @@
         },
         "wettbasis": {"playerName": "Tom Krauß"},
         "lastSeasonPoints": 87,
-        "punkte": 65,
+        "punkte": 68,
         "realWert": 4500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -10289,6 +10492,11 @@
             "totalPoints": 65,
             "value": 5,
             "key": 13
+          },
+          {
+            "totalPoints": 68,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -10531,7 +10739,7 @@
         "comAnalystics": {"link": "https://www.com-analytics.de/player/33141"},
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/julian-ryerson_18478/",
-          "playerName": "Ryerson",
+          "playerName": "Julian Ryerson",
           "playerId": "18478"
         },
         "lastWert": 4150000,
@@ -10552,7 +10760,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 4160000,
+        "wert": 3740000,
         "verein": "5",
         "lastPoints": 3,
         "transfermarktDoDe": {
@@ -10564,7 +10772,7 @@
         },
         "wettbasis": {"playerName": "Julian Ryerson"},
         "lastSeasonPoints": 128,
-        "punkte": 31,
+        "punkte": 34,
         "realWert": 25000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -10629,6 +10837,11 @@
             "totalPoints": 31,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 34,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -10759,9 +10972,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2890000,
+        "wert": 2630000,
         "verein": "68",
-        "lastPoints": 4,
+        "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "04.09.2026",
           "name": "Robin Fellhauer",
@@ -10774,7 +10987,7 @@
           "alter": 27
         },
         "lastSeasonPoints": 125,
-        "punkte": 47,
+        "punkte": 48,
         "realWert": 3500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -10832,6 +11045,11 @@
             "totalPoints": 47,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 48,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -10917,7 +11135,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 1280000,
+        "wert": 1320000,
         "verein": "8",
         "lastPoints": 0,
         "lastSeasonPoints": 104,
@@ -10972,6 +11190,11 @@
             "totalPoints": 26,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 26,
+            "value": 0,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -11081,11 +11304,7 @@
           "id": 290587,
           "leistungsDaten": {}
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/ellyes-skhiri_20776/",
-          "playerName": "Ellyes Skhiri",
-          "playerId": "20776"
-        },
+        "wettbasis": {"playerName": "Ellyes Skhiri"},
         "lastSeasonPoints": 54,
         "punkte": 20,
         "realWert": 5000000,
@@ -11289,7 +11508,7 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/34184"},
-        "elfDesSpieltages": 2,
+        "elfDesSpieltages": 3,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/yuito-suzuki_37105/",
           "playerName": "Yuito",
@@ -11310,7 +11529,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 10490000,
+        "wert": 10920000,
         "verein": "21",
         "lastPoints": 13,
         "transfermarktDoDe": {
@@ -11326,7 +11545,7 @@
           "alter": 23
         },
         "lastSeasonPoints": 89,
-        "punkte": 77,
+        "punkte": 90,
         "realWert": 24000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -11384,6 +11603,11 @@
             "totalPoints": 77,
             "value": 10,
             "key": 13
+          },
+          {
+            "totalPoints": 90,
+            "value": 13,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -11829,7 +12053,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 2940000,
+        "wert": 2890000,
         "verein": "13",
         "lastPoints": 5,
         "transfermarktDoDe": {
@@ -11844,7 +12068,7 @@
           "alter": 22
         },
         "lastSeasonPoints": 100,
-        "punkte": 41,
+        "punkte": 46,
         "realWert": 8000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -11902,6 +12126,11 @@
             "totalPoints": 41,
             "value": 6,
             "key": 13
+          },
+          {
+            "totalPoints": 46,
+            "value": 5,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -12020,7 +12249,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 5800000,
+        "wert": 5470000,
         "verein": "5",
         "lastPoints": 2,
         "transfermarktDoDe": {
@@ -12035,7 +12264,7 @@
           "alter": 19
         },
         "lastSeasonPoints": 95,
-        "punkte": 60,
+        "punkte": 62,
         "realWert": 40000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -12093,6 +12322,11 @@
             "totalPoints": 60,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 62,
+            "value": 2,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -12142,7 +12376,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 5680000,
+        "wert": 5990000,
         "verein": "62",
         "lastPoints": 9,
         "transfermarktDoDe": {
@@ -12157,7 +12391,7 @@
           "alter": 21
         },
         "lastSeasonPoints": 121,
-        "punkte": 64,
+        "punkte": 73,
         "realWert": 30000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -12215,6 +12449,11 @@
             "totalPoints": 64,
             "value": 5,
             "key": 13
+          },
+          {
+            "totalPoints": 73,
+            "value": 9,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -12267,7 +12506,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 20560000,
+        "wert": 21190000,
         "verein": "8",
         "lastPoints": 11,
         "transfermarktDoDe": {
@@ -12278,7 +12517,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 174,
-        "punkte": 117,
+        "punkte": 128,
         "realWert": 18000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -12333,21 +12572,29 @@
             "totalPoints": 117,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 128,
+            "value": 11,
+            "key": 14
           }
         ],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
-        "attribute": {"ligainsiderRanking": {
-          "punkte": 249,
-          "einsaetzeBewertet": 4,
-          "durchschnittsnote": 2.75,
-          "verein": "Bayer 04 Leverkusen",
-          "lastUpdate": "26.09.2026",
-          "durchschnittsminuten": 69,
-          "durchschnittspunkte": 62.25,
-          "rang": 16
-        }},
+        "attribute": {
+          "ligainsiderRanking": {
+            "punkte": 249,
+            "einsaetzeBewertet": 4,
+            "durchschnittsnote": 2.75,
+            "verein": "Bayer 04 Leverkusen",
+            "lastUpdate": "26.09.2026",
+            "durchschnittsminuten": 69,
+            "durchschnittspunkte": 62.25,
+            "rang": 16
+          },
+          "SonstigeInfos": ["meisten Punkte (128)"]
+        },
         "position": "STURM",
         "possibleNames": [
           "Patrik Schick",
@@ -12473,7 +12720,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 9080000,
+        "wert": 8840000,
         "verein": "1",
         "lastPoints": 3,
         "transfermarktDoDe": {
@@ -12489,7 +12736,7 @@
           "alter": 17
         },
         "lastSeasonPoints": 115,
-        "punkte": 57,
+        "punkte": 60,
         "realWert": 60000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -12547,6 +12794,11 @@
             "totalPoints": 57,
             "value": 6,
             "key": 13
+          },
+          {
+            "totalPoints": 60,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -12899,7 +13151,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 720000,
+        "wert": 760000,
         "verein": "81",
         "lastPoints": 5,
         "transfermarktDoDe": {
@@ -12915,7 +13167,7 @@
           "alter": 24
         },
         "lastSeasonPoints": 84,
-        "punkte": 25,
+        "punkte": 30,
         "realWert": 4000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -12973,6 +13225,11 @@
             "totalPoints": 25,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 30,
+            "value": 5,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -13012,7 +13269,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 6350000,
+        "wert": 6520000,
         "verein": "8",
         "lastPoints": 4,
         "transfermarktDoDe": {
@@ -13027,7 +13284,7 @@
           "alter": 22
         },
         "lastSeasonPoints": 126,
-        "punkte": 54,
+        "punkte": 58,
         "realWert": 45000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -13085,6 +13342,11 @@
             "totalPoints": 54,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 58,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -13219,9 +13481,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 10210000,
+        "wert": 10120000,
         "verein": "8",
-        "lastPoints": 9,
+        "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "06.09.2026",
           "name": "Edmond Tapsoba",
@@ -13230,7 +13492,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 166,
-        "punkte": 54,
+        "punkte": 57,
         "realWert": 35000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -13295,6 +13557,11 @@
             "totalPoints": 54,
             "value": 9,
             "key": 13
+          },
+          {
+            "totalPoints": 57,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -13346,9 +13613,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 8560000,
+        "wert": 8050000,
         "verein": "5",
-        "lastPoints": 4,
+        "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "06.09.2026",
           "name": "Maximilian Beier",
@@ -13358,7 +13625,7 @@
         },
         "wettbasis": {"playerName": "Maximilian Beier"},
         "lastSeasonPoints": 149,
-        "punkte": 56,
+        "punkte": 57,
         "realWert": 40000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -13421,6 +13688,11 @@
             "totalPoints": 56,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 57,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -13471,7 +13743,7 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 2240000,
+        "wert": 2200000,
         "verein": "68",
         "lastPoints": 2,
         "transfermarktDoDe": {
@@ -13482,7 +13754,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 13,
-        "punkte": 26,
+        "punkte": 28,
         "realWert": 2000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -13507,11 +13779,18 @@
           {"2023": 37},
           {"2024": 26}
         ],
-        "spieltagspunkte": [{
-          "totalPoints": 26,
-          "value": 2,
-          "key": 13
-        }],
+        "spieltagspunkte": [
+          {
+            "totalPoints": 26,
+            "value": 2,
+            "key": 13
+          },
+          {
+            "totalPoints": 28,
+            "value": 2,
+            "key": 14
+          }
+        ],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
@@ -13885,7 +14164,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 4510000,
+        "wert": 4090000,
         "verein": "3",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -13939,6 +14218,11 @@
             "totalPoints": 64,
             "value": 3,
             "key": 13
+          },
+          {
+            "totalPoints": 64,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -13975,7 +14259,7 @@
         "comAnalystics": {"link": "https://www.com-analytics.de/player/33263"},
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/ragnar-ache_23720/",
-          "playerName": "Ache",
+          "playerName": "Ragnar Ache",
           "playerId": "23720"
         },
         "lastWert": 5550000,
@@ -14778,9 +15062,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 4700000,
+        "wert": 4610000,
         "verein": "6",
-        "lastPoints": -1,
+        "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "07.09.2026",
           "name": "Eren Dinkci",
@@ -14789,7 +15073,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 65,
-        "punkte": 53,
+        "punkte": 54,
         "realWert": 6000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -14852,6 +15136,11 @@
             "totalPoints": 53,
             "value": -1,
             "key": 13
+          },
+          {
+            "totalPoints": 54,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -14914,7 +15203,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 1820000,
+        "wert": 1830000,
         "verein": "13",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -14928,11 +15217,7 @@
           "leistungsDaten": {},
           "alter": 30
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/marvin-schwaebe_2626/",
-          "playerName": "Marvin Schwabe",
-          "playerId": "2626"
-        },
+        "wettbasis": {"playerName": "Marvin Schwabe"},
         "lastSeasonPoints": 106,
         "punkte": 67,
         "realWert": 3000000,
@@ -14996,6 +15281,11 @@
             "totalPoints": 67,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 67,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -15125,7 +15415,7 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 5150000,
+        "wert": 5520000,
         "verein": "1",
         "lastPoints": 9,
         "transfermarktDoDe": {
@@ -15136,7 +15426,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 123,
-        "punkte": 41,
+        "punkte": 50,
         "realWert": 40000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -15200,6 +15490,11 @@
             "totalPoints": 41,
             "value": 3,
             "key": 13
+          },
+          {
+            "totalPoints": 50,
+            "value": 9,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -15340,7 +15635,7 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 4230000,
+        "wert": 4040000,
         "verein": "14",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -15414,6 +15709,11 @@
             "totalPoints": 35,
             "value": 3,
             "key": 13
+          },
+          {
+            "totalPoints": 35,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -15591,7 +15891,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 8310000,
+        "wert": 7820000,
         "verein": "21",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -15670,6 +15970,11 @@
             "totalPoints": 79,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 79,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -15712,7 +16017,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 10960000,
+        "wert": 11240000,
         "verein": "92",
         "lastPoints": 11,
         "transfermarktDoDe": {
@@ -15723,7 +16028,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 195,
-        "punkte": 64,
+        "punkte": 75,
         "realWert": 25000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -15786,6 +16091,11 @@
             "totalPoints": 64,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 75,
+            "value": 11,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -15816,7 +16126,7 @@
         "comAnalystics": {"link": "https://www.com-analytics.de/player/33437"},
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/angelo-stiller_20766/",
-          "playerName": "Stiller",
+          "playerName": "Angelo Stiller",
           "playerId": "20766"
         },
         "lastWert": 9320000,
@@ -15914,7 +16224,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2920000,
+        "wert": 2960000,
         "verein": "9",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -15966,6 +16276,11 @@
             "totalPoints": 62,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 62,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -16090,7 +16405,7 @@
         "comAnalystics": {"link": "https://www.com-analytics.de/player/32452"},
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/waldemar-anton_5837/",
-          "playerName": "Anton",
+          "playerName": "Waldemar Anton",
           "playerId": "5837"
         },
         "lastWert": 7160000,
@@ -16111,7 +16426,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 5270000,
+        "wert": 4680000,
         "verein": "5",
         "lastPoints": -4,
         "transfermarktDoDe": {
@@ -16123,7 +16438,7 @@
         },
         "wettbasis": {"playerName": "Waldemar Anton"},
         "lastSeasonPoints": 162,
-        "punkte": 52,
+        "punkte": 48,
         "realWert": 18000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -16190,6 +16505,11 @@
             "totalPoints": 52,
             "value": -1,
             "key": 13
+          },
+          {
+            "totalPoints": 48,
+            "value": -4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -16438,7 +16758,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2940000,
+        "wert": 3090000,
         "verein": "92",
         "lastPoints": 4,
         "transfermarktDoDe": {
@@ -16449,7 +16769,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 23,
-        "punkte": 34,
+        "punkte": 38,
         "realWert": 7000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -16517,6 +16837,11 @@
             "totalPoints": 34,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 38,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -16612,11 +16937,11 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 2270000,
+        "wert": 2390000,
         "verein": "1",
         "lastPoints": 7,
         "lastSeasonPoints": 52,
-        "punkte": 33,
+        "punkte": 40,
         "realWert": 18000000,
         "lastUpdate": "26.09.2026",
         "historicalPoints": [{"2024": 6}],
@@ -16660,6 +16985,11 @@
             "totalPoints": 33,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 40,
+            "value": 7,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -16870,19 +17200,16 @@
         "onMarket": false,
         "retired": false,
         "position": "MITTELFELD",
-        "attribute": {
-          "ligainsiderRanking": {
-            "punkte": 209,
-            "einsaetzeBewertet": 4,
-            "durchschnittsnote": 3,
-            "verein": "Borussia Dortmund",
-            "lastUpdate": "26.09.2026",
-            "durchschnittsminuten": 61,
-            "durchschnittspunkte": 52.25,
-            "rang": 57
-          },
-          "SonstigeInfos": ["meisten Punkte (119)"]
-        },
+        "attribute": {"ligainsiderRanking": {
+          "punkte": 209,
+          "einsaetzeBewertet": 4,
+          "durchschnittsnote": 3,
+          "verein": "Borussia Dortmund",
+          "lastUpdate": "26.09.2026",
+          "durchschnittsminuten": 61,
+          "durchschnittspunkte": 52.25,
+          "rang": 57
+        }},
         "possibleNames": [
           "Felix Nmecha",
           "F. Nmecha",
@@ -16895,6 +17222,7 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/33504"},
+        "elfDesSpieltages": 1,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/tom-bischof_26133/",
           "playerName": "Bischof",
@@ -16918,7 +17246,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 10240000,
+        "wert": 10400000,
         "verein": "1",
         "lastPoints": 10,
         "transfermarktDoDe": {
@@ -16929,7 +17257,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 123,
-        "punkte": 57,
+        "punkte": 67,
         "realWert": 40000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -16991,6 +17319,11 @@
             "totalPoints": 57,
             "value": 3,
             "key": 13
+          },
+          {
+            "totalPoints": 67,
+            "value": 10,
+            "key": 14
           }
         ],
         "retired": false,
@@ -17147,7 +17480,7 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/32509"},
-        "elfDesSpieltages": 3,
+        "elfDesSpieltages": 4,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/maximilian-mittelstaedt_6206/",
           "playerName": "Mittelstädt",
@@ -17267,7 +17600,7 @@
           "fuss": "beidfüßig"
         },
         "isNotName": [],
-        "wert": 15020000,
+        "wert": 15150000,
         "verein": "62",
         "lastPoints": 7,
         "transfermarktDoDe": {
@@ -17282,7 +17615,7 @@
           "alter": 22
         },
         "lastSeasonPoints": 171,
-        "punkte": 61,
+        "punkte": 68,
         "realWert": 35000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -17310,6 +17643,11 @@
             "totalPoints": 61,
             "value": 9,
             "key": 13
+          },
+          {
+            "totalPoints": 68,
+            "value": 7,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -17349,7 +17687,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2000000,
+        "wert": 2090000,
         "verein": "62",
         "lastPoints": 6,
         "transfermarktDoDe": {
@@ -17360,7 +17698,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 103,
-        "punkte": 54,
+        "punkte": 60,
         "realWert": 2500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -17395,11 +17733,18 @@
           {"2023": 168},
           {"2024": 94}
         ],
-        "spieltagspunkte": [{
-          "totalPoints": 54,
-          "value": 6,
-          "key": 13
-        }],
+        "spieltagspunkte": [
+          {
+            "totalPoints": 54,
+            "value": 6,
+            "key": 13
+          },
+          {
+            "totalPoints": 60,
+            "value": 6,
+            "key": 14
+          }
+        ],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
@@ -17452,9 +17797,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 6760000,
+        "wert": 6280000,
         "verein": "109",
-        "lastPoints": 1,
+        "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "27.08.2026",
           "name": "András Schäfer",
@@ -17526,6 +17871,11 @@
             "totalPoints": 54,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 54,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -17737,7 +18087,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 2320000,
+        "wert": 2240000,
         "verein": "109",
         "lastPoints": -3,
         "transfermarktDoDe": {
@@ -17748,7 +18098,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 52,
-        "punkte": 21,
+        "punkte": 18,
         "realWert": 10000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -17810,6 +18160,11 @@
             "totalPoints": 21,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 18,
+            "value": -3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -17859,9 +18214,9 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 3590000,
+        "wert": 3400000,
         "verein": "68",
-        "lastPoints": 1,
+        "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "27.08.2026",
           "name": "Marius Wolf",
@@ -17870,7 +18225,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 67,
-        "punkte": 51,
+        "punkte": 54,
         "realWert": 2500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -17939,6 +18294,11 @@
             "totalPoints": 51,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 54,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -18220,7 +18580,7 @@
         "verein": "62",
         "lastPoints": 4,
         "lastSeasonPoints": 220,
-        "punkte": 24,
+        "punkte": 28,
         "realWert": 2500000,
         "lastUpdate": "26.09.2026",
         "historicalPoints": [
@@ -18275,6 +18635,11 @@
             "totalPoints": 24,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 28,
+            "value": 4,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -18690,7 +19055,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 1160000,
+        "wert": 1070000,
         "verein": "109",
         "lastPoints": 1,
         "transfermarktDoDe": {
@@ -18701,7 +19066,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 54,
-        "punkte": 35,
+        "punkte": 36,
         "realWert": 1500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -18763,6 +19128,11 @@
             "totalPoints": 35,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 36,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -19015,7 +19385,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2360000,
+        "wert": 2460000,
         "verein": "21",
         "lastPoints": 5,
         "transfermarktDoDe": {
@@ -19026,7 +19396,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 84,
-        "punkte": 31,
+        "punkte": 36,
         "realWert": 1500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -19093,6 +19463,11 @@
             "totalPoints": 31,
             "value": 5,
             "key": 13
+          },
+          {
+            "totalPoints": 36,
+            "value": 5,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -19228,7 +19603,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 8180000,
+        "wert": 8230000,
         "verein": "21",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -19302,6 +19677,11 @@
             "totalPoints": 53,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 53,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -19419,7 +19799,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2630000,
+        "wert": 2580000,
         "verein": "21",
         "lastPoints": 7,
         "transfermarktDoDe": {
@@ -19430,7 +19810,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 124,
-        "punkte": 51,
+        "punkte": 58,
         "realWert": 15000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -19488,6 +19868,11 @@
             "totalPoints": 51,
             "value": 9,
             "key": 13
+          },
+          {
+            "totalPoints": 58,
+            "value": 7,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -19645,7 +20030,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 2810000,
+        "wert": 2740000,
         "verein": "5",
         "lastPoints": 0,
         "lastSeasonPoints": 124,
@@ -19700,6 +20085,11 @@
             "totalPoints": 63,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 63,
+            "value": 0,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -19740,11 +20130,7 @@
           "id": 371141,
           "leistungsDaten": {}
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/stanley-nsoki_18802/",
-          "playerName": "Stanley N\u2019Soki",
-          "playerId": "18802"
-        },
+        "wettbasis": {"playerName": "Stanley N\u2019Soki"},
         "lastSeasonPoints": 36,
         "punkte": 0,
         "realWert": 2000000,
@@ -19802,7 +20188,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 430000,
+        "wert": 440000,
         "verein": "3",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -19875,6 +20261,11 @@
             "totalPoints": 20,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 20,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -20075,7 +20466,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 22190000,
+        "wert": 19730000,
         "verein": "5",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -20111,11 +20502,18 @@
           {"2023": 255},
           {"2024": 207}
         ],
-        "spieltagspunkte": [{
-          "totalPoints": 68,
-          "value": 5,
-          "key": 13
-        }],
+        "spieltagspunkte": [
+          {
+            "totalPoints": 68,
+            "value": 5,
+            "key": 13
+          },
+          {
+            "totalPoints": 68,
+            "value": 0,
+            "key": 14
+          }
+        ],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
@@ -20979,7 +21377,7 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/32720"},
-        "elfDesSpieltages": 3,
+        "elfDesSpieltages": 4,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/dayot-upamecano_11541/",
           "playerName": "Upamecano",
@@ -21087,7 +21485,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 15490000,
+        "wert": 14850000,
         "verein": "8",
         "lastPoints": 5,
         "transfermarktDoDe": {
@@ -21102,7 +21500,7 @@
           "alter": 19
         },
         "lastSeasonPoints": 133,
-        "punkte": 84,
+        "punkte": 89,
         "realWert": 45000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -21160,6 +21558,11 @@
             "totalPoints": 84,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 89,
+            "value": 5,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -21291,7 +21694,7 @@
           "fuss": "rechts"
         },
         "isNotName": [],
-        "wert": 1670000,
+        "wert": 1700000,
         "verein": "92",
         "lastPoints": 0,
         "transfermarktDoDe": {
@@ -21364,6 +21767,11 @@
             "totalPoints": 24,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 24,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -21641,7 +22049,7 @@
           "fuss": "links"
         },
         "isNotName": [],
-        "wert": 2960000,
+        "wert": 3120000,
         "verein": "6",
         "lastPoints": 0,
         "lastSeasonPoints": 102,
@@ -21697,6 +22105,11 @@
             "totalPoints": 55,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 55,
+            "value": 0,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -22050,7 +22463,7 @@
         },
         "isNotName": [],
         "verein": "4",
-        "wert": 2390000,
+        "wert": 2290000,
         "lastPoints": 4,
         "transfermarktDoDe": {
           "date": "27.08.2026",
@@ -22059,7 +22472,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 96,
-        "punkte": 19,
+        "punkte": 23,
         "realWert": 8000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -22102,6 +22515,11 @@
             "totalPoints": 19,
             "value": -3,
             "key": 13
+          },
+          {
+            "totalPoints": 23,
+            "value": 4,
+            "key": 14
           }
         ],
         "retired": false,
@@ -22477,10 +22895,10 @@
         },
         "isNotName": [],
         "verein": "68",
-        "wert": 2290000,
+        "wert": 2230000,
         "lastPoints": 3,
         "lastSeasonPoints": 111,
-        "punkte": 38,
+        "punkte": 41,
         "realWert": 8000000,
         "lastUpdate": "26.09.2026",
         "historicalPoints": [{"2025": 111}],
@@ -22524,6 +22942,11 @@
             "totalPoints": 38,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 41,
+            "value": 3,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -22724,8 +23147,8 @@
         },
         "isNotName": [],
         "verein": "13",
-        "wert": 3550000,
-        "lastPoints": 4,
+        "wert": 3640000,
+        "lastPoints": 10,
         "transfermarktDoDe": {
           "date": "02.09.2026",
           "name": "Sebastian Sebulonsen",
@@ -22738,7 +23161,7 @@
           "alter": 25
         },
         "lastSeasonPoints": 60,
-        "punkte": 35,
+        "punkte": 45,
         "realWert": 5500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -22796,6 +23219,11 @@
             "totalPoints": 35,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 45,
+            "value": 10,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -22945,7 +23373,7 @@
         },
         "isNotName": [],
         "verein": "3",
-        "wert": 4530000,
+        "wert": 4110000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "04.09.2026",
@@ -22997,10 +23425,15 @@
             "totalPoints": 45,
             "value": 3,
             "key": 13
+          },
+          {
+            "totalPoints": 45,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
-        "onMarket": true,
+        "onMarket": false,
         "retired": false,
         "position": "STURM",
         "attribute": {},
@@ -23089,8 +23522,8 @@
         },
         "isNotName": [],
         "verein": "6",
-        "wert": 2010000,
-        "lastPoints": -1,
+        "wert": 1950000,
+        "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "04.09.2026",
           "name": "Mick Schmetgens",
@@ -23102,7 +23535,7 @@
           "alter": 17
         },
         "lastSeasonPoints": 6,
-        "punkte": 21,
+        "punkte": 24,
         "realWert": 700000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -23135,6 +23568,11 @@
             "totalPoints": 21,
             "value": -1,
             "key": 13
+          },
+          {
+            "totalPoints": 24,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -23431,29 +23869,8 @@
     },
     {
       "data": {
-        "comAnalystics": {"link": "https://www.com-analytics.de/player/34257"},
-        "ligainsider": {
-          "playerLink": "https://www.ligainsider.de/vladimir-coufal_11929/",
-          "playerName": "Coufal",
-          "playerId": "11929"
-        },
+        "elfDesSpieltages": 1,
         "lastWert": 7810000,
-        "spielerDaten": {
-          "groesse": "1,75",
-          "geburtstag": "22.08.1992",
-          "laenderspiele": 65,
-          "lastUpdate": "05.09.2026",
-          "nebenpositionen": [],
-          "trikotNummer": 34,
-          "nationalitaet": "Tschechien",
-          "laenderspielTore": 2,
-          "hauptposition": "Rechter Verteidiger",
-          "fuss": "rechts"
-        },
-        "isNotName": [],
-        "verein": "62",
-        "wert": 8590000,
-        "lastPoints": 13,
         "transfermarktDoDe": {
           "date": "05.09.2026",
           "name": "Vladimír Coufal",
@@ -23466,9 +23883,6 @@
           "alter": 32
         },
         "wettbasis": {"playerName": "Vladimir Coufal"},
-        "lastSeasonPoints": 159,
-        "punkte": 58,
-        "realWert": 2500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
           "notenDurchschnitt": "7,1",
@@ -23483,6 +23897,48 @@
           "rotekarten": 0,
           "manOfTheMatchAmount": 0
         },
+        "withinSquad": true,
+        "retired": false,
+        "attribute": {"ligainsiderRanking": {
+          "punkte": 205,
+          "einsaetzeBewertet": 4,
+          "durchschnittsnote": 3.25,
+          "verein": "TSG Hoffenheim",
+          "lastUpdate": "26.09.2026",
+          "durchschnittsminuten": 89,
+          "durchschnittspunkte": 51.25,
+          "rang": 64
+        }},
+        "possibleNames": [
+          "Vladimír Coufal",
+          "Coufal",
+          "V. Coufal"
+        ],
+        "comAnalystics": {"link": "https://www.com-analytics.de/player/34257"},
+        "ligainsider": {
+          "playerLink": "https://www.ligainsider.de/vladimir-coufal_11929/",
+          "playerName": "Coufal",
+          "playerId": "11929"
+        },
+        "spielerDaten": {
+          "groesse": "1,75",
+          "geburtstag": "22.08.1992",
+          "laenderspiele": 65,
+          "lastUpdate": "05.09.2026",
+          "nebenpositionen": [],
+          "trikotNummer": 34,
+          "nationalitaet": "Tschechien",
+          "laenderspielTore": 2,
+          "hauptposition": "Rechter Verteidiger",
+          "fuss": "rechts"
+        },
+        "isNotName": [],
+        "verein": "62",
+        "wert": 9100000,
+        "lastPoints": 13,
+        "lastSeasonPoints": 159,
+        "punkte": 71,
+        "realWert": 2500000,
         "lastUpdate": "26.09.2026",
         "historicalPoints": [{"2025": 159}],
         "spieltagspunkte": [
@@ -23525,27 +23981,15 @@
             "totalPoints": 58,
             "value": 7,
             "key": 13
+          },
+          {
+            "totalPoints": 71,
+            "value": 13,
+            "key": 14
           }
         ],
-        "withinSquad": true,
         "onMarket": false,
-        "retired": false,
-        "position": "ABWEHR",
-        "attribute": {"ligainsiderRanking": {
-          "punkte": 205,
-          "einsaetzeBewertet": 4,
-          "durchschnittsnote": 3.25,
-          "verein": "TSG Hoffenheim",
-          "lastUpdate": "26.09.2026",
-          "durchschnittsminuten": 89,
-          "durchschnittspunkte": 51.25,
-          "rang": 64
-        }},
-        "possibleNames": [
-          "Vladimír Coufal",
-          "Coufal",
-          "V. Coufal"
-        ]
+        "position": "ABWEHR"
       },
       "name": "Coufal",
       "id": "34257"
@@ -23674,11 +24118,7 @@
           "leistungsDaten": {},
           "alter": 21
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/rav-van-den-berg_38630/",
-          "playerName": "Rav van den Berg",
-          "playerId": "38630"
-        },
+        "wettbasis": {"playerName": "Rav van den Berg"},
         "lastSeasonPoints": 32,
         "punkte": 0,
         "realWert": 7000000,
@@ -23737,7 +24177,7 @@
         },
         "isNotName": [],
         "verein": "92",
-        "wert": 11190000,
+        "wert": 10640000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "07.09.2026",
@@ -23809,6 +24249,11 @@
             "totalPoints": 71,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 71,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -23845,7 +24290,7 @@
         },
         "isNotName": [],
         "verein": "3",
-        "wert": 11730000,
+        "wert": 11020000,
         "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "05.09.2026",
@@ -23854,7 +24299,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 46,
-        "punkte": 62,
+        "punkte": 63,
         "realWert": 17000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -23912,10 +24357,15 @@
             "totalPoints": 62,
             "value": 13,
             "key": 13
+          },
+          {
+            "totalPoints": 63,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
-        "onMarket": true,
+        "onMarket": false,
         "retired": false,
         "position": "MITTELFELD",
         "attribute": {"ligainsiderRanking": {
@@ -24029,7 +24479,7 @@
         },
         "isNotName": [],
         "verein": "8",
-        "wert": 4000000,
+        "wert": 3940000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "07.09.2026",
@@ -24096,6 +24546,11 @@
             "totalPoints": 23,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 23,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -24433,7 +24888,7 @@
         },
         "isNotName": [],
         "verein": "5",
-        "wert": 9420000,
+        "wert": 8440000,
         "lastPoints": 2,
         "transfermarktDoDe": {
           "date": "24.08.2026",
@@ -24447,7 +24902,7 @@
           "alter": 23
         },
         "lastSeasonPoints": 82,
-        "punkte": 58,
+        "punkte": 60,
         "realWert": 22000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -24485,6 +24940,11 @@
             "totalPoints": 58,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 60,
+            "value": 2,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -24534,7 +24994,7 @@
         },
         "isNotName": [],
         "verein": "4",
-        "wert": 2710000,
+        "wert": 2660000,
         "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "25.08.2026",
@@ -24550,7 +25010,7 @@
         },
         "wettbasis": {"playerName": "Albert Sambi Lokonga"},
         "lastSeasonPoints": 114,
-        "punkte": 21,
+        "punkte": 24,
         "realWert": 12000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -24568,11 +25028,18 @@
         },
         "lastUpdate": "26.09.2026",
         "historicalPoints": [{"2025": 114}],
-        "spieltagspunkte": [{
-          "totalPoints": 21,
-          "value": 3,
-          "key": 13
-        }],
+        "spieltagspunkte": [
+          {
+            "totalPoints": 21,
+            "value": 3,
+            "key": 13
+          },
+          {
+            "totalPoints": 24,
+            "value": 3,
+            "key": 14
+          }
+        ],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
@@ -24782,8 +25249,8 @@
         },
         "isNotName": [],
         "verein": "8",
-        "wert": 9790000,
-        "lastPoints": 7,
+        "wert": 10630000,
+        "lastPoints": 9,
         "transfermarktDoDe": {
           "date": "28.08.2026",
           "link": "https://www.transfermarkt.de/equi-fernandez/profil/spieler/664708",
@@ -24791,7 +25258,7 @@
           "leistungsDaten": {}
         },
         "lastSeasonPoints": 64,
-        "punkte": 72,
+        "punkte": 81,
         "realWert": 20000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -24850,6 +25317,11 @@
             "totalPoints": 72,
             "value": 7,
             "key": 13
+          },
+          {
+            "totalPoints": 81,
+            "value": 9,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -24910,7 +25382,7 @@
           "alter": 21
         },
         "lastSeasonPoints": 139,
-        "punkte": 81,
+        "punkte": 88,
         "realWert": 35000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -24968,6 +25440,11 @@
             "totalPoints": 81,
             "value": 13,
             "key": 13
+          },
+          {
+            "totalPoints": 88,
+            "value": 7,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -25017,7 +25494,7 @@
         },
         "isNotName": [],
         "verein": "18",
-        "wert": 940000,
+        "wert": 910000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "02.09.2026",
@@ -25076,6 +25553,11 @@
             "totalPoints": 24,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 24,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -25336,7 +25818,7 @@
         },
         "isNotName": [],
         "verein": "9",
-        "wert": 170000,
+        "wert": 160000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "28.08.2026",
@@ -25409,6 +25891,11 @@
             "totalPoints": 5,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 5,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -25532,7 +26019,7 @@
         },
         "isNotName": [],
         "verein": "9",
-        "wert": 1360000,
+        "wert": 1380000,
         "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "07.09.2026",
@@ -25547,7 +26034,7 @@
           "alter": 21
         },
         "lastSeasonPoints": 55,
-        "punkte": 12,
+        "punkte": 13,
         "realWert": 10000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -25565,11 +26052,18 @@
         },
         "lastUpdate": "26.09.2026",
         "historicalPoints": [{"2025": 55}],
-        "spieltagspunkte": [{
-          "totalPoints": 12,
-          "value": 1,
-          "key": 13
-        }],
+        "spieltagspunkte": [
+          {
+            "totalPoints": 12,
+            "value": 1,
+            "key": 13
+          },
+          {
+            "totalPoints": 13,
+            "value": 1,
+            "key": 14
+          }
+        ],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
@@ -25586,6 +26080,7 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/34334"},
+        "elfDesSpieltages": 1,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/sander-tangvik_24494/",
           "playerName": "Tangvik",
@@ -25873,7 +26368,7 @@
         },
         "isNotName": [],
         "verein": "18",
-        "wert": 3580000,
+        "wert": 3450000,
         "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "25.08.2026",
@@ -25888,7 +26383,7 @@
           "alter": 30
         },
         "lastSeasonPoints": 64,
-        "punkte": 53,
+        "punkte": 54,
         "realWert": 1500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -25952,6 +26447,11 @@
             "totalPoints": 53,
             "value": 3,
             "key": 13
+          },
+          {
+            "totalPoints": 54,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -26957,7 +27457,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "118",
-        "wert": 1400000,
+        "wert": 1420000,
         "lastPoints": 4,
         "transfermarktDoDe": {
           "date": "26.08.2026",
@@ -26971,7 +27471,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 43,
+        "punkte": 47,
         "realWert": 2500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -27028,6 +27528,11 @@
             "totalPoints": 43,
             "value": 6,
             "key": 13
+          },
+          {
+            "totalPoints": 47,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -27180,8 +27685,8 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "118",
-        "wert": 5240000,
-        "lastPoints": 3,
+        "wert": 5220000,
+        "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "26.08.2026",
           "haveToCheck": false,
@@ -27194,7 +27699,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 61,
+        "punkte": 62,
         "realWert": 1200000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -27251,6 +27756,11 @@
             "totalPoints": 61,
             "value": 3,
             "key": 13
+          },
+          {
+            "totalPoints": 62,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -27514,7 +28024,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "118",
-        "wert": 2810000,
+        "wert": 2860000,
         "lastPoints": 4,
         "transfermarktDoDe": {
           "date": "26.08.2026",
@@ -27528,7 +28038,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 41,
+        "punkte": 45,
         "realWert": 2500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -27585,6 +28095,11 @@
             "totalPoints": 41,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 45,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -28110,7 +28625,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "118",
-        "wert": 2080000,
+        "wert": 2020000,
         "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "26.08.2026",
@@ -28124,7 +28639,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 11,
+        "punkte": 14,
         "realWert": 1500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -28166,6 +28681,11 @@
             "totalPoints": 11,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 14,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -28424,7 +28944,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "5",
-        "wert": 5350000,
+        "wert": 4870000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "29.08.2026",
@@ -28490,6 +29010,11 @@
             "totalPoints": 46,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 46,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -28693,7 +29218,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "118",
-        "wert": 7340000,
+        "wert": 7700000,
         "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "29.08.2026",
@@ -28707,7 +29232,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 52,
+        "punkte": 53,
         "realWert": 7500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -28734,6 +29259,11 @@
             "totalPoints": 52,
             "value": 13,
             "key": 13
+          },
+          {
+            "totalPoints": 53,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -28837,7 +29367,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "21",
-        "wert": 480000,
+        "wert": 460000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "29.08.2026",
@@ -28907,6 +29437,11 @@
             "totalPoints": 1,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 1,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -29009,7 +29544,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "92",
-        "wert": 530000,
+        "wert": 510000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "29.08.2026",
@@ -29079,6 +29614,11 @@
             "totalPoints": 1,
             "value": -1,
             "key": 13
+          },
+          {
+            "totalPoints": 1,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -29484,8 +30024,8 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "9",
-        "wert": 3120000,
-        "lastPoints": 4,
+        "wert": 2830000,
+        "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "29.08.2026",
           "haveToCheck": false,
@@ -29498,7 +30038,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 38,
+        "punkte": 39,
         "realWert": 12000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -29555,6 +30095,11 @@
             "totalPoints": 38,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 39,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -29840,7 +30385,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "10",
-        "wert": 3910000,
+        "wert": 4090000,
         "lastPoints": 4,
         "transfermarktDoDe": {
           "date": "29.08.2026",
@@ -29854,7 +30399,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 53,
+        "punkte": 57,
         "realWert": 1800000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -29911,6 +30456,11 @@
             "totalPoints": 53,
             "value": 9,
             "key": 13
+          },
+          {
+            "totalPoints": 57,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -29951,8 +30501,8 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "10",
-        "wert": 3970000,
-        "lastPoints": 2,
+        "wert": 4020000,
+        "lastPoints": 6,
         "transfermarktDoDe": {
           "date": "30.08.2026",
           "haveToCheck": false,
@@ -29965,7 +30515,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 56,
+        "punkte": 62,
         "realWert": 2000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -30022,6 +30572,11 @@
             "totalPoints": 56,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 62,
+            "value": 6,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -30321,7 +30876,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "10",
-        "wert": 3550000,
+        "wert": 3260000,
         "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "31.08.2026",
@@ -30335,7 +30890,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 52,
+        "punkte": 55,
         "realWert": 3500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -30392,6 +30947,11 @@
             "totalPoints": 52,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 55,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -30673,7 +31233,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "10",
-        "wert": 4920000,
+        "wert": 4450000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "31.08.2026",
@@ -30754,6 +31314,11 @@
             "totalPoints": 49,
             "value": 13,
             "key": 13
+          },
+          {
+            "totalPoints": 49,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -31086,11 +31651,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/bryan-lasme_26131/",
-          "playerName": "Bryan Lasme",
-          "playerId": "26131"
-        },
+        "wettbasis": {"playerName": "Bryan Lasme"},
         "punkte": 0,
         "realWert": 600000,
         "lastBigUpdate": "21.09.2026",
@@ -31555,7 +32116,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "4",
-        "wert": 1160000,
+        "wert": 1130000,
         "lastPoints": 2,
         "transfermarktDoDe": {
           "date": "02.09.2026",
@@ -31570,7 +32131,7 @@
           "alter": -1
         },
         "lastSeasonPoints": 22,
-        "punkte": 21,
+        "punkte": 23,
         "realWert": 4000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -31628,6 +32189,11 @@
             "totalPoints": 21,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 23,
+            "value": 2,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -31897,8 +32463,8 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "18",
-        "wert": 3260000,
-        "lastPoints": 9,
+        "wert": 3350000,
+        "lastPoints": 8,
         "transfermarktDoDe": {
           "date": "03.09.2026",
           "haveToCheck": false,
@@ -31912,7 +32478,7 @@
           "alter": -1
         },
         "lastSeasonPoints": 115,
-        "punkte": 21,
+        "punkte": 29,
         "realWert": 8000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -31934,7 +32500,12 @@
           {"2023": 92},
           {"2025": 115}
         ],
-        "withinSquad": false,
+        "spieltagspunkte": [{
+          "totalPoints": 29,
+          "value": 8,
+          "key": 14
+        }],
+        "withinSquad": true,
         "onMarket": false,
         "retired": false,
         "position": "MITTELFELD",
@@ -32089,7 +32660,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "14",
-        "wert": 4310000,
+        "wert": 4120000,
         "lastPoints": 0,
         "lastSeasonPoints": 144,
         "punkte": 49,
@@ -32144,6 +32715,11 @@
             "totalPoints": 49,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 49,
+            "value": 0,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -32177,7 +32753,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "4",
-        "wert": 1780000,
+        "wert": 1640000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "03.09.2026",
@@ -32253,6 +32829,11 @@
             "totalPoints": 50,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 50,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -32369,6 +32950,11 @@
             "totalPoints": 10,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 10,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -33183,7 +33769,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "81",
-        "wert": 3950000,
+        "wert": 4020000,
         "lastPoints": 7,
         "transfermarktDoDe": {
           "date": "30.08.2026",
@@ -33198,7 +33784,7 @@
           "alter": -1
         },
         "lastSeasonPoints": 0,
-        "punkte": 82,
+        "punkte": 89,
         "realWert": 2000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -33240,6 +33826,11 @@
             "totalPoints": 82,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 89,
+            "value": 7,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -33463,14 +34054,14 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "18",
-        "wert": 3800000,
+        "wert": 3650000,
         "lastPoints": 2,
         "transfermarktDoDe": {
           "date": "01.01.1900",
           "haveToCheck": true
         },
         "lastSeasonPoints": 106,
-        "punkte": 44,
+        "punkte": 46,
         "realWert": 0,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -33508,6 +34099,11 @@
             "totalPoints": 44,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 46,
+            "value": 2,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -33787,14 +34383,14 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "118",
-        "wert": 6010000,
+        "wert": 5440000,
         "lastPoints": 2,
         "transfermarktDoDe": {
           "date": "01.01.1900",
           "haveToCheck": true
         },
         "lastSeasonPoints": 0,
-        "punkte": 69,
+        "punkte": 71,
         "realWert": 0,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -33811,11 +34407,18 @@
           "manOfTheMatchAmount": 0
         },
         "lastUpdate": "26.09.2026",
-        "spieltagspunkte": [{
-          "totalPoints": 69,
-          "value": 2,
-          "key": 13
-        }],
+        "spieltagspunkte": [
+          {
+            "totalPoints": 69,
+            "value": 2,
+            "key": 13
+          },
+          {
+            "totalPoints": 71,
+            "value": 2,
+            "key": 14
+          }
+        ],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
@@ -33854,7 +34457,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "1",
-        "wert": 320000,
+        "wert": 300000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "01.01.1900",
@@ -33914,7 +34517,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "14",
-        "wert": 1790000,
+        "wert": 1940000,
         "lastPoints": 7,
         "transfermarktDoDe": {
           "date": "31.08.2026",
@@ -33925,7 +34528,7 @@
         },
         "wettbasis": {"playerName": "Dennis Seimen"},
         "lastSeasonPoints": 0,
-        "punkte": 37,
+        "punkte": 44,
         "realWert": 10000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -33982,6 +34585,11 @@
             "totalPoints": 37,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 44,
+            "value": 7,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -34252,8 +34860,8 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "81",
-        "wert": 3080000,
-        "lastPoints": -1,
+        "wert": 2950000,
+        "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "01.01.1900",
           "haveToCheck": true
@@ -34316,6 +34924,11 @@
             "totalPoints": 52,
             "value": -1,
             "key": 13
+          },
+          {
+            "totalPoints": 52,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -34477,13 +35090,13 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "81",
-        "wert": 4920000,
+        "wert": 4910000,
         "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "01.01.1900",
           "haveToCheck": true
         },
-        "punkte": 69,
+        "punkte": 70,
         "realWert": 0,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -34540,6 +35153,11 @@
             "totalPoints": 69,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 70,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -34636,13 +35254,13 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "81",
-        "wert": 1500000,
+        "wert": 1460000,
         "lastPoints": -1,
         "transfermarktDoDe": {
           "date": "01.01.1900",
           "haveToCheck": true
         },
-        "punkte": 29,
+        "punkte": 28,
         "realWert": 0,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -34674,6 +35292,11 @@
             "totalPoints": 29,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 28,
+            "value": -1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -34778,7 +35401,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "81",
-        "wert": 2330000,
+        "wert": 2190000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "01.01.1900",
@@ -34842,6 +35465,11 @@
             "totalPoints": 59,
             "value": 0,
             "key": 13
+          },
+          {
+            "totalPoints": 59,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -34896,11 +35524,7 @@
           "name": "Timur Gayret",
           "leistungsDaten": {}
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/timur-gayret_26215/",
-          "playerName": "Timur Gayret",
-          "playerId": "26215"
-        },
+        "wettbasis": {"playerName": "Timur Gayret"},
         "punkte": 0,
         "realWert": 450000,
         "lastBigUpdate": "21.09.2026",
@@ -35212,7 +35836,7 @@
         "elfDesSpieltages": 1,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/stefano-marino_27339/",
-          "playerName": "Marino",
+          "playerName": "Stefano Marino",
           "playerId": "27339"
         },
         "lastWert": 3750000,
@@ -35465,13 +36089,13 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "81",
-        "wert": 3500000,
+        "wert": 3760000,
         "lastPoints": 11,
         "transfermarktDoDe": {
           "date": "01.01.1900",
           "haveToCheck": true
         },
-        "punkte": 48,
+        "punkte": 59,
         "realWert": 0,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -35535,6 +36159,11 @@
             "totalPoints": 48,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 59,
+            "value": 11,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -36441,10 +37070,10 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "68",
-        "wert": 17070000,
+        "wert": 17430000,
         "lastPoints": 10,
         "lastSeasonPoints": 80,
-        "punkte": 80,
+        "punkte": 90,
         "realWert": 0,
         "lastUpdate": "26.09.2026",
         "historicalPoints": [
@@ -36500,6 +37129,11 @@
             "totalPoints": 80,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 90,
+            "value": 10,
+            "key": 14
           }
         ],
         "onMarket": false,
@@ -36739,7 +37373,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "81",
-        "wert": 4270000,
+        "wert": 4290000,
         "lastPoints": 4,
         "transfermarktDoDe": {
           "date": "23.08.2026",
@@ -36754,7 +37388,7 @@
           "alter": -1
         },
         "wettbasis": {"playerName": "Raphael Obermair"},
-        "punkte": 58,
+        "punkte": 62,
         "realWert": 1200000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -36811,6 +37445,11 @@
             "totalPoints": 58,
             "value": 5,
             "key": 13
+          },
+          {
+            "totalPoints": 62,
+            "value": 4,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -36891,7 +37530,7 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/34461"},
-        "elfDesSpieltages": 1,
+        "elfDesSpieltages": 2,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/afonso-moreira_36841/",
           "playerName": "Moreira",
@@ -37079,13 +37718,13 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "81",
-        "wert": 2870000,
+        "wert": 2690000,
         "lastPoints": 1,
         "transfermarktDoDe": {
           "date": "01.01.1900",
           "haveToCheck": true
         },
-        "punkte": 49,
+        "punkte": 50,
         "realWert": 0,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -37127,6 +37766,11 @@
             "totalPoints": 49,
             "value": 4,
             "key": 13
+          },
+          {
+            "totalPoints": 50,
+            "value": 1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -38164,7 +38808,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "6",
-        "wert": 810000,
+        "wert": 790000,
         "lastPoints": 2,
         "transfermarktDoDe": {
           "date": "31.08.2026",
@@ -38178,7 +38822,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 14,
+        "punkte": 16,
         "realWert": 5000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -38195,11 +38839,18 @@
           "manOfTheMatchAmount": 0
         },
         "lastUpdate": "26.09.2026",
-        "spieltagspunkte": [{
-          "totalPoints": 14,
-          "value": 2,
-          "key": 13
-        }],
+        "spieltagspunkte": [
+          {
+            "totalPoints": 14,
+            "value": 2,
+            "key": 13
+          },
+          {
+            "totalPoints": 16,
+            "value": 2,
+            "key": 14
+          }
+        ],
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
@@ -39113,7 +39764,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "21",
-        "wert": 2910000,
+        "wert": 3230000,
         "lastPoints": 6,
         "transfermarktDoDe": {
           "date": "25.08.2026",
@@ -39128,7 +39779,7 @@
           "alter": -1
         },
         "lastSeasonPoints": 108,
-        "punkte": 46,
+        "punkte": 52,
         "realWert": 7000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -39186,6 +39837,11 @@
             "totalPoints": 46,
             "value": 2,
             "key": 13
+          },
+          {
+            "totalPoints": 52,
+            "value": 6,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -39464,11 +40120,7 @@
           "date": "01.01.1900",
           "haveToCheck": true
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/maximilian-woeber_11916/",
-          "playerName": "Maximilian Wöber",
-          "playerId": "11916"
-        },
+        "wettbasis": {"playerName": "Maximilian Wöber"},
         "lastSeasonPoints": 6,
         "punkte": 17,
         "realWert": 0,
@@ -39540,11 +40192,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/bilal-nadir_36654/",
-          "playerName": "Bilal Nadir",
-          "playerId": "36654"
-        },
+        "wettbasis": {"playerName": "Bilal Nadir"},
         "punkte": 13,
         "realWert": 8000000,
         "lastBigUpdate": "21.09.2026",
@@ -40103,7 +40751,7 @@
         "elfDesSpieltages": 1,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/raphael-onyedika_26786/",
-          "playerName": "Onyedika",
+          "playerName": "Raphael Onyedika",
           "playerId": "26786"
         },
         "lastWert": 3150000,
@@ -40123,7 +40771,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "9",
-        "wert": 5530000,
+        "wert": 5590000,
         "lastPoints": 5,
         "transfermarktDoDe": {
           "date": "31.08.2026",
@@ -40137,7 +40785,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 53,
+        "punkte": 58,
         "realWert": 23000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -40194,6 +40842,11 @@
             "totalPoints": 53,
             "value": 5,
             "key": 13
+          },
+          {
+            "totalPoints": 58,
+            "value": 5,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -40222,6 +40875,7 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/34294"},
+        "elfDesSpieltages": 1,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/adam-daghim_37622/",
           "playerName": "Daghim",
@@ -41053,6 +41707,7 @@
     },
     {
       "data": {
+        "elfDesSpieltages": 1,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/stefan-posch_12798/",
           "playerName": "Posch",
@@ -41075,7 +41730,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "18",
-        "wert": 3730000,
+        "wert": 4110000,
         "lastPoints": 13,
         "transfermarktDoDe": {
           "date": "26.08.2026",
@@ -41090,7 +41745,7 @@
           "alter": -1
         },
         "lastSeasonPoints": 55,
-        "punkte": 25,
+        "punkte": 38,
         "realWert": 6000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -41156,6 +41811,11 @@
             "totalPoints": 25,
             "value": 5,
             "key": 13
+          },
+          {
+            "totalPoints": 38,
+            "value": 13,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -41521,7 +42181,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "6",
-        "wert": 20360000,
+        "wert": 19040000,
         "lastPoints": 3,
         "transfermarktDoDe": {
           "date": "03.09.2026",
@@ -41535,7 +42195,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 114,
+        "punkte": 117,
         "realWert": 3500000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -41602,6 +42262,11 @@
             "totalPoints": 114,
             "value": 6,
             "key": 13
+          },
+          {
+            "totalPoints": 117,
+            "value": 3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -41652,7 +42317,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "5",
-        "wert": 12380000,
+        "wert": 12450000,
         "lastPoints": 2,
         "transfermarktDoDe": {
           "date": "04.09.2026",
@@ -41666,7 +42331,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 61,
+        "punkte": 63,
         "realWert": 25000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -41713,6 +42378,11 @@
             "totalPoints": 61,
             "value": 10,
             "key": 13
+          },
+          {
+            "totalPoints": 63,
+            "value": 2,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -42270,7 +42940,7 @@
     {
       "data": {
         "comAnalystics": {"link": "https://www.com-analytics.de/player/33151"},
-        "elfDesSpieltages": 2,
+        "elfDesSpieltages": 3,
         "ligainsider": {
           "playerLink": "https://www.ligainsider.de/christopher-nkunku_12446/",
           "playerName": "Nkunku",
@@ -42293,7 +42963,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "92",
-        "wert": 18800000,
+        "wert": 19680000,
         "lastPoints": 16,
         "transfermarktDoDe": {
           "date": "26.08.2026",
@@ -42307,7 +42977,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 75,
+        "punkte": 91,
         "realWert": 25000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -42370,6 +43040,11 @@
             "totalPoints": 75,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 91,
+            "value": 16,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -42588,11 +43263,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "wettbasis": {
-          "playerLink": "https://www.ligainsider.de/felix-uduokhai_7041/",
-          "playerName": "Felix Uduokhai",
-          "playerId": "7041"
-        },
+        "wettbasis": {"playerName": "Felix Uduokhai"},
         "punkte": 10,
         "realWert": 3500000,
         "lastBigUpdate": "21.09.2026",
@@ -42757,7 +43428,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "6",
-        "wert": 5250000,
+        "wert": 5360000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "01.09.2026",
@@ -42829,6 +43500,11 @@
             "totalPoints": 61,
             "value": 1,
             "key": 13
+          },
+          {
+            "totalPoints": 61,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -42879,7 +43555,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "9",
-        "wert": 4950000,
+        "wert": 5060000,
         "lastPoints": -3,
         "transfermarktDoDe": {
           "date": "01.09.2026",
@@ -42893,7 +43569,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 43,
+        "punkte": 40,
         "realWert": 12000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -42950,6 +43626,11 @@
             "totalPoints": 43,
             "value": 6,
             "key": 13
+          },
+          {
+            "totalPoints": 40,
+            "value": -3,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -43001,8 +43682,8 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "13",
-        "wert": 8340000,
-        "lastPoints": 19,
+        "wert": 8490000,
+        "lastPoints": -1,
         "transfermarktDoDe": {
           "date": "01.09.2026",
           "haveToCheck": false,
@@ -43015,7 +43696,7 @@
           "leistungsDaten": {},
           "alter": -1
         },
-        "punkte": 53,
+        "punkte": 52,
         "realWert": 18000000,
         "lastBigUpdate": "21.09.2026",
         "stats": {
@@ -43047,6 +43728,11 @@
             "totalPoints": 53,
             "value": 19,
             "key": 13
+          },
+          {
+            "totalPoints": 52,
+            "value": -1,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -43620,7 +44306,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "13",
-        "wert": 9770000,
+        "wert": 10740000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "02.09.2026",
@@ -43698,6 +44384,11 @@
             "totalPoints": 54,
             "value": 8,
             "key": 13
+          },
+          {
+            "totalPoints": 54,
+            "value": 0,
+            "key": 14
           }
         ],
         "withinSquad": true,
@@ -43879,7 +44570,7 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "8",
-        "wert": 3110000,
+        "wert": 3020000,
         "lastPoints": 0,
         "transfermarktDoDe": {
           "date": "05.09.2026",
@@ -44770,9 +45461,9 @@
         "isNotName": [],
         "punktekorrektur": [],
         "verein": "62",
-        "wert": 210000,
-        "lastPoints": 0,
-        "punkte": 0,
+        "wert": 460000,
+        "lastPoints": 8,
+        "punkte": 8,
         "realWert": 0,
         "stats": {
           "notenDurchschnitt": "0",
@@ -44787,8 +45478,13 @@
           "rotekarten": 0,
           "manOfTheMatchAmount": 0
         },
+        "spieltagspunkte": [{
+          "totalPoints": 8,
+          "value": 8,
+          "key": 14
+        }],
         "retired": false,
-        "withinSquad": false,
+        "withinSquad": true,
         "onMarket": false,
         "position": "ABWEHR",
         "attribute": {},
