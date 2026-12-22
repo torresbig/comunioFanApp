@@ -23498,16 +23498,19 @@
         "onMarket": true,
         "retired": false,
         "position": "ABWEHR",
-        "attribute": {"ligainsiderRanking": {
-          "punkte": 91,
-          "einsaetzeBewertet": 2,
-          "durchschnittsnote": 4.25,
-          "verein": "SV Werder Bremen",
-          "lastUpdate": "26.09.2026",
-          "durchschnittsminuten": 62,
-          "durchschnittspunkte": 30.5,
-          "rang": 201
-        }},
+        "attribute": {
+          "ligainsiderRanking": {
+            "punkte": 91,
+            "einsaetzeBewertet": 2,
+            "durchschnittsnote": 4.25,
+            "verein": "SV Werder Bremen",
+            "lastUpdate": "26.09.2026",
+            "durchschnittsminuten": 62,
+            "durchschnittspunkte": 30.5,
+            "rang": 201
+          },
+          "SonstigeInfos": ["häufigsten Transfers (5)"]
+        },
         "possibleNames": [
           "Mick Schmetgens",
           "Schmetgens",
@@ -27696,7 +27699,7 @@
         "withinSquad": true,
         "onMarket": false,
         "retired": false,
-        "position": "ABWEHR",
+        "position": "MITTELFELD",
         "attribute": {"ligainsiderRanking": {
           "punkte": 162,
           "einsaetzeBewertet": 4,
