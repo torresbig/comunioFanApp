@@ -322,20 +322,21 @@
       "status": "VERLETZT"
     },
     "34493": {
-      "reason": "",
-      "lastNewsText": "",
+      "reason": "Gelbe Karten",
+      "lastNewsText": "Rückkehr: Nach 1 Spiel",
       "ligainsiderPlayerId": "26786",
       "playerName": "Raphael Onyedika",
-      "statusChangeString": "",
-      "sinceTimestamp": "2026-12-19T23:00:00Z",
+      "statusChangeString": "22.12.2026",
+      "sinceTimestamp": "2026-12-21T23:00:00Z",
       "abfrageTimestamp": "2026-12-20T06:15:53.534472061Z",
-      "sinceString": "",
+      "sinceString": "Nach 1 Spiel",
+      "statusChangeTimestamp": "2026-12-21T23:00:00Z",
       "comunioPlayerId": "34493",
       "playerLink": "https://www.ligainsider.de/raphael-onyedika_26786/",
-      "lastNewsLink": "",
-      "quelle": "ligainsider",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
       "club": "Eintracht Frankfurt",
-      "status": "SONSTIGES"
+      "status": "GESPERRT"
     },
     "32073": {
       "reason": "Unbekannt",
@@ -614,17 +615,17 @@
       "status": "VERLETZT"
     },
     "34419": {
-      "reason": "",
-      "lastNewsText": "",
+      "reason": "Gelbe/Rote Karte",
+      "lastNewsText": "Rückkehr: Nach 1 Spiel",
       "ligainsiderPlayerId": "27339",
       "playerName": "Stefano Marino",
       "statusChangeString": "",
-      "sinceTimestamp": "2026-12-19T23:00:00Z",
+      "sinceTimestamp": "2026-12-21T23:00:00Z",
       "abfrageTimestamp": "2026-12-20T06:15:55.109425904Z",
-      "sinceString": "",
+      "sinceString": "Nach 1 Spiel",
       "comunioPlayerId": "34419",
       "playerLink": "https://www.ligainsider.de/stefano-marino_27339/",
-      "lastNewsLink": "",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
       "quelle": "ligainsider",
       "club": "SC Paderborn 07",
       "status": "GELBROTE_KARTE"
@@ -1292,7 +1293,7 @@
       "status": "VERLETZT"
     }
   },
-  "lastUpdate": "2026-12-21T14:00:26.877029729Z",
+  "lastUpdate": "2026-12-22T06:15:57.218306353Z",
   "history": {
     "34187": [
       {
@@ -3672,6 +3673,23 @@
       "quelle": "comunio",
       "club": "",
       "status": "VERLETZT"
+    }],
+    "34493": [{
+      "reason": "Gelbe Karten",
+      "lastNewsText": "Rückkehr: Nach 1 Spiel",
+      "ligainsiderPlayerId": "26786",
+      "playerName": "Raphael Onyedika",
+      "statusChangeString": "22.12.2026",
+      "sinceTimestamp": "2026-12-21T23:00:00Z",
+      "abfrageTimestamp": "2026-12-20T06:15:53.534472061Z",
+      "sinceString": "Nach 1 Spiel",
+      "statusChangeTimestamp": "2026-12-21T23:00:00Z",
+      "comunioPlayerId": "34493",
+      "playerLink": "https://www.ligainsider.de/raphael-onyedika_26786/",
+      "lastNewsLink": "https://www.wettbasis.com/deutschland-bundesliga-verletzte-und-gesperrte-spieler",
+      "quelle": "wettbasis",
+      "club": "Eintracht Frankfurt",
+      "status": "GESPERRT"
     }],
     "34492": [
       {
