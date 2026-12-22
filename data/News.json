@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "21.12.2026 22:45:09",
+  "lastUpdate": "22.12.2026 07:15:57",
   "newsDB": [
     {
       "date": "31.10.2026",
@@ -13320,6 +13320,67 @@
           "text": "{\"seller\":\"Thomas\",\"sellerId\":\"5981249\",\"playerName\":\"Pathum\",\"price\":167800,\"buyerId\":\"1\",\"playerValue\":0,\"playerId\":\"34368\",\"buyer\":\"Computer\"}",
           "id": "963476584",
           "playerId": "34368"
+        }
+      ]
+    },
+    {
+      "date": "22.12.2026",
+      "news": [
+        {
+          "date": "22.12.2026",
+          "art": "NEW_PLAYER",
+          "gelesen": false,
+          "text": "Neuer Spieler: Ben Farhat (ID: 34543)",
+          "id": "0",
+          "playerId": "34543"
+        },
+        {
+          "date": "22.12.2026",
+          "art": "VEREINSWECHSEL",
+          "gelesen": false,
+          "text": "{\"playerName\":\"Podlech\",\"newClub\":\"10\",\"oldClub\":\"0\",\"playerID\":\"34370\"}",
+          "id": "0",
+          "playerId": "34370"
+        },
+        {
+          "date": "22.12.2026",
+          "art": "TRANSFER",
+          "gelesen": false,
+          "text": "{\"seller\":\"Computer\",\"sellerId\":\"1\",\"playerName\":\"Siljević\",\"price\":160000,\"buyerId\":\"5981249\",\"playerValue\":160000,\"playerId\":\"34073\",\"buyer\":\"Thomas\"}",
+          "id": "970105474",
+          "playerId": "34073"
+        },
+        {
+          "date": "22.12.2026",
+          "art": "TRANSFER",
+          "gelesen": false,
+          "text": "{\"seller\":\"Computer\",\"sellerId\":\"1\",\"playerName\":\"Bornauw\",\"price\":4200000,\"buyerId\":\"13654613\",\"playerValue\":3760000,\"playerId\":\"33164\",\"buyer\":\"Christoph\"}",
+          "id": "970105474",
+          "playerId": "33164"
+        },
+        {
+          "date": "22.12.2026",
+          "art": "TRANSFER",
+          "gelesen": false,
+          "text": "{\"seller\":\"Sascha\",\"sellerId\":\"5949921\",\"playerName\":\"Schäfer\",\"price\":6349100,\"buyerId\":\"1\",\"playerValue\":5750000,\"playerId\":\"33550\",\"buyer\":\"Computer\"}",
+          "id": "970105474",
+          "playerId": "33550"
+        },
+        {
+          "date": "22.12.2026",
+          "art": "TRANSFER",
+          "gelesen": false,
+          "text": "{\"seller\":\"Sascha\",\"sellerId\":\"5949921\",\"playerName\":\"Schmetgens\",\"price\":2022200,\"buyerId\":\"1\",\"playerValue\":1940000,\"playerId\":\"34245\",\"buyer\":\"Computer\"}",
+          "id": "970105474",
+          "playerId": "34245"
+        },
+        {
+          "date": "22.12.2026",
+          "art": "SPIELERSTATUS",
+          "gelesen": false,
+          "text": "Statuswechsel: Raphael Onyedika (34493) ist jetzt GESPERRT",
+          "id": "0",
+          "playerId": "34493"
         }
       ]
     },
