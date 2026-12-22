@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "21.10.2026",
+  "lastUpdate": "22.12.2026",
   "db": {
     "34066": {
       "data": {
@@ -3300,6 +3300,113 @@
       "name": "Kyereh",
       "id": "33637"
     },
+    "32549": {
+      "data": {
+        "comAnalystics": {"link": "https://www.com-analytics.de/player/32549"},
+        "ligainsider": {
+          "playerLink": "https://www.ligainsider.de/jeffrey-gouweleeuw_1851/",
+          "playerName": "Jeffrey Gouweleeuw",
+          "playerId": "1851"
+        },
+        "lastWert": 1280000,
+        "spielerDaten": {
+          "groesse": "1,88",
+          "geburtstag": "10.07.1991",
+          "laenderspiele": 3,
+          "lastUpdate": "27.08.2026",
+          "nebenpositionen": ["DM"],
+          "nationalspieler": "",
+          "trikotNummer": 6,
+          "nationalitaet": "Niederlande",
+          "laenderspielTore": 0,
+          "hauptposition": "Innenverteidiger",
+          "fuss": "rechts"
+        },
+        "isNotName": [],
+        "wert": 1210000,
+        "verein": "0",
+        "lastPoints": 0,
+        "transfermarktDoDe": {
+          "date": "27.08.2026",
+          "name": "Jeffrey Gouweleeuw",
+          "link": "https://www.transfermarkt.de/jeffrey-gouweleeuw/profil/spieler/106405",
+          "id": 106405,
+          "leistungsDaten": {}
+        },
+        "wettbasis": {"playerName": "Jeffrey Gouweleeuw"},
+        "lastSeasonPoints": 25,
+        "punkte": 12,
+        "realWert": 1000000,
+        "lastBigUpdate": "21.09.2026",
+        "stats": {
+          "notenDurchschnitt": "6,5",
+          "gelbekarten": 1,
+          "totalPenalties": 0,
+          "ratedGames": 6,
+          "lastUpdate": "22.12.2026",
+          "playedGames": 9,
+          "tore": 0,
+          "punkteDurchschnitt": "1,33",
+          "gelbrotekarten": 0,
+          "rotekarten": 0,
+          "manOfTheMatchAmount": 0
+        },
+        "lastUpdate": "26.09.2026",
+        "historicalPoints": [
+          {"2015": 14},
+          {"2016": 56},
+          {"2017": 38},
+          {"2018": 60},
+          {"2019": 42},
+          {"2020": 86},
+          {"2021": 83},
+          {"2022": 62},
+          {"2023": 98},
+          {"2024": 145}
+        ],
+        "spieltagspunkte": [
+          {
+            "totalPoints": 6,
+            "value": 2,
+            "key": 6
+          },
+          {
+            "totalPoints": 9,
+            "value": 3,
+            "key": 7
+          },
+          {
+            "totalPoints": 13,
+            "value": 4,
+            "key": 8
+          },
+          {
+            "totalPoints": 12,
+            "value": -1,
+            "key": 9
+          },
+          {
+            "totalPoints": 12,
+            "value": 0,
+            "key": 14
+          }
+        ],
+        "withinSquad": true,
+        "onMarket": true,
+        "retired": true,
+        "position": "ABWEHR",
+        "possibleNames": [
+          "Jeffrey Gouweleeuw",
+          "jeffrey gouweleeuw",
+          "J. Gouweleeuw",
+          "j. gouweleeuw",
+          "Gouweleeuw",
+          "gouweleeuw"
+        ]
+      },
+      "name": "Gouweleeuw",
+      "id": "32549"
+    },
     "33514": {
       "data": {
         "spielerDaten": {
@@ -6487,6 +6594,60 @@
       "name": "Elfadli",
       "id": "34146"
     },
+    "33058": {
+      "data": {
+        "lastWert": 190000,
+        "spielerDaten": {
+          "groesse": "6' 3\"",
+          "geburtstag": "14.12.1989",
+          "laenderspiele": 0,
+          "lastUpdate": "14.12.2026",
+          "nebenpositionen": [],
+          "nationalspieler": "",
+          "trikotNummer": 52,
+          "nationalitaet": "ALB",
+          "laenderspielTore": 0,
+          "hauptposition": "Midfielder",
+          "fuss": ""
+        },
+        "isNotName": [],
+        "punktekorrektur": [],
+        "verein": "0",
+        "wert": 180000,
+        "lastPoints": 0,
+        "punkte": 0,
+        "realWert": 0,
+        "stats": {
+          "notenDurchschnitt": "0",
+          "gelbekarten": 0,
+          "totalPenalties": 0,
+          "ratedGames": 0,
+          "lastUpdate": "22.12.2026",
+          "playedGames": 0,
+          "tore": 0,
+          "punkteDurchschnitt": "0",
+          "gelbrotekarten": 0,
+          "rotekarten": 0,
+          "manOfTheMatchAmount": 0
+        },
+        "historicalPoints": [
+          {"2019": 70},
+          {"2023": 26}
+        ],
+        "spieltagspunkte": [{
+          "value": 0,
+          "key": 14
+        }],
+        "retired": true,
+        "withinSquad": false,
+        "onMarket": false,
+        "position": "MITTELFELD",
+        "attribute": {},
+        "possibleNames": []
+      },
+      "name": "K. Gjasula",
+      "id": "33058"
+    },
     "34145": {
       "data": {
         "lastWert": 160000,
@@ -7600,68 +7761,6 @@
       },
       "name": "Ramšak",
       "id": "34250"
-    },
-    "34370": {
-      "data": {
-        "lastWert": 160000,
-        "spielerDaten": {
-          "groesse": "2,00",
-          "geburtstag": "23.03.2005",
-          "laenderspiele": 1,
-          "lastUpdate": "29.08.2026",
-          "nebenpositionen": [],
-          "nationalspieler": "",
-          "trikotNummer": 1,
-          "nationalitaet": "Deutschland",
-          "laenderspielTore": 0,
-          "hauptposition": "Torwart",
-          "fuss": "rechts"
-        },
-        "isNotName": [],
-        "punktekorrektur": [],
-        "verein": "0",
-        "wert": 160000,
-        "lastPoints": 0,
-        "transfermarktDoDe": {
-          "date": "29.08.2026",
-          "haveToCheck": false,
-          "name": "Luca Podlech",
-          "link": "https://www.transfermarkt.de/luca-podlech/profil/spieler/774531",
-          "id": "774531",
-          "position": "",
-          "marktwert": 125000,
-          "nationalitaet": "Deutschland",
-          "leistungsDaten": {},
-          "alter": -1
-        },
-        "realWert": 125000,
-        "lastBigUpdate": "21.09.2026",
-        "stats": {
-          "notenDurchschnitt": "0",
-          "gelbekarten": 0,
-          "totalPenalties": 0,
-          "ratedGames": 0,
-          "lastUpdate": "29.09.2026",
-          "playedGames": 0,
-          "tore": 0,
-          "punkteDurchschnitt": "0",
-          "gelbrotekarten": 0,
-          "rotekarten": 0,
-          "manOfTheMatchAmount": 0
-        },
-        "lastUpdate": "14.07.2026",
-        "withinSquad": false,
-        "onMarket": false,
-        "retired": true,
-        "position": "TORHÜTER",
-        "possibleNames": [
-          "Luca Podlech",
-          "Podlech",
-          "L. Podlech"
-        ]
-      },
-      "name": "Podlech",
-      "id": "34370"
     },
     "33842": {
       "data": {
