@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "22.12.2026 22:45:14",
+  "lastUpdate": "23.12.2026 07:15:54",
   "newsDB": [
     {
       "date": "31.10.2026",
@@ -12396,6 +12396,51 @@
           "text": "{\"seller\":\"Alexander\",\"sellerId\":\"10966300\",\"playerName\":\"Remberg\",\"price\":3442400,\"buyerId\":\"1\",\"playerValue\":3330000,\"playerId\":\"33935\",\"buyer\":\"Computer\"}",
           "id": "963485308",
           "playerId": "33935"
+        }
+      ]
+    },
+    {
+      "date": "23.12.2026",
+      "news": [
+        {
+          "date": "23.12.2026",
+          "art": "POSITIONSWECHSEL",
+          "gelesen": false,
+          "text": "{\"playerName\":\"Sander\",\"oldPos\":\"MITTELFELD\",\"playerID\":\"33978\",\"newPos\":\"ABWEHR\"}",
+          "id": "0",
+          "playerId": "33978"
+        },
+        {
+          "date": "23.12.2026",
+          "art": "POSITIONSWECHSEL",
+          "gelesen": false,
+          "text": "{\"playerName\":\"Weiser\",\"oldPos\":\"ABWEHR\",\"playerID\":\"31929\",\"newPos\":\"MITTELFELD\"}",
+          "id": "0",
+          "playerId": "31929"
+        },
+        {
+          "date": "23.12.2026",
+          "art": "POSITIONSWECHSEL",
+          "gelesen": false,
+          "text": "{\"playerName\":\"Knauff\",\"oldPos\":\"MITTELFELD\",\"playerID\":\"33383\",\"newPos\":\"ABWEHR\"}",
+          "id": "0",
+          "playerId": "33383"
+        },
+        {
+          "date": "23.12.2026",
+          "art": "NEW_PLAYER",
+          "gelesen": false,
+          "text": "Neuer Spieler: Podlech (ID: 34370)",
+          "id": "0",
+          "playerId": "34370"
+        },
+        {
+          "date": "23.12.2026",
+          "art": "TRANSFER",
+          "gelesen": false,
+          "text": "{\"seller\":\"Computer\",\"sellerId\":\"1\",\"playerName\":\"Hendriks\",\"price\":3020009,\"buyerId\":\"10966300\",\"playerValue\":2840000,\"playerId\":\"34001\",\"buyer\":\"Alexander\"}",
+          "id": "970139577",
+          "playerId": "34001"
         }
       ]
     },
