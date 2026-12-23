@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "22.12.2026",
+  "lastUpdate": "23.12.2026",
   "db": {
     "34066": {
       "data": {
@@ -2979,6 +2979,79 @@
       },
       "name": "Tabaković",
       "id": "34047"
+    },
+    "33630": {
+      "data": {
+        "lastWert": 350000,
+        "spielerDaten": {
+          "groesse": "1,89",
+          "geburtstag": "06.10.2003",
+          "laenderspiele": 10,
+          "lastUpdate": "25.08.2026",
+          "nebenpositionen": [],
+          "nationalspieler": "",
+          "trikotNummer": 15,
+          "nationalitaet": "Deutschland",
+          "laenderspielTore": 0,
+          "hauptposition": "Innenverteidiger",
+          "fuss": "rechts"
+        },
+        "isNotName": [],
+        "verein": "0",
+        "wert": 330000,
+        "lastPoints": 0,
+        "transfermarktDoDe": {
+          "date": "25.08.2026",
+          "haveToCheck": true,
+          "name": "Tim Oermann",
+          "link": "https://www.transfermarkt.de/tim-oermann/profil/spieler/696164",
+          "id": "696164",
+          "position": "IV",
+          "marktwert": 4000000,
+          "nationalitaet": "Deutschland",
+          "leistungsDaten": {},
+          "alter": 22
+        },
+        "lastSeasonPoints": 1,
+        "punkte": 3,
+        "realWert": 4000000,
+        "lastBigUpdate": "21.09.2026",
+        "stats": {
+          "notenDurchschnitt": "6,7",
+          "gelbekarten": 0,
+          "totalPenalties": 0,
+          "ratedGames": 1,
+          "lastUpdate": "23.12.2026",
+          "playedGames": 1,
+          "tore": 0,
+          "punkteDurchschnitt": "3",
+          "gelbrotekarten": 0,
+          "rotekarten": 0,
+          "manOfTheMatchAmount": 0
+        },
+        "lastUpdate": "26.09.2026",
+        "historicalPoints": [
+          {"2022": -2},
+          {"2023": 21},
+          {"2024": 62}
+        ],
+        "spieltagspunkte": [{
+          "totalPoints": 3,
+          "value": 0,
+          "key": 14
+        }],
+        "withinSquad": false,
+        "onMarket": false,
+        "retired": true,
+        "position": "ABWEHR",
+        "possibleNames": [
+          "Tim Oermann",
+          "Oermann",
+          "T. Oermann"
+        ]
+      },
+      "name": "Oermann",
+      "id": "33630"
     },
     "33077": {
       "data": {
