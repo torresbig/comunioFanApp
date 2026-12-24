@@ -1513,11 +1513,18 @@
       "timestamp": "2026-12-23T06:15:54.821698942Z"
     }
   ],
-  "2026-12-24": [{
-    "errorType": "NICHTINLIGA",
-    "message": "Spieler wurde nicht geupdatet! Porath ID: 32490\nSpieler Porath nach Clubupdate und spielerupdate nicht mehr in der Liga!",
-    "timestamp": "2026-12-24T06:15:44.435061425Z"
-  }],
+  "2026-12-24": [
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Kein match für den Status: 5. Gelbe Karte gefunden! Spieler: Raphael Onyedika",
+      "timestamp": "2026-12-24T06:15:54.612693912Z"
+    },
+    {
+      "errorType": "NICHTINLIGA",
+      "message": "Spieler wurde nicht geupdatet! Porath ID: 32490\nSpieler Porath nach Clubupdate und spielerupdate nicht mehr in der Liga!",
+      "timestamp": "2026-12-24T06:15:44.435061425Z"
+    }
+  ],
   "2026-11-13": [
     {
       "methode": "",
