@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "23.12.2026",
+  "lastUpdate": "24.12.2026",
   "db": {
     "34066": {
       "data": {
@@ -7271,58 +7271,6 @@
       },
       "name": "Haller",
       "id": "32769"
-    },
-    "33737": {
-      "data": {
-        "lastWert": 210000,
-        "spielerDaten": {
-          "groesse": "",
-          "geburtstag": "",
-          "laenderspiele": 0,
-          "lastUpdate": null,
-          "nebenpositionen": [],
-          "nationalspieler": "",
-          "trikotNummer": 0,
-          "nationalitaet": "",
-          "laenderspielTore": 0,
-          "hauptposition": "",
-          "fuss": ""
-        },
-        "isNotName": [],
-        "punktekorrektur": [],
-        "verein": "0",
-        "wert": 220000,
-        "lastPoints": 0,
-        "transfermarktDoDe": {
-          "date": "01.01.1900",
-          "haveToCheck": true
-        },
-        "lastSeasonPoints": 0,
-        "punkte": 0,
-        "realWert": 0,
-        "lastBigUpdate": "21.09.2026",
-        "stats": {
-          "notenDurchschnitt": "0",
-          "gelbekarten": 0,
-          "totalPenalties": 0,
-          "ratedGames": 0,
-          "lastUpdate": "29.09.2026",
-          "playedGames": 0,
-          "tore": 0,
-          "punkteDurchschnitt": "0",
-          "gelbrotekarten": 0,
-          "rotekarten": 0,
-          "manOfTheMatchAmount": 0
-        },
-        "lastUpdate": "01.09.2026",
-        "withinSquad": false,
-        "onMarket": false,
-        "retired": true,
-        "position": "ABWEHR",
-        "possibleNames": []
-      },
-      "name": "Bakatukanda",
-      "id": "33737"
     },
     "33976": {
       "data": {
@@ -16192,6 +16140,74 @@
       },
       "name": "Sildillia",
       "id": "33461"
+    },
+    "32490": {
+      "data": {
+        "lastWert": 170000,
+        "spielerDaten": {
+          "groesse": "1,80",
+          "geburtstag": "23.02.1997",
+          "laenderspiele": 9,
+          "lastUpdate": "31.08.2026",
+          "nebenpositionen": [],
+          "nationalspieler": "",
+          "trikotNummer": 27,
+          "nationalitaet": "Deutschland",
+          "laenderspielTore": 3,
+          "hauptposition": "Rechtes Mittelfeld",
+          "fuss": "rechts"
+        },
+        "isNotName": [],
+        "punktekorrektur": [],
+        "verein": "0",
+        "wert": 160000,
+        "lastPoints": 0,
+        "transfermarktDoDe": {
+          "date": "31.08.2026",
+          "haveToCheck": false,
+          "name": "Finn Porath",
+          "link": "https://www.transfermarkt.de/finn-porath/profil/spieler/241307",
+          "id": "241307",
+          "position": "",
+          "marktwert": 800000,
+          "nationalitaet": "Deutschland",
+          "leistungsDaten": {},
+          "alter": -1
+        },
+        "punkte": 0,
+        "realWert": 800000,
+        "lastBigUpdate": "21.09.2026",
+        "stats": {
+          "notenDurchschnitt": "0",
+          "gelbekarten": 0,
+          "totalPenalties": 0,
+          "ratedGames": 0,
+          "lastUpdate": "24.12.2026",
+          "playedGames": 0,
+          "tore": 0,
+          "punkteDurchschnitt": "0",
+          "gelbrotekarten": 0,
+          "rotekarten": 0,
+          "manOfTheMatchAmount": 0
+        },
+        "lastUpdate": "26.09.2026",
+        "historicalPoints": [{"2024": 95}],
+        "spieltagspunkte": [{
+          "value": 0,
+          "key": 14
+        }],
+        "withinSquad": false,
+        "onMarket": false,
+        "retired": true,
+        "position": "MITTELFELD",
+        "possibleNames": [
+          "Finn Porath",
+          "Porath",
+          "F. Porath"
+        ]
+      },
+      "name": "Porath",
+      "id": "32490"
     },
     "33580": {
       "data": {
