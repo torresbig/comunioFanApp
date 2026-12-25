@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "25.12.2026 19:30:10",
+  "lastUpdate": "25.12.2026 22:45:21",
   "newsDB": [
     {
       "date": "31.10.2026",
@@ -11018,14 +11018,24 @@
     },
     {
       "date": "25.12.2026",
-      "news": [{
-        "date": "25.12.2026",
-        "art": "NEW_PLAYER",
-        "gelesen": false,
-        "text": "Neuer Spieler: Bakatukanda (ID: 33737)",
-        "id": "0",
-        "playerId": "33737"
-      }]
+      "news": [
+        {
+          "date": "25.12.2026",
+          "art": "NEW_PLAYER",
+          "gelesen": false,
+          "text": "Neuer Spieler: Bakatukanda (ID: 33737)",
+          "id": "0",
+          "playerId": "33737"
+        },
+        {
+          "date": "25.12.2026",
+          "art": "TRANSFER",
+          "gelesen": false,
+          "text": "{\"seller\":\"Alexander\",\"sellerId\":\"10966300\",\"playerName\":\"Wójcik\",\"price\":778400,\"buyerId\":\"1\",\"playerValue\":760000,\"playerId\":\"34472\",\"buyer\":\"Computer\"}",
+          "id": "970203274",
+          "playerId": "34472"
+        }
+      ]
     },
     {
       "date": "25.11.2026",
