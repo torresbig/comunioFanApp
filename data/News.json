@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "30.12.2026 07:15:51",
+  "lastUpdate": "30.12.2026 11:00:21",
   "newsDB": [
     {
       "date": "31.10.2026",
@@ -407,14 +407,24 @@
     },
     {
       "date": "30.12.2026",
-      "news": [{
-        "date": "30.12.2026",
-        "art": "TRANSFER",
-        "gelesen": false,
-        "text": "{\"seller\":\"Computer\",\"sellerId\":\"1\",\"playerName\":\"Skhiri\",\"price\":2250000,\"buyerId\":\"13806423\",\"playerValue\":1920000,\"playerId\":\"33157\",\"buyer\":\"Florian\"}",
-        "id": "970292947",
-        "playerId": "33157"
-      }]
+      "news": [
+        {
+          "date": "30.12.2026",
+          "art": "TRANSFER",
+          "gelesen": false,
+          "text": "{\"seller\":\"Computer\",\"sellerId\":\"1\",\"playerName\":\"Skhiri\",\"price\":2250000,\"buyerId\":\"13806423\",\"playerValue\":1920000,\"playerId\":\"33157\",\"buyer\":\"Florian\"}",
+          "id": "970292947",
+          "playerId": "33157"
+        },
+        {
+          "date": "30.12.2026",
+          "art": "TRANSFER",
+          "gelesen": false,
+          "text": "{\"seller\":\"Florian\",\"sellerId\":\"13806423\",\"playerName\":\"Seiwald\",\"price\":1648700,\"buyerId\":\"1\",\"playerValue\":1640000,\"playerId\":\"33769\",\"buyer\":\"Computer\"}",
+          "id": "970292947",
+          "playerId": "33769"
+        }
+      ]
     },
     {
       "date": "30.11.2026",
