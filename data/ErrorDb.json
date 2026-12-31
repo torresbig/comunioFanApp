@@ -2025,11 +2025,18 @@
       "timestamp": "2026-12-30T06:15:52.054564397Z"
     }
   ],
-  "2026-12-31": [{
-    "errorType": "LIGAINSIDERSTATUS",
-    "message": "Kein match für den Status: 5. Gelbe Karte gefunden! Spieler: Raphael Onyedika",
-    "timestamp": "2026-12-31T06:15:50.567794013Z"
-  }],
+  "2026-12-31": [
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Spieler wurde nicht gefunden! Spieler Josip Juranović | Club: 1.FC Union Berlin | Quelle: ligainsider",
+      "timestamp": "2026-12-31T06:15:54.162345362Z"
+    },
+    {
+      "errorType": "LIGAINSIDERSTATUS",
+      "message": "Kein match für den Status: 5. Gelbe Karte gefunden! Spieler: Raphael Onyedika",
+      "timestamp": "2026-12-31T06:15:50.567794013Z"
+    }
+  ],
   "2026-11-29": [
     {
       "methode": "",
