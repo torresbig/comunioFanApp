@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "01.01.2027 22:45:10",
+  "lastUpdate": "02.01.2027 07:15:54",
   "newsDB": [
     {
       "date": "31.12.2026",
@@ -32788,6 +32788,51 @@
           "text": "Statuswechsel: Thomas (34339) ist jetzt VERLETZT (Sprunggelenksprobleme)",
           "id": "0",
           "playerId": "34339"
+        }
+      ]
+    },
+    {
+      "date": "02.01.2027",
+      "news": [
+        {
+          "date": "02.01.2027",
+          "art": "VEREINSWECHSEL",
+          "gelesen": false,
+          "text": "{\"playerName\":\"Arévalo \",\"newClub\":\"14\",\"oldClub\":\"0\",\"playerID\":\"34320\"}",
+          "id": "0",
+          "playerId": "34320"
+        },
+        {
+          "date": "02.01.2027",
+          "art": "NEW_PLAYER",
+          "gelesen": false,
+          "text": "Neuer Spieler: Selke (ID: 32229)",
+          "id": "0",
+          "playerId": "32229"
+        },
+        {
+          "date": "02.01.2027",
+          "art": "TRANSFER",
+          "gelesen": false,
+          "text": "{\"seller\":\"Computer\",\"sellerId\":\"1\",\"playerName\":\"Pieper\",\"price\":3860009,\"buyerId\":\"10966300\",\"playerValue\":3810000,\"playerId\":\"33224\",\"buyer\":\"Alexander\"}",
+          "id": "970355026",
+          "playerId": "33224"
+        },
+        {
+          "date": "02.01.2027",
+          "art": "SPIELERSTATUS",
+          "gelesen": false,
+          "text": "Statuswechsel: Louey Ben Farhat (34543) ist jetzt VERLETZT",
+          "id": "0",
+          "playerId": "34543"
+        },
+        {
+          "date": "02.01.2027",
+          "art": "SPIELERSTATUS",
+          "gelesen": false,
+          "text": "Statuswechsel: Jeremy Arévalo (34050) ist jetzt VERLETZT",
+          "id": "0",
+          "playerId": "34050"
         }
       ]
     },
